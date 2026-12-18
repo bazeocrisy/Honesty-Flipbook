@@ -1,5 +1,5 @@
 # Honesty Flipbook
 
-A 50-page illustrated honesty story and responsive digital reader for grades 3–5. Work in progress. The intended cast is Black throughout. The current reader contains six sample pages while the full manuscript and artwork are developed.
+Private work in progress: a 50-page first manuscript draft and responsive web reader for grades 3–5. The cast is Black throughout. Open `index.html` to preview locally. The current vector artwork repeats and is temporary; final page illustrations, editorial review, narration, and publication testing remain.
 
-Open `index.html` to preview locally. The repository is private.
+See `EDITORIAL.md` for character and art direction. Scripture references are Ephesians 4:25 and Proverbs 12:22; exact translation has not yet been selected.
