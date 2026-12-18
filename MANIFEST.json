@@ -1,0 +1,307 @@
+[
+  {
+    "file": "ART-DIRECTION.json",
+    "bytes": 58601,
+    "sha256": "40ba859e3ee1b241c1215a6c56f9e8466cabda8cafbd9cc67ab8340d2065715c"
+  },
+  {
+    "file": "AUDIT.md",
+    "bytes": 5623,
+    "sha256": "0bc2c4cb0b7721ac5b4e91a47dc002a96674cfeb895f8f34be0ecf9763722907"
+  },
+  {
+    "file": "EDITORIAL.md",
+    "bytes": 1672,
+    "sha256": "eca89c7fbfeac6f2c5d2f4d7e1c39e83c92932fe4d57c32cbc80aad20f582ac0"
+  },
+  {
+    "file": "README.md",
+    "bytes": 1294,
+    "sha256": "74f2ec0384e63806305e171c193ef7820da5f5ca76d34285c401cb04aa5c5d40"
+  },
+  {
+    "file": "The-Story-I-Had-to-Keep-Straight.pdf",
+    "bytes": 9946308,
+    "sha256": "e4d7752ca103bc3e7c2070e56532e835bca4da3c526a282eb6c5d3fa733f22b9"
+  },
+  {
+    "file": "art/page-01.webp",
+    "bytes": 268822,
+    "sha256": "dbffb8f366e4ee07368ac2b5932559ddecc92ce6df4a99024dea6df8583d8d7e"
+  },
+  {
+    "file": "art/page-02.webp",
+    "bytes": 302192,
+    "sha256": "c3d9c6b8a6dfe9c709c792bb7fc6a6601a0bd5285634c4fe368ec5afca538519"
+  },
+  {
+    "file": "art/page-03.webp",
+    "bytes": 216218,
+    "sha256": "3684eb996c3db4fdf176913385a5a0f4a5a2679c5a0ed90073513eb7a2692f7b"
+  },
+  {
+    "file": "art/page-04.webp",
+    "bytes": 223102,
+    "sha256": "a8778154759db112eba17c14459c3cca1a254baf0c7cfe6a0cde81a20bbbf2aa"
+  },
+  {
+    "file": "art/page-05.webp",
+    "bytes": 240384,
+    "sha256": "e1a44abbd6cd6274d240dee4af9dbe01c25ddb2811ff024d016e219806b03a69"
+  },
+  {
+    "file": "art/page-06.webp",
+    "bytes": 253104,
+    "sha256": "278f4471e32d9c95d29688c58ae951475389dcf5961aaa5631188fdc4f8941aa"
+  },
+  {
+    "file": "art/page-07.webp",
+    "bytes": 243158,
+    "sha256": "db05127c315f4dea2c811d2c8f92356d23d06940c226463b8d522ebcd63b8569"
+  },
+  {
+    "file": "art/page-08.webp",
+    "bytes": 258674,
+    "sha256": "0fc5d0e0a16116880be2e0232ab904b12e05adb520bf5738969307b986b9a092"
+  },
+  {
+    "file": "art/page-09.webp",
+    "bytes": 278158,
+    "sha256": "00853e2355c33d42f8337bbb26bc07855344019e9340a0e003959c92cbdb5709"
+  },
+  {
+    "file": "art/page-10.webp",
+    "bytes": 282974,
+    "sha256": "903c1126fb17dae4e3413622ce8b35fbeb3fa91a7a431efe8d8831673440b8c6"
+  },
+  {
+    "file": "art/page-11.webp",
+    "bytes": 230144,
+    "sha256": "3d529bc1a282a8e04a336f96c707a5f3e4fe3e62b7acffa8cfecae7a311f0c53"
+  },
+  {
+    "file": "art/page-12.webp",
+    "bytes": 236508,
+    "sha256": "6a2317a9a20fd7df6ba9ddac31fe7145e8923f084d98bfe9f5e20b9a303deb6a"
+  },
+  {
+    "file": "art/page-13.webp",
+    "bytes": 280938,
+    "sha256": "24a6e2b5fd6eb50faf9e1891ba51a4564e61df529c5adf307528f80f400b2b93"
+  },
+  {
+    "file": "art/page-14.webp",
+    "bytes": 253904,
+    "sha256": "d6c9e3d057f1d53128d95be7cc8afc59f26ed6b1ef60fd9b6bdb83709690993d"
+  },
+  {
+    "file": "art/page-15.webp",
+    "bytes": 260432,
+    "sha256": "8e633276015f0322aeae1ec7b0987025a3016471c68091fb5e9bdbcce6eb8728"
+  },
+  {
+    "file": "art/page-16.webp",
+    "bytes": 199292,
+    "sha256": "33490b3fcd639e4113736e84f20fc91126de297ef9f59da0fe77bb946e7de603"
+  },
+  {
+    "file": "art/page-17.webp",
+    "bytes": 204216,
+    "sha256": "9978520adc2ace63115d0a1a5d32f0ec6b9aab9588a3a03633b1da1aa616d22b"
+  },
+  {
+    "file": "art/page-18.webp",
+    "bytes": 166416,
+    "sha256": "22886e794c04f411795dda2ea23b66d27353054c109f4892549562f8cf367f2a"
+  },
+  {
+    "file": "art/page-19.webp",
+    "bytes": 188696,
+    "sha256": "79efc01406f2ef0c64c25fd30c365a745db36f431228c822230d1ea376c742d6"
+  },
+  {
+    "file": "art/page-20.webp",
+    "bytes": 155476,
+    "sha256": "7d6700277e90b1406de3c881c428a6e162e427dee3a9fc1207c297dddd50d23f"
+  },
+  {
+    "file": "art/page-21.webp",
+    "bytes": 239844,
+    "sha256": "6bb7968a9214fbc0e9f95a2e08512fc8dd7f1919d71dc1404b305070cd22184a"
+  },
+  {
+    "file": "art/page-22.webp",
+    "bytes": 239118,
+    "sha256": "b5c2eea7e010b72eb333eddc0efc793c2182b0e5729b8a78b9a308ad368e5162"
+  },
+  {
+    "file": "art/page-23.webp",
+    "bytes": 291682,
+    "sha256": "aac442096a7b80e186f53d99e011fdb46a0f516f76373ee8914e0bbd0ed919f8"
+  },
+  {
+    "file": "art/page-24.webp",
+    "bytes": 286750,
+    "sha256": "9e33dd43795c541dd40baf0b1b8c9b4f41f87fcd3a6612f4dcf96cad12ee3615"
+  },
+  {
+    "file": "art/page-25.webp",
+    "bytes": 277176,
+    "sha256": "263b11e7436bc7f85415810432f8b8c45b7813b9cbd60a292e4bc9e5fb771d39"
+  },
+  {
+    "file": "art/page-26.webp",
+    "bytes": 245188,
+    "sha256": "abf607d3b6d4d0f28cfa74a6501152a0b745ba9292b1db7f23db1a323a9473e1"
+  },
+  {
+    "file": "art/page-27.webp",
+    "bytes": 235078,
+    "sha256": "c35739af5d96555a24af08af88148b2f46923eba0264feee800c7c4db961c7eb"
+  },
+  {
+    "file": "art/page-28.webp",
+    "bytes": 244890,
+    "sha256": "52b15324df01d050e57c2964f858ecf04d1b5ac0b4cb473b18df018234478954"
+  },
+  {
+    "file": "art/page-29.webp",
+    "bytes": 250962,
+    "sha256": "b49e03dbcb03cc64b6b63c8de11bee97501096c4f6cf053c911cde21d964f251"
+  },
+  {
+    "file": "art/page-30.webp",
+    "bytes": 250706,
+    "sha256": "3565210d1848d30d0caa37af5d2ddd622bf59a4dc3e2fdc51eab62124c333f16"
+  },
+  {
+    "file": "art/page-31.webp",
+    "bytes": 287068,
+    "sha256": "ef007c9b1abcb12f58c252d3a66ee00bdb5f39567b7de8207d980f1c6f328e6a"
+  },
+  {
+    "file": "art/page-32.webp",
+    "bytes": 218782,
+    "sha256": "0477e93046e4e4be41a84fdf2b005c5ea78511877c38d536884f05895b43a9b1"
+  },
+  {
+    "file": "art/page-33.webp",
+    "bytes": 291852,
+    "sha256": "2e47af1d803873087fe7fe57b09f418d39d4e306a3f8e5f4f5c625c9d3a60047"
+  },
+  {
+    "file": "art/page-34.webp",
+    "bytes": 236138,
+    "sha256": "8ec1f8e08f61110d946372bc225470d305765031cd826d1991aff8a4a37259ae"
+  },
+  {
+    "file": "art/page-35.webp",
+    "bytes": 243276,
+    "sha256": "7b9a6308d5c371b94eaa719c318d55daafe12be2ef717fbe218505929425d734"
+  },
+  {
+    "file": "art/page-36.webp",
+    "bytes": 248840,
+    "sha256": "a6d906521d1e409e783e40b16cfe6a553e17940734cd45213559ce02b0db4ed4"
+  },
+  {
+    "file": "art/page-37.webp",
+    "bytes": 211576,
+    "sha256": "14af333188bc73016de082b417a5b7b57582d381188fbe6e8d3f9df0c6a09059"
+  },
+  {
+    "file": "art/page-38.webp",
+    "bytes": 261076,
+    "sha256": "bc35575003ce2b15ff3e7fd6a0128d5e432a68408f02ec72d6fb1f1e16fa94d3"
+  },
+  {
+    "file": "art/page-39.webp",
+    "bytes": 240432,
+    "sha256": "e49a0805bce0cdf6a13aec229302362633c7af7cb57aadd4708377d736e11707"
+  },
+  {
+    "file": "art/page-40.webp",
+    "bytes": 269004,
+    "sha256": "68fd235481018d2aa2d87b83a8f3965ea1a334291a1857f82de7ef3d5a312b8c"
+  },
+  {
+    "file": "art/page-41.webp",
+    "bytes": 260712,
+    "sha256": "30f01ef9c9f8f9134652ac029b890759aed2a36d07724ed0c0f537cbc5f6ad74"
+  },
+  {
+    "file": "art/page-42.webp",
+    "bytes": 250810,
+    "sha256": "be9b0585abb7e0025bd77ff2a27d51b6e99b934805993ddb79788f0152d06595"
+  },
+  {
+    "file": "art/page-43.webp",
+    "bytes": 284606,
+    "sha256": "5d53ab81eb5bbc294a273bbb6810d1b9e7c8e5343a944bddea36664057606776"
+  },
+  {
+    "file": "art/page-44.webp",
+    "bytes": 238776,
+    "sha256": "a5abede1161cb7ad10c703ad5f3baef0354cf6a92f4390f29440f5f03018532b"
+  },
+  {
+    "file": "art/page-45.webp",
+    "bytes": 223692,
+    "sha256": "7a019d7650f44c586d6c9f468338e93f3ab63e9e9f11dc9389864741e58cc474"
+  },
+  {
+    "file": "art/page-46.webp",
+    "bytes": 253188,
+    "sha256": "cf51135c02c321369e00f986259dc85e2e125897c134dcbb1fd269d2577e1a93"
+  },
+  {
+    "file": "art/page-47.webp",
+    "bytes": 245980,
+    "sha256": "10a019053034de68c46a76f940b82a2866047797ff0bce21fc621afe6c8b8245"
+  },
+  {
+    "file": "art/page-48.webp",
+    "bytes": 260422,
+    "sha256": "e987b03de67d248047104f926daea24536e6496658b774cc7c3e2df961c5b80a"
+  },
+  {
+    "file": "art/page-49.webp",
+    "bytes": 255304,
+    "sha256": "659376ddca8cfcba9e74e587b02b3cdc40058f0d51b905e9b182b70d129c86dd"
+  },
+  {
+    "file": "art/page-50.webp",
+    "bytes": 323856,
+    "sha256": "a6cc3f5b1cb0d41b95e4006cb0e2fc92bf957b73afd4485e2f2724eb76a19c55"
+  },
+  {
+    "file": "book.json",
+    "bytes": 39698,
+    "sha256": "291b6e70432b2cccd59f5e0202bdac4e707763d1370bfb01b99d9d8242ade5a8"
+  },
+  {
+    "file": "index.html",
+    "bytes": 2501,
+    "sha256": "ba28347d3087cbf82e82d992aa4aa3233bebaa15dbc9bd27f1e1562451c5e413"
+  },
+  {
+    "file": "reader.js",
+    "bytes": 9932,
+    "sha256": "c022b839db0b25f5c158f7295f9bb92772d9a9554c214ff0a2544e5ab564fa8c"
+  },
+  {
+    "file": "story.js",
+    "bytes": 37812,
+    "sha256": "83ea69274f36c64e19d31b9f646d3ed57de27e2ad792ab1a7674c7fd96f17159"
+  },
+  {
+    "file": "styles.css",
+    "bytes": 6579,
+    "sha256": "4f87da564a9a3d20df02c23fc800931e5ec103d1b84fa981f3b4cc08a870778b"
+  },
+  {
+    "file": "tests/reader.test.cjs",
+    "bytes": 4961,
+    "sha256": "969232bb98f78a6adc5c2eb953ce3f637e4ed53bc8a6c775ad08ec257e34c716"
+  }
+]
