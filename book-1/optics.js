@@ -9,7 +9,7 @@ window.Optics=(()=>{
   img.width=rec.native[0];img.height=rec.native[1];img.decoding='async';if(img.fetchPriority!=='low')img.fetchPriority='high'
   img.sizes=Math.max(1,Math.ceil(width))+'px'
   img.onerror=()=>{img.onerror=()=>{img.onerror=null;img.alt='Image unavailable. Open to retry. '+img.alt};img.removeAttribute('srcset');img.src=rec.zoom.src}
-  img.srcset=srcset(rec);img.src=rec.display.find(v=>v.width>=width)?.src||rec.display.at(-1).src
+  img.srcset=srcset(rec);img.src=rec.display.find(v=>v.width>=width)?.src||rec.display[rec.display.length-1].src
  }
  async function hash(bytes){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('')}
  async function verified(rec,signal){

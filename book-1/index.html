@@ -5,11 +5,11 @@
 @media(max-width:372px){.brand{display:none}header{justify-content:center}#talk{padding:0 8px;font-size:14px}#talk svg{display:none}}
 @media(max-height:520px){header,footer{padding:4px 10px}button,footer button{min-height:39px}.read{padding:14px 32px}}
 
-button.art,button.art:hover,button.art:active{display:block;position:relative;width:100%;border:0;padding:0;margin:0;min-height:0;border-radius:0;background:none;cursor:zoom-in;filter:none;transform:none}
-button.art.fixed{position:absolute}
+div.art,div.art:hover,div.art:active{display:block;position:relative;width:100%;border:0;padding:0;margin:0;min-height:0;border-radius:0;background:none;cursor:inherit;filter:none;transform:none}
+div.art.fixed{position:absolute}
 .art.fixed img{display:block;width:100%;height:100%;object-fit:contain}
 .art:focus-visible{outline-offset:-4px}
-.art:after{content:"";position:absolute;right:9px;bottom:9px;width:28px;height:28px;border-radius:50%;background:#101a3ac9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' fill='none' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6M10 6v8M6 10h8'/%3E%3C/svg%3E") center/18px no-repeat}
+.zoomArt:after{content:"";position:absolute;right:9px;bottom:9px;width:28px;height:28px;border-radius:50%;background:#101a3ac9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' fill='none' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6M10 6v8M6 10h8'/%3E%3C/svg%3E") center/18px no-repeat}
 #picture{background:transparent;border:0;box-shadow:none;width:100%;height:100%;max-width:none;max-height:none;padding:8px 10px 12px;overflow:hidden}
 #picture[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
 #picture::backdrop{background:#080e23fa}
@@ -36,24 +36,24 @@ button.art.fixed{position:absolute}
 @media(max-width:360px){#paceTitle{font-size:1.1rem}#paceMenu{padding:12px}#modes button{font-size:.9rem}}
 
 article{isolation:isolate}
-button.art.fixed{z-index:1}
+div.art.fixed{z-index:1}
 .art.fixed img{object-fit:contain;height:auto;width:100%}
 #picture{padding:0;gap:0}
 #picture[open]{gap:0}
 #picture .tools{display:flex;justify-content:center;align-items:center;gap:10px;padding:8px;width:100%}
 #picture button{font-size:16px;padding:0 15px}
 #viewport{display:flex;flex:1;width:100%;min-height:0;overflow:auto;overscroll-behavior:contain}
-#viewport img{max-width:100%;max-height:100%;margin:auto;flex:none;cursor:zoom-in;object-fit:contain;border-radius:0}
+#viewport img{max-width:100%;max-height:100%;margin:auto;flex:none;cursor:inherit;object-fit:contain;border-radius:0}
 #viewport.detail img{max-width:none;max-height:none;cursor:zoom-out}
 .art:after{opacity:0}
 .art:focus-visible:after,.art:hover:after{opacity:1}
 @media(hover:none){.art:after{opacity:.8}}
-</style><link rel="stylesheet" href="view.css?v=9c575501d5336a5b">
+</style><link rel="stylesheet" href="view.css?v=guide3">
 <canvas aria-hidden=true></canvas><header><div class=brand><svg viewBox="0 0 48 40" fill="#ffce54"><path d="M3 11Q15 9 22 17V37Q14 31 3 32ZM45 11Q33 9 26 17V37Q34 31 45 32Z"/><path fill="#fff2ba" d="M24 0l2 5 5 1-5 2-2 5-2-5-5-2 5-1zM10 1l1 3 3 1-3 1-1 3-1-3-3-1 3-1zM37 2l1 2 3 1-3 1-1 2-1-2-3-1 3-1z"/></svg><span>Storytime</span></div>
 <button id=talk></button><button id=stop class=icon aria-label="Stop reading" hidden>■</button>
 <button id=pace aria-haspopup=dialog disabled>🐶</button><button id=contents aria-label="Contents and bookmarks"><span class=wide>Contents</span></button>
 <button id=mark class=icon aria-label="Bookmark this page"></button><button id=options title="Change view, text size or voice" class=icon aria-label="Reading settings">Aa</button></header>
-<main><div id=book></div><div role=status id=status></div></main>
+<main><button id="larger" hidden>Big text</button><div id=book aria-label="Tap the left or right edge to turn a page. Tap the center for controls."></div><div role=status id=status></div></main>
 <footer><button id=prev>Back</button><div id=progress><span aria-live=polite id=count></span><input type=range aria-label="Go to page" id=jump min=1></div><button id=next>Next</button><button id="expand" title="Full screen" aria-label="Full screen"></button></footer><button id="reveal" aria-label="Show reading controls"></button>
 <dialog id="jacket" aria-label="The Story I Had to Keep Straight, front cover">
 <div class="stand">
@@ -81,8 +81,8 @@ button.art.fixed{z-index:1}
  <div class="row"><h2 id="libTitle">My Bookshelf</h2><button class="icon" aria-label="Close bookshelf">×</button></div>
  <button id="returnBook"><img alt="" id="shelfArt"><span><small>TRUTH &amp; COURAGE · BOOK ONE</small><strong>The Story I Had to Keep Straight</strong><span>Christopher L. Bazemore Sr.</span><b>✓ Completed</b></span></button>
 </dialog>
-<dialog id=menu><div class=row><h2>Contents</h2><button class=icon aria-label=Close>×</button></div><div id=list></div><a id=pdf href=pdf.html target=_blank rel=noopener>Open PDF in a new tab</a></dialog>
-<dialog id=settings><div class=row><h2>Reading settings</h2><button class=icon aria-label=Close>×</button></div><p>Page view</p><div class=row><button data-view=auto>Auto</button><button data-view=print>Book</button><button data-view=read>Big text</button></div><p>Text size in Big text</p><div class=row><button id=less aria-label="Smaller text">A−</button><span id=size></span><button id=more aria-label="Larger text">A+</button></div><label><input type=checkbox id=still> Turn pages without motion</label><p>Read to Me</p><label>Voice <select id=voice style="font:inherit;padding:6px"><option value=book selected>Computer · Full book</option><option value=alicia>Alicia · Page 6 excerpt</option><option value=auto>Device voice</option></select></label></dialog>
+<dialog id=menu><div class=row><h2>Contents</h2><button class=icon aria-label=Close>×</button></div><div id=list></div></dialog>
+<dialog id=settings><div class=row><h2>Reading settings</h2><button class=icon aria-label=Close>×</button></div><button id="guideAgain">Show me where to tap</button><p>Page view</p><div class=row><button data-view=print>Flipbook</button><button data-view=read>Big text</button></div><p>Text size (switches to Big text)</p><div class=row><button id=less aria-label="Smaller text">A−</button><span id=size></span><button id=more aria-label="Larger text">A+</button></div><label><input type=checkbox id=still> Turn pages without motion</label><p>Read to Me</p><label>Voice <select id=voice style="font:inherit;padding:6px"><option value=book selected>Computer · Full book</option><option value=alicia>Alicia · Page 6 excerpt</option><option value=auto>Device voice</option></select></label><details><summary>Download or print</summary><a id=pdf href=pdf.html target=_blank rel=noopener>Open printable PDF in a new tab ↗</a></details></dialog>
 <dialog id=paceMenu aria-labelledby=paceTitle><div class=row><h2 id=paceTitle>Pick a reading buddy</h2><button class=icon aria-label=Close>×</button></div><div id=modes role=group aria-label="Choose a reading buddy"></div><button id=listen>Play Alicia’s sample</button><output id=sampleTime aria-live=off>Tap a buddy to change the pace.</output></dialog>
 <dialog id=excerpt aria-label="Listen to Alicia"><div class=row><h2>Listen to Alicia</h2><button class=icon aria-label=Close>×</button></div><p>Alicia has recorded the start of page 6. Want to hear it?</p><button id=goAlicia style="width:100%;background:#93eddd">Go to page 6 and listen</button></dialog>
-<dialog id="picture" aria-label="Illustration viewer"><div class="tools"><button data-magnify="fit">Fit</button><button data-magnify="1">Actual Pixels</button><button data-magnify="2">200%</button><button id="closeArt" aria-label="Close illustration">Close ×</button></div><div id="viewport" class="zoomFrame" tabindex="0" aria-label="Illustration, drag or use arrow keys to pan"></div><div id="detailsText" role="status"></div></dialog><script src="optics.js?v=039254550d62f45e"></script><script src="reader.js?v=68fc4eff795c9758"></script></html>
+<dialog id="picture" aria-label="Illustration viewer"><div class="tools"><button data-magnify="fit">Fit</button><button data-magnify="1">Actual Pixels</button><button data-magnify="2">200%</button><button id="closeArt" aria-label="Close illustration">Close ×</button></div><div id="viewport" class="zoomFrame" tabindex="0" aria-label="Illustration, drag or use arrow keys to pan"></div><div id="detailsText" role="status"></div></dialog><script src="compat.js"></script><script src="optics.js?v=guide3"></script><script src="reader.js?v=guide3"></script></html>
