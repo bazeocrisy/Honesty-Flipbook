@@ -142,3 +142,10 @@ footer #next,footer #prev{padding:0 14px}
 @media(max-width:370px){.endChoices{gap:4px}}
 #returnBook img{height:auto;aspect-ratio:1672/941;object-fit:contain}
 @media(max-height:540px){#returnBook img{display:none}#returnBook>span{padding:12px;gap:5px}#library{padding:12px}#library .row{margin-bottom:5px}}
+
+#status:not(:has(button)){pointer-events:none;font-size:clamp(13px,1.5vw,16px);text-align:center}
+#prev:before,#next:after{content:'';width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(-135deg)}
+#next:after{transform:rotate(45deg)}
+footer #prev,footer #next{gap:7px;min-height:45px}
+@media(max-width:440px){footer #prev,footer #next{padding:0 9px;font-size:14px}footer{gap:5px}}
+#reveal{min-height:36px;touch-action:manipulation}
