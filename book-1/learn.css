@@ -1,0 +1,194 @@
+.startChoices{display:flex;gap:12px;align-items:center;justify-content:center}
+#jacket .startChoices button,#menuLearn{min-height:46px;padding:0 18px;border-radius:23px;transform:none;font:700 16px system-ui}
+#jacket #openLabel{border:1px solid #ffffff65;white-space:normal}
+#startLearn,#menuLearn{background:#ffda77;color:#132e31;border:0}
+#jacket .startChoices{max-width:96vw}
+#jacket.opening .startChoices{visibility:hidden}
+#menuLearn{width:100%;margin:8px 0}
+#lesson[open],#lesson[data-fallback][open]{display:flex;flex-direction:column;background:#fffdf6;color:#203835;width:min(1080px,96vw);height:min(900px,95vh);max-height:96%;max-width:100%;padding:0;overflow:hidden;box-sizing:border-box;border:0;border-radius:26px}
+#lesson::backdrop,#wordCard::backdrop{background:#09192edb}
+#lesson button,#wordCard button{font:700 16px/1.3 system-ui;min-height:46px;padding:10px 18px;white-space:normal;border:0;border-radius:15px;box-shadow:none;cursor:pointer;color:#174c47;background:#e7f1eb;touch-action:manipulation}
+#lesson button:focus-visible,#wordCard button:focus-visible{outline:3px solid #c57c12;outline-offset:2px}
+#lesson button:active,#wordCard button:active{transform:scale(.98)}
+.lessonbar,#learnFoot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 4%;flex:none}
+.lessonbar{background:#103f3c;color:white}
+.lessonbar>div{display:flex;flex-direction:column;text-align:center;font:700 19px system-ui}
+.lessonbar span{font-size:13px;color:#ffe199}
+#lesson .lessonbar button{background:#ffffff14;color:white;min-width:92px}
+#trail{height:5px;flex:none;background:linear-gradient(90deg,#e9a728 var(--done),#e4eae4 var(--done))}
+#paper{overflow:auto;overscroll-behavior:contain;flex:1;min-height:0;padding:clamp(22px,4vw,46px);outline:none;scrollbar-color:#93b6a8 transparent}
+#learnFoot{justify-content:center;border-top:1px solid #dbe3da;background:#f8f7ee}
+#learnFoot:empty{display:none}
+#lesson .primary,#wordCard .primary{background:#ffcf59;color:#172d2c;min-width:min(200px,42vw);font-weight:800}
+#lesson .primary:hover,#wordCard .primary:hover{background:#ffdb82}
+#lesson small,#wordCard small{font:800 13px system-ui;letter-spacing:.09em;color:#865218;text-transform:uppercase}
+#lesson h2,#wordCard h2{font:700 clamp(26px,3vw,38px)/1.13 Georgia,serif;margin:10px 0 14px;letter-spacing:-.02em;color:#163e36}
+.storyLearn{display:grid;grid-template-columns:minmax(0, .93fr) minmax(0,1.07fr);gap:4%;align-items:start}
+.sceneLearn{position:sticky;top:0;display:grid;gap:12px}
+.sceneLearn img{width:100%;height:auto;display:block;border-radius:16px}
+.copyLearn p,#wordCard p,#wordCard blockquote{font:400 21px/1.55 Georgia,serif;margin:0 0 .8em}
+.copyLearn .verseBox,#wordCard blockquote{background:#f8efd4;border-left:4px solid #efb23c;padding:16px;border-radius:0 14px 14px 0}
+#lesson button.wordHelp{display:inline;min-height:0;background:transparent;border-radius:0;padding:0;font:inherit;color:#006655;text-decoration:underline dotted 2px;text-underline-offset:4px;cursor:help}
+.wordTip{color:#376a61;font:600 14px system-ui;margin:0 0 18px}
+#wordCard[open]{max-height:90%;overflow:auto;padding:24px}
+#wordCard button{width:100%;margin-top:8px}
+.quizLearn{max-width:710px;margin:auto}
+.quizLearn .teach,.reportLearn p{font:500 18px/1.45 system-ui;color:#455c58;margin:0 0 20px}
+.picks{counter-reset:letters;display:grid;gap:10px}
+#lesson .choice{counter-increment:letters;width:100%;display:flex;align-items:center;justify-content:start;gap:12px;background:white;border:2px solid #d6e1d7;color:#193630;text-align:left;padding:12px;font-size:18px;font-weight:600}
+#lesson .choice:before{content:counter(letters,upper-alpha);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:none;background:#e7f1ed;color:#255c51;font-size:16px}
+#lesson .choice:not(:disabled):hover{border-color:#80b4a6}
+#lesson .choice.retry{border-color:#efb64f;background:#fff6de}
+#lesson .choice:disabled{opacity:.7;cursor:default}
+#lesson .choice.correct{border-color:#23836b;background:#e4f5e8;opacity:1}
+#lesson .correct:before{content:'✓';background:#15664f;color:white}
+.note:not(:empty),#speechMsg:not(:empty){margin-top:16px;font:600 17px/1.5 system-ui;padding:14px 17px;border-radius:15px;background:#fff0c9}
+.note.yes{background:#ddf2e7}
+.reportLearn{text-align:center}
+.rosette{background:#ffdb73;color:#17483e;width:70px;margin:0 auto 18px;border-radius:50%;font:42px/70px Georgia}
+.scores{display:flex;justify-content:center;gap:8px;margin:20px 0}
+.scores div{flex:1;background:#e8f2eb;border-radius:16px;padding:16px 6px;font:700 14px system-ui}
+.scores strong{display:block;font-size:30px;color:#175d4c}
+@media(max-width:730px),(max-height:520px){
+ #lesson[open],#lesson[data-fallback][open]{width:100%;max-height:100%;height:var(--screen,100vh);height:100dvh;border-radius:0}
+ .lessonbar,#learnFoot{padding:7px 10px;gap:6px}
+ .lessonbar{padding-top:max(7px,env(safe-area-inset-top))}
+ #learnFoot{padding-bottom:max(7px,env(safe-area-inset-bottom))}
+ #lesson .lessonbar button{min-width:65px;padding:6px;font-size:14px}
+ .lessonbar>div{font-size:16px}
+ #paper{padding:18px}
+ #lesson .choice{font-size:16px;gap:9px;padding:10px}
+ #lesson .choice:before{width:28px;height:28px}
+ #lesson .teach,.reportLearn p{font-size:16px}
+ #learnFoot button{padding:8px 12px;font-size:15px}
+ #jacket .startChoices button{font-size:14px;padding:6px 11px}
+ #jacket #startLearn{flex:none}
+ .copyLearn p{font-size:19px}
+}
+@media(max-width:730px){
+ .storyLearn{display:block}
+ .sceneLearn{position:static;margin-bottom:18px}
+ .sceneLearn img+img{display:none}
+}
+#jacket #openLabel{background:#ffda77;color:#142737;min-width:160px}
+#views #guided{background:#32445b;gap:5px}
+#views #guided[aria-checked=true]{background:#ffda77;color:#132737}
+#lesson[open]{width:min(780px,95vw);height:min(760px,92vh)}
+#lesson .vocab{margin-top:16px;font:600 15px system-ui}
+#lesson .vocab button{margin:3px;padding:6px 12px}
+@media(max-width:1540px){#guided .longName{display:none}}
+@media(max-width:960px){#views button{padding-inline:6px;gap:3px}}
+@media(max-width:400px){#views button{padding-inline:6px}#views svg{display:none}}
+#stage{grid-area:pages;display:flex;min-width:0;min-height:0;overflow:hidden}
+body #stage main{flex:1;min-width:0;min-height:0}
+#settings #guided{display:block;width:100%;margin:10px 0;padding:12px;font-weight:700}
+#settings #guided[aria-checked=true]{background:#9dece0;color:#133938}
+#lesson[hidden]{display:none}
+#stage #lesson[open]{align-self:center;width:clamp(315px,27vw,450px);height:calc(100% - 20px);max-height:850px;margin:8px 12px 8px 6px;flex:none;border-radius:20px;box-shadow:0 10px 32px #02091955;text-align:left}
+#lesson .lessonbar,#lesson #learnFoot{padding:8px;gap:6px}
+#lesson .lessonbar button,#lesson #learnFoot button{font-size:14px;min-width:0;padding:8px 12px;min-height:44px}
+#lesson .lessonbar>div{font-size:16px}
+#lesson #paper{padding:16px}
+#lesson h2{font-size:clamp(21px,1.55vw,27px);margin:8px 0 12px}
+#lesson .teach,#lesson .note,#lesson .reportLearn p{font-size:15px;line-height:1.38;margin-bottom:12px}
+#lesson .note:not(:empty){padding:10px;margin-top:10px}
+#lesson .choice{padding:9px;gap:8px;font-size:15px;line-height:1.32}
+#lesson .choice:before{width:27px;height:27px;font-size:14px}
+#lesson .picks{gap:7px}
+#lesson .vocab{margin-top:8px;font-size:14px}
+#lesson .vocab button{font-size:14px;padding:6px 9px;min-height:40px}
+#lesson .scores div{font-size:12px;padding:10px 3px}
+#lesson .scores strong{font-size:22px}
+#lesson #restoreQuestion,#lesson.folded>:not(#restoreQuestion){display:none}
+#stage #lesson.folded{width:auto;height:auto;background:transparent;position:absolute;bottom:8px;right:8px;z-index:7}
+#lesson.folded #restoreQuestion{display:block}
+#stage{position:relative}
+@media(orientation:portrait),(max-width:670px){
+ #stage{flex-direction:column}
+ #stage #lesson[open]:not(.folded){width:min(96%,760px);height:48%;margin:4px auto 6px;border-radius:16px}
+ #lesson #paper{padding:10px 14px}
+ #lesson .lessonbar,#lesson #learnFoot{padding:4px 8px}
+ #lesson .lessonbar span{display:none}
+ #lesson .lessonbar>div{font-size:15px}
+ #lesson h2{font-size:20px}
+ #lesson .teach{font-size:14px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #stage #lesson[open]:not(.folded){width:42%;margin:2px;height:calc(100% - 4px)}
+ #lesson .lessonbar,#lesson #learnFoot{padding:2px 6px}
+ #lesson .lessonbar span{display:none}
+ #lesson #paper{padding:10px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #lesson[open]:not(.folded){animation:arrive .25s ease-out}
+ @keyframes arrive{from{opacity:.2;transform:translateY(14px)}}
+}
+#settings #guided .longName{display:inline}
+#lesson .vocab button{display:inline-flex}
+#lesson .lessonbar .seePage{display:none}
+@media(max-height:500px),(orientation:portrait){
+ #lesson .lessonbar .seePage{display:flex}
+ #lesson .lessonbar>div{display:none}
+ #lesson .lessonbar button{padding:6px 9px;font-size:14px}
+ #lesson #learnFoot .again.reread{display:none}
+ #lesson #learnFoot.solo{display:none}
+}
+@media(max-width:670px) and (orientation:landscape){
+ #stage{flex-direction:row}
+ #stage #lesson[open]:not(.folded){width:49%;height:calc(100% - 4px);margin:2px}
+ #lesson .lessonbar button{min-width:0;font-size:13px;padding:5px}
+}
+@media(max-height:670px) and (orientation:portrait){
+ #stage #lesson[open]:not(.folded){height:53%}
+}
+#moreChoices{font:700 12px/20px system-ui;text-align:center;background:#edf4ed;color:#16554c;flex:none}
+body #stage main{display:flex;flex-direction:column;align-items:center;justify-content:center}
+#book{flex:none}
+#questionLinks{display:flex;width:var(--linkWidth,100%);flex:none;height:48px;align-items:flex-end;justify-content:center}
+#questionLinks:empty{display:none}
+#questionLinks .answerLink{background:#f9fcff;color:#075ab8;font:700 clamp(13px,1vw,16px) system-ui;text-decoration:underline;text-underline-offset:3px;border:none;border-radius:0;flex:1;min-width:0;min-height:40px;padding:0 2px;touch-action:manipulation}
+#questionLinks .answerLink:first-child{border-radius:0 0 0 9px}
+#questionLinks .answerLink:last-child{border-radius:0 0 9px 0}
+#questionLinks .answerLink+.answerLink{border-left:1px solid #cad7de}
+#questionLinks .answerLink:hover{background:#def0ff}
+#lesson .lessonbar>div{display:flex}
+#lesson #leaveLearn{order:3;font:400 30px/1 system-ui;padding:2px;min-width:44px}
+#lesson .lessonbar>div{order:1;align-items:start}
+#lesson #listenLearn{order:2;margin-left:auto}
+@media(max-width:560px){#questionLinks .answerLink{white-space:normal;font-size:13px}}
+#questionLinks>span{flex:1;padding:0 2px}#lesson .reportLearn p{margin-bottom:9px}
+body.phone{grid-template-areas:"tools" "pages" "nav";grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
+.phone #views,.phone #larger,.phone #expand,.phone header .wide,.phone .brand,.phone #reveal{display:none!important}
+.phone header,.phone footer{display:flex;justify-content:center;gap:5px;padding:5px 6px}
+.phone header{padding-top:max(5px,env(safe-area-inset-top))}
+.phone footer{padding-bottom:max(5px,env(safe-area-inset-bottom))}
+.phone #contents{width:43px;padding:0}
+.phone footer #progress{width:auto;flex:1;min-width:0;max-width:410px}
+.phone #count,.phone #subcount{font:700 12px/1.1 system-ui}
+.phone #subcount:not(:empty){display:block;color:#ffdb8a}
+.phone #jump{height:18px;display:block;margin:0 auto}
+.phone footer #prev,.phone footer #next{min-height:44px;min-width:74px;padding:0 10px;font-size:16px}
+.phone #book .read{overflow:hidden;scrollbar-gutter:auto;padding:16px 18px;line-height:1.39;touch-action:pan-y pinch-zoom}
+.phone .flow{height:100%;width:100%;overflow:hidden;column-count:1;column-fill:auto;column-gap:0;overflow-wrap:anywhere;overscroll-behavior:none}
+.phone #book .flow p{margin:0 0 .48em;orphans:2;widows:2}
+.phone #book .flow .label,.phone #book .flow .heading{break-after:avoid;line-height:1.16}
+.phone #book .flow .heading{font-size:1.32em}
+.phone #book .flow .art{break-inside:avoid;margin:0 0 12px}
+.phone #book .flow .art img{display:block;width:100%;height:auto;max-height:calc(100dvh - 240px);object-fit:contain}
+.phone #book .flow .question,.phone #book .flow .visual-question,.phone #book .flow .practice{break-inside:avoid;padding:9px}
+.phone #questionLinks .answerLink{font-size:16px;min-height:44px;background:#fefcf5}
+.phone #stage #lesson[open]{position:absolute;z-index:15;inset:auto 3px 0;width:calc(100% - 6px);height:85%;max-height:100%;margin:0;border:1px solid #155b51;box-shadow:0 0 0 150vmax #09162887}
+.phone #stage.learning main{pointer-events:none}
+@media(max-height:500px){
+ .phone #stage #lesson[open]{height:100%}
+ .phone #book .read{padding:8px 16px;line-height:1.28}
+ .phone #book .flow .art img{max-height:calc(100dvh - 205px)}
+}
+@media(max-width:370px){.phone header{gap:2px;padding-inline:1px}.phone #talk{font-size:13px;padding:0 6px}.phone #book .read{padding:10px 13px}}
+.phone .answerLink{-webkit-tap-highlight-color:transparent}
+.phone #stage.learning #questionLinks{visibility:hidden}
+.phone #book .flow{position:relative}
+.phone #book .flow .art img{max-height:var(--artLimit)}
+.phone #book .flow .art{max-height:var(--artLimit)}
+.phone #book .flow .art .zoomArt{bottom:4px;right:4px}
+.phone #guideAgain{display:none}

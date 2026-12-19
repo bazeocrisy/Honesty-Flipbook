@@ -48,13 +48,19 @@ div.art.fixed{z-index:1}
 .art:after{opacity:0}
 .art:focus-visible:after,.art:hover:after{opacity:1}
 @media(hover:none){.art:after{opacity:.8}}
-</style><link rel="stylesheet" href="view.css?v=guide3">
-<canvas aria-hidden=true></canvas><header><div class=brand><svg viewBox="0 0 48 40" fill="#ffce54"><path d="M3 11Q15 9 22 17V37Q14 31 3 32ZM45 11Q33 9 26 17V37Q34 31 45 32Z"/><path fill="#fff2ba" d="M24 0l2 5 5 1-5 2-2 5-2-5-5-2 5-1zM10 1l1 3 3 1-3 1-1 3-1-3-3-1 3-1zM37 2l1 2 3 1-3 1-1 2-1-2-3-1 3-1z"/></svg><span>Storytime</span></div>
+</style><link rel="stylesheet" href="view.css?v=phone1">
+<link rel="stylesheet" href="learn.css?v=phone1"><canvas aria-hidden=true></canvas><header><div class=brand><svg viewBox="0 0 48 40" fill="#ffce54"><path d="M3 11Q15 9 22 17V37Q14 31 3 32ZM45 11Q33 9 26 17V37Q34 31 45 32Z"/><path fill="#fff2ba" d="M24 0l2 5 5 1-5 2-2 5-2-5-5-2 5-1zM10 1l1 3 3 1-3 1-1 3-1-3-3-1 3-1zM37 2l1 2 3 1-3 1-1 2-1-2-3-1 3-1z"/></svg><span>Storytime</span></div>
 <button id=talk></button><button id=stop class=icon aria-label="Stop reading" hidden>■</button>
 <button id=pace aria-haspopup=dialog disabled>🐶</button><button id=contents aria-label="Contents and bookmarks"><span class=wide>Contents</span></button>
 <button id=mark class=icon aria-label="Bookmark this page"></button><button id=options title="Change view, text size or voice" class=icon aria-label="Reading settings">Aa</button></header>
-<main><button id="larger" hidden>Big text</button><div id=book aria-label="Tap the left or right edge to turn a page. Tap the center for controls."></div><div role=status id=status></div></main>
-<footer><button id=prev>Back</button><div id=progress><span aria-live=polite id=count></span><input type=range aria-label="Go to page" id=jump min=1></div><button id=next>Next</button><button id="expand" title="Full screen" aria-label="Full screen"></button></footer><button id="reveal" aria-label="Show reading controls"></button>
+<nav id="views" aria-label="Page layout">
+<button id="single" title="Single page" aria-label="Single page"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/></svg>Single</button>
+<button id="spread" title="Two pages" aria-label="Two pages"><svg viewBox="0 0 24 24"><path d="M12 5Q7 2 1 4V20Q7 18 12 21Q17 18 23 20V4Q17 2 12 5V21"/></svg>Two pages</button>
+<button id="fit" title="Fit to screen" aria-label="Fit to screen"><svg viewBox="0 0 24 24"><path d="M3 8V3H8M16 3H21V8M21 16V21H16M8 21H3V16"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>Fit<span> to screen</span></button></nav><div id="stage"><main><button id="larger" hidden>Big text</button><div id=book aria-label="Tap the left or right edge to turn a page. Tap the center for controls."></div><div id="questionLinks"></div><div role=status id=status></div></main><aside hidden id="lesson" aria-label="Reading questions">
+<div class="lessonbar"><button id="leaveLearn" aria-label="Close questions">×</button><div><strong>Let’s think!</strong><span>Reading</span></div><button id="listenLearn">Listen</button></div>
+<div id="trail" aria-hidden="true"></div><section id="paper" tabindex="-1"></section><div id="learnFoot"></div>
+</aside></div>
+<footer><button id=prev>Back</button><div id=progress><span aria-live=polite id=count></span><span id="subcount"></span><input type=range aria-label="Go to page" id=jump min=1></div><button id=next>Next</button><button id="expand" title="Full screen" aria-label="Full screen"></button></footer><button id="reveal" aria-label="Show reading controls"></button>
 <dialog id="jacket" aria-label="The Story I Had to Keep Straight, front cover">
 <div class="stand">
 <div class="binding">
@@ -68,7 +74,7 @@ div.art.fixed{z-index:1}
 <span class="credit"><i>by</i> Christopher L. Bazemore Sr.</span>
 </span></button>
 </div>
-<button id="openLabel">Open book</button>
+<div class="startChoices"><button id="openLabel">Open Book</button></div>
 </div></dialog>
 <dialog id="backCover" aria-label="Back cover">
  <div class="endStage">
@@ -81,8 +87,9 @@ div.art.fixed{z-index:1}
  <div class="row"><h2 id="libTitle">My Bookshelf</h2><button class="icon" aria-label="Close bookshelf">×</button></div>
  <button id="returnBook"><img alt="" id="shelfArt"><span><small>TRUTH &amp; COURAGE · BOOK ONE</small><strong>The Story I Had to Keep Straight</strong><span>Christopher L. Bazemore Sr.</span><b>✓ Completed</b></span></button>
 </dialog>
-<dialog id=menu><div class=row><h2>Contents</h2><button class=icon aria-label=Close>×</button></div><div id=list></div></dialog>
-<dialog id=settings><div class=row><h2>Reading settings</h2><button class=icon aria-label=Close>×</button></div><button id="guideAgain">Show me where to tap</button><p>Page view</p><div class=row><button data-view=print>Flipbook</button><button data-view=read>Big text</button></div><p>Text size (switches to Big text)</p><div class=row><button id=less aria-label="Smaller text">A−</button><span id=size></span><button id=more aria-label="Larger text">A+</button></div><label><input type=checkbox id=still> Turn pages without motion</label><p>Read to Me</p><label>Voice <select id=voice style="font:inherit;padding:6px"><option value=book selected>Computer · Full book</option><option value=alicia>Alicia · Page 6 excerpt</option><option value=auto>Device voice</option></select></label><details><summary>Download or print</summary><a id=pdf href=pdf.html target=_blank rel=noopener>Open printable PDF in a new tab ↗</a></details></dialog>
+<dialog id=menu><div class=row><h2>Contents</h2><button class=icon aria-label=Close>×</button></div><button id="menuLearn">My progress</button><div id=list></div></dialog>
+<dialog id=settings><div class=row><h2>Reading settings</h2><button class=icon aria-label=Close>×</button></div><button id="guided" role="switch" aria-checked="true">Guided Reading · On</button><button id="guideAgain">Show me where to tap</button><p>Page view</p><div class=row><button data-view=print>Flipbook</button><button data-view=read>Big text</button></div><p>Big text size (allows scrolling)</p><div class=row><button id=less aria-label="Smaller text">A−</button><span id=size></span><button id=more aria-label="Larger text">A+</button></div><label><input type=checkbox id=still> Turn pages without motion</label><p>Read to Me</p><label>Voice <select id=voice style="font:inherit;padding:6px"><option value=book selected>Computer · Full book</option><option value=alicia>Alicia · Page 6 excerpt</option><option value=auto>Device voice</option></select></label><details><summary>Download or print</summary><a id=pdf href=pdf.html target=_blank rel=noopener>Open printable PDF in a new tab ↗</a></details></dialog>
 <dialog id=paceMenu aria-labelledby=paceTitle><div class=row><h2 id=paceTitle>Pick a reading buddy</h2><button class=icon aria-label=Close>×</button></div><div id=modes role=group aria-label="Choose a reading buddy"></div><button id=listen>Play Alicia’s sample</button><output id=sampleTime aria-live=off>Tap a buddy to change the pace.</output></dialog>
 <dialog id=excerpt aria-label="Listen to Alicia"><div class=row><h2>Listen to Alicia</h2><button class=icon aria-label=Close>×</button></div><p>Alicia has recorded the start of page 6. Want to hear it?</p><button id=goAlicia style="width:100%;background:#93eddd">Go to page 6 and listen</button></dialog>
-<dialog id="picture" aria-label="Illustration viewer"><div class="tools"><button data-magnify="fit">Fit</button><button data-magnify="1">Actual Pixels</button><button data-magnify="2">200%</button><button id="closeArt" aria-label="Close illustration">Close ×</button></div><div id="viewport" class="zoomFrame" tabindex="0" aria-label="Illustration, drag or use arrow keys to pan"></div><div id="detailsText" role="status"></div></dialog><script src="compat.js"></script><script src="optics.js?v=guide3"></script><script src="reader.js?v=guide3"></script></html>
+<dialog id="picture" aria-label="Illustration viewer"><div class="tools"><button data-magnify="fit">Fit</button><button data-magnify="1">Actual Pixels</button><button data-magnify="2">200%</button><button id="closeArt" aria-label="Close illustration">Close ×</button></div><div id="viewport" class="zoomFrame" tabindex="0" aria-label="Illustration, drag or use arrow keys to pan"></div><div id="detailsText" role="status"></div></dialog><dialog id="wordCard" aria-labelledby="wordTitle"></dialog>
+<script src="compat.js"></script><script src="optics.js?v=fit4"></script><script src="reader.js?v=phone1"></script><script src="questions.js?v=phone1"></script><script src="learn.js?v=phone1"></script></html>
