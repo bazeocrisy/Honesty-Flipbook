@@ -36,7 +36,7 @@
 .quizLearn .teach,.reportLearn p{font:500 18px/1.45 system-ui;color:#455c58;margin:0 0 20px}
 .picks{counter-reset:letters;display:grid;gap:10px}
 #lesson .choice{counter-increment:letters;width:100%;display:flex;align-items:center;justify-content:start;gap:12px;background:white;border:2px solid #d6e1d7;color:#193630;text-align:left;padding:12px;font-size:18px;font-weight:600}
-#lesson .choice:before{content:counter(letters,upper-alpha);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:none;background:#e7f1ed;color:#255c51;font-size:16px}
+#lesson .choice:before{content:counter(letters);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:none;background:#e7f1ed;color:#255c51;font-size:16px}
 #lesson .choice:not(:disabled):hover{border-color:#80b4a6}
 #lesson .choice.retry{border-color:#efb64f;background:#fff6de}
 #lesson .choice:disabled{opacity:.7;cursor:default}
@@ -169,7 +169,7 @@ body.phone{grid-template-areas:"tools" "pages" "nav";grid-template-columns:minma
 .phone #jump{height:18px;display:block;margin:0 auto}
 .phone footer #prev,.phone footer #next{min-height:44px;min-width:74px;padding:0 10px;font-size:16px}
 .phone #book .read{overflow:hidden;scrollbar-gutter:auto;padding:16px 18px;line-height:1.39;touch-action:pan-y pinch-zoom}
-.phone .flow{height:100%;width:100%;overflow:hidden;column-count:1;column-fill:auto;column-gap:0;overflow-wrap:anywhere;overscroll-behavior:none}
+.phone .flow{height:100%;width:100%;overflow:hidden;display:flex;flex-direction:column;scroll-behavior:auto;overflow-anchor:none;overflow-wrap:anywhere;overscroll-behavior:none}
 .phone #book .flow p{margin:0 0 .48em;orphans:2;widows:2}
 .phone #book .flow .label,.phone #book .flow .heading{break-after:avoid;line-height:1.16}
 .phone #book .flow .heading{font-size:1.32em}
@@ -192,3 +192,7 @@ body.phone{grid-template-areas:"tools" "pages" "nav";grid-template-columns:minma
 .phone #book .flow .art{max-height:var(--artLimit)}
 .phone #book .flow .art .zoomArt{bottom:4px;right:4px}
 .phone #guideAgain{display:none}
+
+.phone #book .flow>*{flex:none;min-width:0}
+.phone #book .flow::after{content:"";flex:0 0 100%}
+.phone #progress{min-height:46px}

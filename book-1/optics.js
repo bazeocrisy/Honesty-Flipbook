@@ -8,7 +8,16 @@ window.Optics=(()=>{
  function preview(img,rec,width) {
   img.width=rec.native[0];img.height=rec.native[1];img.decoding='async';if(img.fetchPriority!=='low')img.fetchPriority='high'
   img.sizes=Math.max(1,Math.ceil(width))+'px'
-  img.onerror=()=>{img.onerror=()=>{img.onerror=null;img.alt='Image unavailable. Open to retry. '+img.alt};img.removeAttribute('srcset');img.src=rec.zoom.src}
+  // If a remote responsive image fails, retain the approved local display
+  // asset. The full-resolution master remains available through explicit zoom.
+  const fallback=rec.display.filter(d=>!/^https?:\/\//i.test(d.src)).sort((a,b)=>b.width-a.width)[0]
+  img.onerror=()=>{
+   img.removeAttribute('srcset')
+   const fail=()=>{img.onerror=null;img.alt='Image unavailable. Open to retry. '+img.alt}
+   if(fallback&&img.currentSrc!==new URL(fallback.src,location.href).href){
+    img.onerror=fail;img.src=fallback.src
+   }else fail()
+  }
   img.srcset=srcset(rec);img.src=rec.display.find(v=>v.width>=width)?.src||rec.display[rec.display.length-1].src
  }
  async function hash(bytes){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('')}

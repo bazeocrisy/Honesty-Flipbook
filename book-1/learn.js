@@ -51,7 +51,7 @@
  const members=g=>activities.map((a,i)=>i).filter(i=>!g||group(activities[i][0])===g)
  const complete=g=>members(g).every(i=>progress.done.includes(i))
  const steps=[6,8,10,12,13,14].flatMap(page=>[{page},...activities.flatMap((a,i)=>a[0]===page?[{page,i}]:[])])
- const storeKey='readlearn.honesty.chapter1.v1'
+ const storeKey='readlearn.honesty.alicia.preview.v1'
  const fresh=()=>({step:0,done:[],missed:[],seen:[]})
  let progress=fresh(),fromCover=false,review=false,spoken='',speaking=false,voiceID=0,storeOK=true
  try{const old=JSON.parse(localStorage.getItem(storeKey));if(old&&Number.isInteger(old.step)&&old.step>=0&&old.step<=steps.length&&['seen','done','missed'].every(k=>Array.isArray(old[k])))progress=old}catch{}
@@ -59,9 +59,37 @@
   try{localStorage.setItem(storeKey,JSON.stringify(progress))}catch{storeOK=false}
   $('#menuLearn').textContent='My progress · '+progress.done.length+'/'+activities.length
  }
+ const questionAudio=new Audio()
+ questionAudio.preload='none'
+ let returnToStory=false,quizSrc='',feedbackShown=false
+ function labelQuestionAudio(playing=false){
+  listen.textContent=playing?'Stop':feedbackShown?'Replay question':'Listen'
+  const label=playing?'Stop question narration':feedbackShown?'Replay question with Alicia':'Listen to Alicia read the question'
+  listen.title=label
+  listen.setAttribute('aria-label',label)
+ }
+ function readQuestion(){
+  stopReading()
+  if(!quizSrc)return
+  const id=voiceID
+  const failed=()=>{
+   if(id!==voiceID)return
+   stopReading()
+   const msg=$('#speechMsg')
+   if(msg)msg.textContent='Tap '+listen.textContent+' to try again.'
+  }
+  questionAudio.onerror=failed
+  questionAudio.onended=()=>{if(id===voiceID)stopReading()}
+  questionAudio.src=quizSrc
+  questionAudio.playbackRate=prefs.rate
+  labelQuestionAudio(true)
+  questionAudio.play().catch(failed)
+ }
  function stopReading(){
+  questionAudio.pause()
+  questionAudio.onerror=questionAudio.onended=null
   voiceID++;if(speaking)window.speechSynthesis?.cancel()
-  speaking=false;listen.textContent='Listen'
+  speaking=false;labelQuestionAudio()
  }
  function speak(text){
   stopReading()
@@ -78,9 +106,8 @@
   }
   next()
  }
- listen.onclick=()=>speaking?stopReading():speak(spoken)
- listen.hidden=!window.speechSynthesis||!window.SpeechSynthesisUtterance
- listen.title='Listen with the device voice'
+ listen.onclick=()=>questionAudio.paused?readQuestion():stopReading()
+ labelQuestionAudio()
  function button(parent,label,cls,fn){
   const item=el('button');item.textContent=label;item.className=cls;item.onclick=fn;parent.append(item);return item
  }
@@ -89,7 +116,7 @@
   if(!progress.seen.includes(w)){progress.seen.push(w);saveLesson()}
   const [meaning,example,prompt]=words[w]
   card.innerHTML='<small>WORD HELP</small><h2 id="wordTitle">'+w+'</h2><p>'+meaning+'</p><blockquote>'+example+'</blockquote><p>'+prompt+'</p>'
-  if(!listen.hidden)button(card,'Hear the word','hear',()=>speak(w))
+  if(window.speechSynthesis&&window.SpeechSynthesisUtterance)button(card,'Hear with device voice','hear',()=>speak(w))
   button(card,'Back to reading','primary',()=>card.close())
   card.showModal()
  }
@@ -111,7 +138,7 @@
    }
    note.className='note '+(ok?'yes':'hint')
    note.textContent=ok?'That’s it! '+why:hints[j]+' Try again.'
-   spoken=note.textContent
+   spoken=note.textContent;feedbackShown=true;labelQuestionAudio()
    if(ok){
     foot.classList.remove('solo');const next=button(foot,queue.length?'Next question':complete(group(pg))?'See my report':'Done','primary',advance)
     next.focus({preventScroll:true})
@@ -160,7 +187,7 @@
   return activities.map((a,i)=>i).filter(i=>activities[i][0]>=lo&&activities[i][0]<=hi&&!progress.done.includes(i))
  }
  function draw(){
-  foot.classList.remove('solo');stopReading();paper.replaceChildren();foot.replaceChildren()
+  foot.classList.remove('solo');feedbackShown=false;stopReading();paper.replaceChildren();foot.replaceChildren()
   $('#trail').style.setProperty('--done',100*progress.done.length/activities.length+'%')
   index=queue.shift()
   $('.lessonbar span').textContent=index===undefined&&!visual[active]?'My progress':'Page '+active
@@ -172,6 +199,9 @@
   const msg=el('div');msg.id='speechMsg';msg.setAttribute('role','status');paper.append(msg)
   if(!storeOK)msg.textContent='Progress is only available while this tab stays open.'
   paper.scrollTop=0;requestAnimationFrame(hint)
+  quizSrc=index!==undefined?'quiz/q'+index+'.mp3':visual[active]?'quiz/p'+active+'.mp3':''
+  listen.hidden=!quizSrc
+  if(returnToStory&&quizSrc)readQuestion()
  }
 
  let last='',active=null
@@ -202,7 +232,7 @@
   }
   box.querySelector('h2').textContent=text;paper.append(box);spoken=box.innerText
   button(foot,'Show an example','primary',()=>{
-   stopReading();const note=el('div');note.className='note yes';note.textContent=spoken=visual[active];box.append(note)
+   stopReading();const note=el('div');note.className='note yes';note.textContent=spoken=visual[active];box.append(note);feedbackShown=true;labelQuestionAudio()
    foot.replaceChildren();button(foot,'Done','primary',exit);paper.scrollTop=paper.scrollHeight
   })
  }
@@ -227,7 +257,8 @@
  }
  function openPage(pg){
   if(turn)return
-  if(state==='playing')talk.onclick()
+  if(modal.hidden)returnToStory=state==='playing'
+  if(state==='playing'){player.pause();checkpoint();state='paused';voiceUI()}
   hideGuide();active=pg
   queue=remaining(pg,pg)
   if(!queue.length&&!visual[pg]){
@@ -239,8 +270,11 @@
   if(queue.length||complete(group(active))){draw();paper.focus({preventScroll:true})}
   else exit()
  }
- function exit(){
+ function exit(restore=true){
+  const resumeNow=restore!==false&&returnToStory&&state==='paused'&&fileMode
+  returnToStory=false;quizSrc=''
   const pg=active;stopReading();active=null;display(false)
+  if(resumeNow)playFile(current,true)
   links.querySelector('[data-page="'+pg+'"]')?.focus({preventScroll:true})
  }
  const more=el('div')
@@ -256,7 +290,12 @@
  }
 
  function finish(){exit()}
- window.study={sync,hush:stopReading,activePage:()=>modal.hidden||active===null?null:active-1}
+ window.study={sync,hush:stopReading,
+  isOpen:()=>!modal.hidden,
+  stopAll(){returnToStory=false;stopReading()},
+  leaveForTurn(){if(modal.hidden)return false;const on=returnToStory;exit(false);return on},
+  resumeStory(){exit(false);talk.onclick()},
+activePage:()=>modal.hidden||active===null?null:active-1}
  $('#menuLearn').onclick=()=>{
   $('#menu').close();stopVoice()
   active=null;queue=[];display(true);draw()

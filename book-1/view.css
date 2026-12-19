@@ -226,3 +226,9 @@ body #views{grid-area:views;justify-self:start}
  #views button{min-height:34px}
  body #views{margin-block:2px}
 }
+
+/* Narration highlight aligned to the 648×720 print page coordinates. */
+#book .print-reading{position:absolute;pointer-events:none;z-index:3;background:rgba(255,211,64,.55);mix-blend-mode:multiply;border-radius:3px}
+
+/* Reader controls appear only when the opening cover no longer owns input. */
+body:has(#jacket[open]) :is(header,footer,#views,#reveal,#questionLinks,#larger){visibility:hidden}

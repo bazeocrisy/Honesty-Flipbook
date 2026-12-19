@@ -1,24 +1,72 @@
-const $=s=>document.querySelector(s), el=t=>document.createElement(t), book=$('#book'),main=$('main'),talk=$('#talk'),jump=$('#jump'),mark=$('#mark'),still=$('#still'),synth=window.speechSynthesis;
+const $=s=>document.querySelector(s), el=t=>document.createElement(t), book=$('#book'),main=$('main'),talk=$('#talk'),jump=$('#jump'),mark=$('#mark'),still=$('#still');
 function icon(path){return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+path+'"/></svg>'}
 $('#contents').insertAdjacentHTML('afterbegin',icon('M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2'))
 mark.innerHTML=icon('M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17 5 22Z')
 function sky(){}
-let b,pages,n,pos=0,start=0,pair,read,prefs={},key,turn,token=0,state='idle',queue=[],part=0,notice,ready=false;
+let b,pages,n,pos=0,start=0,pair,read,prefs={},key,turn,token=0,state='idle',notice,ready=false;
 const motion=matchMedia('(prefers-reduced-motion:reduce)'),valid=i=>Number.isInteger(i)&&i>=0&&i<n;
 let mobile=false,leaf=0,leafCount=1,leafPage=-1,backLeaf=false
 function isPhone(){return Math.min(innerWidth,innerHeight)<600&&innerWidth<1050}
+// Use actual vertical line positions. A WebKit column may overflow below
+// the viewport without increasing scrollWidth, even with more text left.
+let stops=[], spans=new Map(), observedFlow,reflowFrame=0
+const reflow=typeof ResizeObserver==='function'?new ResizeObserver(()=>{
+ // Pagination writes sizes on the observed flow. Defer those writes until
+ // after ResizeObserver's delivery cycle to avoid recursive resize warnings.
+ if(reflowFrame)return
+ reflowFrame=requestAnimationFrame(()=>{
+  reflowFrame=0
+  if(!mobile||!read||turn||!observedFlow?.isConnected)return
+  paginate();highlight()
+ })
+}):null
+function measureScreens(f){
+ const height=f.clientHeight-3
+ stops=[0];spans=new Map()
+ const base=f.getBoundingClientRect().top-f.scrollTop
+ for(const child of f.children){
+  const box=child.getBoundingClientRect(),top=box.top-base,bottom=box.bottom-base
+  let parts=[]
+  const next=child.nextElementSibling
+  let needed=bottom
+  if(next?.tagName==='P' && (child.matches('.label,.heading') ||
+    (pos===2&&child.matches('p.text')&&child.textContent.length<20))){
+   const through=next.getBoundingClientRect().bottom-base
+   if(through-top<=height)needed=through
+  }
+  if(needed>stops[stops.length-1]+height && top>stops[stops.length-1]+1)stops.push(Math.floor(top))
+  parts.push({screen:stops.length-1,at:0})
+  if(box.height>height&&child.tagName==='P'){
+   const range=document.createRange();range.selectNodeContents(child)
+   const lines=Array.from(range.getClientRects()).filter(r=>r.height>0)
+   for(let j=1;j<lines.length;j++){
+    if(lines[j].bottom-base<=stops[stops.length-1]+height)continue
+    stops.push(Math.floor((lines[j-1].bottom+lines[j].top)/2-base))
+    parts.push({screen:stops.length-1,at:j/lines.length})
+   }
+  }
+  spans.set(child,parts)
+ }
+ leafCount=stops.length
+}
 function paginate(target){
  if(!mobile||!read||!ready)return
  const f=book.querySelector('.flow')
- if(!f||!f.clientWidth)return
+ if(!f||!f.clientWidth||f.clientHeight<40)return
  f.style.setProperty("--artLimit",Math.max(64,f.clientHeight-16)+"px")
- leafCount=Math.max(1,Math.round(f.scrollWidth/f.clientWidth))
+ if(observedFlow!==f){
+  reflow?.disconnect();observedFlow=f;reflow?.observe(f)
+  for(const child of f.children)reflow?.observe(child)
+ }
+ measureScreens(f)
  if(leafPage!==pos){
   leaf=backLeaf?leafCount-1:prefs.screen?.page===pos?prefs.screen.leaf:0
   backLeaf=false;leafPage=pos
  }
  leaf=Math.min(leafCount-1,Math.max(0,target??leaf))
- f.scrollLeft=leaf*f.clientWidth
+ f.scrollTop=stops[leaf]
+ const cutoff=stops[leaf+1]??Infinity
+ f.style.clipPath='inset(0 0 '+Math.max(0,f.clientHeight+f.scrollTop-cutoff)+'px 0)'
  prefs.screen={page:pos,leaf}
  $('#count').textContent='Page '+(pos+1)+' of '+n
  $('#subcount').textContent=leafCount>1?'Part '+(leaf+1)+' of '+leafCount:''
@@ -26,42 +74,76 @@ function paginate(target){
  $('#next').textContent=pos===n-1&&leaf===leafCount-1?'Close':'Next'
  save()
 }
-function followLine(node){
+function followLine(node,i){
  const f=node.closest('.flow')
  if(!f||!mobile)return false
- const rect=node.getClientRects()[0]
- if(rect)paginate(Math.round((rect.left-f.getBoundingClientRect().left+f.scrollLeft)/f.clientWidth))
+ const parts=spans.get(node)
+ if(!parts)return false
+ const cues=times[current],end=cues[i+1]??player.duration
+ const fraction=(player.currentTime-cues[i])/(end-cues[i])
+ let dest=parts[0].screen
+ for(const part of parts)if(part.at<=fraction)dest=part.screen
+ if(dest!==leaf||Math.abs(f.scrollTop-stops[dest])>1)paginate(dest)
  return true
 }
-function save(){try{localStorage.setItem(key,JSON.stringify({...prefs,pos}))}catch{}}
+function save(){try{localStorage.setItem(key,JSON.stringify({...prefs,pos,manualLayout}))}catch{}}
 function say(t){clearTimeout(notice);$('#status').textContent=t;notice=setTimeout(()=>$('#status').textContent='',3800)}
 function voiceUI(){talk.innerHTML=state==='idle'?icon('M3 14v-2a9 9 0 0 1 18 0v2M3 13h4v8H5q-2 0-2-2zM21 13h-4v8h2q2 0 2-2z')+'Read to Me':state==='playing'?'Ⅱ Pause':'Resume';$('#stop').hidden=state==='idle'}
-let times=[],player=new Audio(),fileMode=false,current=0
-const excerptIndex=5,aliciaStarts=[0,12,13.97,16.33,19.36]
-function isAlicia(){return $('#voice').value==='alicia'}
-$('#voice').onchange=()=>{stopVoice();prefs.voice=$('#voice').value;prefs.audio=null;save();voiceUI()}
-$('#goAlicia').onclick=()=>{$('#excerpt').close();show(excerptIndex);playFile(excerptIndex)}
+let seekPending=false,times=[],player=new Audio(),fileMode=false,current=0
+player.preload='none'
+const narrationVersion='headings1',headingOffsets=[0.0,0.0,0.0,0.0,0.0,5.302857,2.742857,4.754286,2.742857,4.702041,2.742857,4.832653,2.742857,4.362449,0.0,4.649796,2.847347,5.433469,2.847347,4.780408,2.847347,5.668571,2.847347,4.597551,0.0,5.564082,3.343673,5.668571,3.343673,5.32898,3.343673,5.041633,3.343673,6.321633,3.343673,5.067755,0.0,5.407347,3.082449,5.12,3.082449,4.963265,3.082449,5.355102,3.082449,5.616327,0.0,6.373878,3.63102,6.452245,3.63102,5.485714,3.63102,5.799184,3.63102,5.668571,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]
+const audioURL=i=>pages[i].id+'.mp3?v='+narrationVersion
 
-fetch('times.json').then(r=>r.json()).then(t=>times=t).catch(()=>{})
+function clearHighlight(){
+ book.querySelectorAll('.reading').forEach(v=>v.classList.remove('reading'))
+ book.querySelectorAll('.print-reading').forEach(v=>v.remove())
+}
 function highlight(){
- if(!read||!fileMode||state!=='playing')return
- let i=isAlicia()?2+lastCue(aliciaStarts):lastCue(times[current])
- let node=book.querySelectorAll('p')[i]
- if(!node||node.classList.contains('reading'))return
- $('.reading')?.classList.remove('reading');node.classList.add('reading')
- if(followLine(node))return;let a=node.getBoundingClientRect(),c=book.getBoundingClientRect()
- if(read&&!picture.open&&(a.bottom>c.bottom||a.top<c.top))node.scrollIntoView({block:'center'})
+ if(seekPending||player.seeking||!fileMode||state!=='playing')return
+ const i=lastCue(times[current]),article=book.querySelector('article[data-i="'+current+'"]')
+ if(!article||i<0)return
+ if(!read&&!article.classList.contains('read')){
+  const e=pages[current].elements.filter(v=>v.type==='text')[i]
+  if(!e)return
+  const existing=article.querySelector('.print-reading')
+  if(existing?.dataset.cue===String(i))return
+  clearHighlight()
+  const overlay=el('div');overlay.className='print-reading';overlay.dataset.cue=i
+  overlay.setAttribute('aria-hidden','true')
+  const inset=2
+  Object.assign(overlay.style,{left:Math.max(0,e.x-inset)/648*100+'%',top:Math.max(0,e.y-inset)/720*100+'%',width:Math.min(648-e.x+inset,e.w+2*inset)/648*100+'%',height:Math.min(720-e.y+inset,e.h+2*inset)/720*100+'%'})
+  article.append(overlay)
+  return
+ }
+ let node=article.querySelectorAll('p')[i]
+ if(!node)return
+ if(node.classList.contains('reading')){if(mobile)followLine(node,i);return}
+ clearHighlight();node.classList.add('reading')
+ if(followLine(node,i))return;let a=node.getBoundingClientRect(),c=book.getBoundingClientRect()
+ if(!picture.open&&(a.bottom>c.bottom||a.top<c.top))node.scrollIntoView({block:'center'})
 }
 function checkpoint(){
- if(!fileMode||!ready||player.ended||!Number.isFinite(player.currentTime)||player.currentTime<=0)return
- prefs.audio={page:current,seconds:player.currentTime,voice:prefs.voice}
+ if(!fileMode||!ready||seekPending||player.seeking||player.ended||player.currentSrc!==new URL(audioURL(current),location.href).href||!Number.isFinite(player.currentTime)||player.currentTime<=0)return
+ prefs.audio={page:current,seconds:player.currentTime,voice:prefs.voice,version:narrationVersion}
  save()
 }
 function savedTime(i){
  const a=prefs.audio
- return a&&a.page===i&&a.voice===prefs.voice&&Number.isFinite(a.seconds)&&a.seconds>0?a.seconds:0
+ return a&&a.page===i&&a.voice===prefs.voice&&a.version===narrationVersion&&Number.isFinite(a.seconds)&&a.seconds>0?a.seconds:0
 }
 player.ontimeupdate=()=>{if(fileMode&&state==='playing'){highlight();checkpoint()}}
+// Keep controls in sync with interruptions and headset commands.
+player.onpause=()=>{
+ if(fileMode&&state==='playing'&&player.paused&&!player.ended&&!player.error){
+  checkpoint();state='paused';voiceUI()
+ }
+}
+player.onplaying=()=>{
+ if(!fileMode){player.pause();return}
+ if(state==='paused'&&!player.paused){
+  window.study?.hush();state='playing';voiceUI();highlight()
+ }
+}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)checkpoint()})
 function follow(i){
  const from=start
@@ -72,42 +154,97 @@ function follow(i){
  }
  update()
 }
-function advanceAudio(i,device=false){
+function advanceAudio(i){
  prefs.audio=null
  stopVoice()
  if(i+1>=n){finishBook();return}
 
  follow(i+1)
- if(device)talk.onclick()
- else playFile(i+1)
+ playFile(i+1)
 }
-function playFile(i,resume=false){
- let id=++token;fileMode=true;current=i;state='playing'
+let playbackWatch=0,wantedOffset=0
+const bufferingText='Waiting for narration…'
+function buffering(show){
+ const status=$('#status')
+ if(show){if(!status.textContent)status.textContent=bufferingText}
+ else if(status.textContent===bufferingText)status.textContent=''
+}
+// Some WebKit media pipelines can report playing without advancing the
+// clock. Retry once from the same spot, then require an explicit retry.
+function watchPlayback(id,i,offset,recovered,fail){
+ clearInterval(playbackWatch)
+ let lastTime=player.currentTime,lastProgress=performance.now()
+ const watch=setInterval(()=>{
+  if(id!==token||!fileMode){clearInterval(watch);if(playbackWatch===watch)playbackWatch=0;return}
+  const now=performance.now(),seconds=player.currentTime
+  if(document.hidden||state!=='playing'||player.paused||player.ended||window.study?.isOpen()){
+   lastTime=seconds;lastProgress=now;buffering(false);return
+  }
+  if(seconds!==lastTime&&!seekPending&&!player.seeking){
+   lastTime=seconds;lastProgress=now;buffering(false);return
+  }
+  if(now-lastProgress>=1500)buffering(true)
+  const deadline=player.readyState>=2&&!seekPending&&!player.seeking?2500:12000
+  if(now-lastProgress<deadline)return
+  if(recovered){fail();return}
+  const resumeAt=seekPending||!Number.isFinite(seconds)?offset:seconds
+  playFile(i,false,{offset:Math.max(0,resumeAt),reload:true,recovered:true})
+ },500)
+ playbackWatch=watch
+}
+function playFile(i,resume=false,recovery=null){
+ let id=++token;fileMode=true;current=i;state='playing';buffering(false)
  if(pos!==i)follow(i)
  voiceUI()
- const fail=()=>{if(id!==token)return;stopVoice();say('Playback stopped. Tap Read to Me to retry or choose Device voice in Aa.')}
+ const fail=()=>{
+  if(id!==token)return
+  if(seekPending&&wantedOffset>0)prefs.audio={page:i,seconds:wantedOffset,voice:prefs.voice,version:narrationVersion}
+  stopVoice();save();say('Playback stopped. Tap Read to Me to retry Alicia’s recording.')
+ }
  player.onerror=fail
- if(!resume){
-  let offset=savedTime(i)
-  if(!offset&&mobile&&read&&leaf&&!isAlicia()&&times[i]){
-   const flow=book.querySelector('.flow'),left=flow.getBoundingClientRect().left
-   const cue=[...flow.querySelectorAll('p')].findIndex(node=>Math.abs(node.getClientRects()[0]?.left-left)<2)
-   if(cue>=0)offset=times[i][cue]||0
+ let offset=player.currentTime
+ if(!resume||seekPending){
+  offset=recovery?recovery.offset:resume?wantedOffset:savedTime(i)
+  if(!resume&&!recovery&&!offset&&mobile&&read&&leaf&&times[i]&&book.querySelector(".flow")){
+   const paragraphs=[...book.querySelectorAll('.flow p')]
+   const cue=paragraphs.findIndex(p=>spans.get(p)?.some(part=>part.screen===leaf))
+   if(cue>=0){
+    offset=(times[i][cue]||0)+.015
+    const at=spans.get(paragraphs[cue]).find(part=>part.screen===leaf).at
+    if(at&&times[i][cue+1]>offset)offset+=at*(times[i][cue+1]-offset)
+   }
   }
-  player.src=isAlicia()?'alicia.mp3':pages[i].id+'.mp3'
-  if(offset)player.currentTime=offset
-  if(isAlicia()){clearTimeout(notice);$('#status').textContent='';if(read)book.firstChild.scrollTop=0}
+  const url=audioURL(i),src=new URL(url,location.href).href
+  const applyOffset=()=>{
+   if(id!==token||!fileMode||current!==i||player.currentSrc!==src||player.readyState<1)return
+   const target=offset<player.duration?offset:0
+   if(Number.isFinite(player.duration)&&Math.abs(player.currentTime-target)>.001)player.currentTime=target
+   seekPending=false
+  }
+  seekPending=true;wantedOffset=offset
+  player.onloadedmetadata=applyOffset
+  // A change of screen within the same printed page must not tear down
+  // its decoder and reload the same MP3. Seek within the loaded track.
+  if(!recovery?.reload&&player.currentSrc===src&&player.readyState>=1&&!player.error){
+   applyOffset()
+  }else if(!resume||player.src!==src||player.error){
+   player.src=url
+  }
+  if(read&&!mobile)book.firstChild.scrollTop=0
  }
  player.playbackRate=prefs.rate
  player.onended=()=>{
-  if(id!==token)return
-  if(isAlicia()){prefs.audio=null;stopVoice();save();say('That’s the end of Alicia’s sample.');return}
+  if(id!==token||!fileMode||current!==i||!player.ended)return
   advanceAudio(i)
  }
- player.play().catch(fail)
+ watchPlayback(id,i,offset,Boolean(recovery?.recovered),fail)
+ player.play().catch(error=>{
+  if(error.name==='AbortError'&&player.paused&&state==='paused')return
+  fail()
+ })
 }
 const buddies=[['🐢','Turtle',0.8],['🐶','Puppy',1],['🐇','Rabbit',1.2]],rates=buddies.map(b=>b[2]),pace=$('#pace'),panel=$('#paceMenu'),demo=new Audio(),listen=$('#listen')
-demo.preload='none';demo.src='alicia.mp3'
+demo.preload='none';demo.src='page-06.mp3?v='+narrationVersion
 function changeRate(rate){
  prefs.rate=rate
  for(const a of [player,demo]){
@@ -129,6 +266,7 @@ function openPace(){panel.showModal();$('#modes [aria-pressed=true]').focus()}
 pace.onclick=openPace
 listen.onclick=()=>{
  if(!demo.paused){demo.pause();return}
+ window.study?.hush()
  if(state!=='idle')stopVoice()
  previewing=true
  demo.play().catch(()=>{$('#sampleTime').textContent='Audio unavailable. Try again.'})
@@ -143,28 +281,16 @@ function resetDemo(){
 panel.onclose=()=>{if(!panel.open)resetDemo()}
 new MutationObserver(()=>{if(!panel.open)resetDemo()}).observe(panel,{attributes:true,attributeFilter:['open']})
 
-function stopVoice(){checkpoint();token++;player.pause();if(!fileMode&&state!=='idle')synth?.cancel();fileMode=false;state='idle';voiceUI();$('.reading')?.classList.remove('reading')}
-function speak(){
- if(part>=queue.length){advanceAudio(pos,true);return}
- let [node,str]=queue[part],u=new SpeechSynthesisUtterance(str),id=++token;u.lang=b.language;u.rate=prefs.rate;
- let voices=synth.getVoices().filter(v=>v.lang.startsWith('en'));u.voice=voices.find(v=>v.localService&&v.lang===b.language)||voices.find(v=>v.localService)||voices[0]||null;
- $('.reading')?.classList.remove('reading');if(read){node.classList.add('reading');let a=node.getBoundingClientRect(),c=book.getBoundingClientRect();if(!followLine(node)&&read&&!picture.open&&(a.bottom>c.bottom||a.top<c.top))node.scrollIntoView({block:'center'})}
- u.onend=()=>{if(id===token){part++;speak()}};u.onerror=()=>{if(id===token){stopVoice();playFile(pos)}};synth.speak(u)
-}
+function stopVoice(){buffering(false);clearInterval(playbackWatch);playbackWatch=0;checkpoint();seekPending=false;token++;player.pause();fileMode=false;state='idle';voiceUI();clearHighlight()}
 talk.onclick=()=>{
+ if(window.study?.isOpen()){window.study.resumeStory();return}
  window.study?.hush()
  if(!ready||turn)return;clearTimeout(notice);$('#status').textContent='';if(state==='playing'&&fileMode){player.pause();checkpoint();state='paused';voiceUI();return}
  if(fileMode&&state==='paused')return playFile(current,true)
- if(state==='idle'&&isAlicia()){
-  if(start===excerptIndex||(pair&&start+1===excerptIndex))return playFile(excerptIndex)
-  $('#excerpt').showModal();return
- }
- if(state==='idle'&&($('#voice').value==='book'||!synth||!window.SpeechSynthesisUtterance||!synth.getVoices().length))return playFile(pos)
- if(state==='playing'){token++;synth.cancel();state='paused';voiceUI();return}
- if(state==='idle'){queue=[];part=0;let last=[];for(let page of book.children){if(+page.dataset.i!==pos)continue;let lines=[...page.querySelectorAll('p')];for(let [i,node] of lines.entries()){if(i<2&&last[i]===node.textContent)continue;for(let s of node.textContent.match(/[^.!?]+[.!?]*[”"]?/g)||[])if(s.trim())queue.push([node,s])}last=lines.map(e=>e.textContent)}}
- state='playing';voiceUI();speak()
+ return playFile(pos)
 }
-$('#stop').onclick=()=>{stopVoice();prefs.audio=null;save();voiceUI()};window.addEventListener('pagehide',stopVoice)
+$('#stop').onclick=()=>{window.study?.stopAll();stopVoice();prefs.audio=null;save();voiceUI()}
+window.addEventListener('pagehide',()=>{stopVoice();resetDemo();window.study?.hush()})
 const picture=$('#picture'),viewport=$('#viewport'),modeButtons=[...picture.querySelectorAll('[data-magnify]')]
 let selectedRecord
 const lens=new Optics.Frame(viewport,v=>{
@@ -244,7 +370,7 @@ function update(){
  $('#count').textContent=(pair?'Pages ':'Page ')+(start+1)+(pair&&start+1<n?'–'+(start+2):'')+' of '+n;
  $('#subcount').textContent=''
  paginate()
- jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='pdf.html#page='+(pos+1);save()
+ jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='https://bazeocrisy.github.io/Honesty-Flipbook/book-1/pdf.html#page='+(pos+1);save()
  for(let i=start-(pair?2:1);i<=start+(pair?3:1);i++)if(valid(i)&&(i<start||i>start+(pair?1:0))){
   if(navigator.connection?.saveData)continue;if(!read)new Image().src=pages[i].id+'.svg'
   for(const e of pages[i].elements)if(e.type==='image'){const p=new Image();p.fetchPriority='low';artSource(e,p)}
@@ -288,21 +414,27 @@ function layout(resizing=false){
  if(fileMode&&state!=='idle'){
   start=pair?pos-pos%2:pos;book.replaceChildren(...sheets(start));update();highlight()
  }else show(pos)
- }refreshWidths();paginate()
+ }refreshWidths();paginate();highlight()
 }
 // Reflect the sheet about a moving diagonal crease. Clip both surfaces in their own coordinates.
 function move(dir,drag=false,bypass=false){
  if(!ready||turn||picture.open)return;
+ if(drag&&(state==='playing'||window.study?.isOpen()))return
+ const continuing=window.study?.leaveForTurn()||state==='playing'
  if(mobile&&read){
   if(drag)return
   if(leaf+dir>=0&&leaf+dir<leafCount){
-   stopVoice();prefs.audio=null;paginate(leaf+dir)
+   if(!continuing)stopVoice();prefs.audio=null;paginate(leaf+dir);if(continuing)playFile(pos)
    if(!still.checked&&!motion.matches)book.animate([{transform:'perspective(950px) rotateY('+dir*9+'deg)',opacity:.65},{transform:'none',opacity:1}],{duration:230})
    return
   }
   backLeaf=dir<0&&start>0
  }
  let to=start+dir*(pair?2:1);if(!valid(to)){if(!drag){if(dir<0)coverView();else finishBook()}return}stopVoice()
+ if(continuing){
+  // Keep play inside the tap gesture for Safari. Animate the new sheet independently.
+  prefs.audio=null;follow(to);playFile(to);return
+ }
  if(still.checked||motion.matches)return show(to)
  let next=sheets(to),old=[...book.children],front=old[pair&&dir>0?1:0],back=next[pair&&dir<0?1:0],w=front.offsetWidth,h=front.offsetHeight;
  let shade=el('div'),under=pair?next[dir>0?1:0]:next[0];book.prepend(under);under.setAttribute('aria-hidden',true)
@@ -363,14 +495,22 @@ async function loadData(path,expected){
   }catch(error){if(attempt)throw error}
  }
 }
-Promise.all([loadData('book.json?v=cf5f97ac351497d4','cf5f97ac351497d41331535050d4acc3ec788e5d427349c9880da6814148057c'),loadData('proof.json?v=40880d95c6ac035d','40880d95c6ac035dc376554fbcf3caf3779b433f027a05c0272d4df70396ce94')]).then(([data,manifest])=>{
+Promise.all([loadData('book.json?v=cf5f97ac351497d4','cf5f97ac351497d41331535050d4acc3ec788e5d427349c9880da6814148057c'),loadData('proof.json?v=b49e043a5f87e953','b49e043a5f87e9530ae06bd1f977f4363224ac11b2f9ab72b36998a7bae95c61'),loadData('times.json?v='+narrationVersion,'13b3bec2f73e0a7f616e3920fe5a190d21221abaaa0f5458156837426bca25e9').catch(()=>{throw Error('Narration timing could not load.')})]).then(([data,manifest,cues])=>{
+ if(!Array.isArray(cues)||cues.length!==data.pages.length||!cues.every((page,i)=>Array.isArray(page)&&page.length===data.pages[i].elements.filter(e=>e.type==='text').length&&page[0]===0&&page.every((v,j)=>Number.isFinite(v)&&(j===0||v>page[j-1]))))throw Error('Narration timing could not load.')
+ times=cues
  if(manifest.book!==data.edition_id||!data.pages.every(p=>p.elements.every(e=>e.type!=='image'||manifest.items[e.src]?.pages.includes(p.number))))throw Error('Unmatched book')
  quality=manifest;
- b=data;pages=b.pages;n=pages.length;key='storytime.'+b.edition_id;document.title=b.title;let p={};try{p=JSON.parse(localStorage.getItem(key))||{}}catch{}
- prefs={screen:p.screen,voice:['book','auto','alicia'].includes(p.voice)?p.voice:'book',audio:p.audio||null,completed:!!p.completed,view:'print',size:Number.isInteger(p.size)&&p.size>=16&&p.size<=32?p.size:20,marks:Array.isArray(p.marks)?p.marks.filter(valid):[],still:!!p.still}
- $('#voice').value=prefs.voice;changeRate(rates.includes(p.rate)?p.rate:1);pace.disabled=false;still.checked=prefs.still||motion.matches;still.disabled=motion.matches;let q=Number(new URLSearchParams(location.search).get('page'))-1;pos=valid(q)?q:valid(p.pos)?p.pos:0;jump.max=n;ready=true;layout();if(!valid(q)&&!location.hash)coverView();if(location.hash==='#alicia')say('Tap Read to Me to hear Alicia on page 6.')
+ b=data;pages=b.pages;n=pages.length;key='storytime.alicia.preview.v1.'+b.edition_id;document.title=b.title;let p={};try{p=JSON.parse(localStorage.getItem(key))||{}}catch{}
+ // Earlier Alicia checkpoints refer to the body-only track; retain the same
+ // spoken position when headings have been inserted in front of that track.
+ if(p.audio&&!p.audio.version&&p.audio.voice==='alicia'&&valid(p.audio.page)&&Number.isFinite(p.audio.seconds)&&p.audio.seconds>0){
+  p.audio={...p.audio,seconds:p.audio.seconds+headingOffsets[p.audio.page],version:narrationVersion}
+ }else if(p.audio?.version!==narrationVersion)p.audio=null
+ manualLayout=['one','two','print','read'].includes(p.manualLayout)?p.manualLayout:null
+ prefs={screen:p.screen,voice:'alicia',audio:p.audio||null,completed:!!p.completed,view:p.view==='read'?'read':'print',size:Number.isInteger(p.size)&&p.size>=16&&p.size<=32?p.size:20,marks:Array.isArray(p.marks)?p.marks.filter(valid):[],still:!!p.still}
+ changeRate(rates.includes(p.rate)?p.rate:1);pace.disabled=false;still.checked=prefs.still||motion.matches;still.disabled=motion.matches;let q=Number(new URLSearchParams(location.search).get('page'))-1;pos=valid(q)?q:valid(p.pos)?p.pos:0;jump.max=n;ready=true;talk.disabled=false;layout();if(!valid(q)&&!location.hash)coverView();if(location.hash==='#alicia')say('Tap Read to Me to hear Alicia.')
 }).catch(err=>{
- console.error(err);$('#status').textContent='The book could not load. '
+ console.error(err);$('#status').textContent=err.message==='Narration timing could not load.'?'Narration timing could not load. ':'The book could not load. '
  const retry=el('button');retry.textContent='Try again';retry.onclick=()=>location.reload();$('#status').append(retry)
 })
 
@@ -593,4 +733,4 @@ $('#shelf').onclick=()=>{
 }
 $('#returnBook').onclick=()=>{library.close();restartBook()}
 
-function lastCue(cues){if(cues)for(let i=cues.length-1;i>=0;i--)if(cues[i]<=player.currentTime)return i;return -1}
+function lastCue(cues){if(cues)for(let i=cues.length-1;i>=0;i--)if(Number.isFinite(cues[i])&&cues[i]<=player.currentTime)return i;return -1}
