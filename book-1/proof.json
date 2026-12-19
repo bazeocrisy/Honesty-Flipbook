@@ -12,81 +12,69 @@
       ],
       "sourceKind": "individual",
       "native": [
-        1672,
+        1671,
         941
       ],
-      "masterSha256": "6848468cb0985a4fddd79f6b51f197f0e26e376c37e63cf7c8ae841af386915a",
-      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
-      "approval": "approved benchmark",
-      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "masterSha256": "866607a0f64cdbdf44e0898d5c5e15d40be3eef0a0c7485d6d7f7e8b065501f6",
+      "profileSha256": null,
+      "approval": "Doorway pose correction for pages 1 and 5",
+      "encoding": "Native untagged sRGB RGB PNG preserved byte-for-byte. Display copies are losslessly encoded sRGB WebP.",
       "display": [
         {
-          "src": "images/s01-384-cebb620e83de0ef4.webp",
+          "src": "images/s01-384-6910fb478390addc.webp",
           "width": 384,
           "height": 216,
-          "sha256": "cebb620e83de0ef47813bca6d08646da8ea054f0def8e9c2a158d02ace8258d7",
-          "bytes": 131660,
-          "encoding": "WebP lossless",
-          "psnr": 48.3041,
-          "mae": 0.72939
+          "sha256": "6910fb478390addca5314f600b40fba0378f1c88f06a2f4d47406fe936819c13",
+          "bytes": 146392,
+          "encoding": "WebP lossless"
         },
         {
-          "src": "images/s01-640-ddcd00ca17c635be.webp",
+          "src": "images/s01-640-186ae09851a57787.webp",
           "width": 640,
           "height": 360,
-          "sha256": "ddcd00ca17c635be476ac2e266d08d64e4287b26a61091471b9c74064513e760",
-          "bytes": 117238,
-          "encoding": "WebP Q94",
-          "psnr": 32.866,
-          "mae": 3.84393
+          "sha256": "186ae09851a57787122d871dd016d237ed514600771eeea19409c8a3c03d04b0",
+          "bytes": 371698,
+          "encoding": "WebP lossless"
         },
         {
-          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-896-0a0d408d59d075a3.webp",
+          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-896-85ba2dab0f15b3c0.webp",
           "width": 896,
-          "height": 504,
-          "sha256": "0a0d408d59d075a39b5839616d05a6e406376d5d7e7c2029aeeb182c12563955",
-          "bytes": 199696,
-          "encoding": "WebP Q94",
-          "psnr": 35.3172,
-          "mae": 2.97285
+          "height": 505,
+          "sha256": "85ba2dab0f15b3c027dec96dd63cd2165cce6074cc9c3ae7dd35273c7054039b",
+          "bytes": 668696,
+          "encoding": "WebP lossless"
         },
         {
-          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1174-bc7ad274b03587a5.webp",
+          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1174-d1e81bd48fdb7d60.webp",
           "width": 1174,
           "height": 661,
-          "sha256": "bc7ad274b03587a5e05a7dc2f1907c3ffd69569f1940c065a6e2cdff4a2d84fb",
-          "bytes": 302314,
-          "encoding": "WebP Q94",
-          "psnr": 37.2402,
-          "mae": 2.44761
+          "sha256": "d1e81bd48fdb7d60e52d9b349b594263df1388a21c5f961235f40e50fabe14ef",
+          "bytes": 1086598,
+          "encoding": "WebP lossless"
         },
         {
-          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1280-c39c943295cc407c.webp",
+          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1280-856eefefb8944e00.webp",
           "width": 1280,
-          "height": 720,
-          "sha256": "c39c943295cc407c9226d52ac28c830bee67442c63558089e1080bc49ae4b117",
-          "bytes": 337990,
-          "encoding": "WebP Q94",
-          "psnr": 37.8817,
-          "mae": 2.29555
+          "height": 721,
+          "sha256": "856eefefb8944e0073bd4ba66da54e764effc0d75fa7d9e7670a851c5bcdd03c",
+          "bytes": 1259170,
+          "encoding": "WebP lossless"
         },
         {
-          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1672-940de3fd48face5e.webp",
-          "width": 1672,
+          "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1671-bbe3c338efc5517d.webp",
+          "width": 1671,
           "height": 941,
-          "sha256": "940de3fd48face5e282bdf6554294af5415f5a13cd9f9586e1f58960f6e07a92",
-          "bytes": 500154,
-          "encoding": "WebP Q94",
-          "psnr": 39.9036,
-          "mae": 1.86064
+          "sha256": "bbe3c338efc5517dd0994c7f09f565933912f4e4b583a88c7cc843359e1329bf",
+          "bytes": 1960074,
+          "encoding": "WebP lossless"
         }
       ],
       "zoom": {
-        "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1672-5ddbbc8bbe46af85.png",
-        "width": 1672,
+        "src": "https://bazeocrisy.github.io/Honesty-Flipbook/book-1/images/s01-1671-866607a0f64cdbdf.png",
+        "width": 1671,
         "height": 941,
-        "sha256": "5ddbbc8bbe46af854b42139fd956f100a3f679f3389bebeb0e832b453f61d875",
-        "bytes": 2642694,
+        "sha256": "866607a0f64cdbdf44e0898d5c5e15d40be3eef0a0c7485d6d7f7e8b065501f6",
+        "bytes": 2488313,
         "encoding": "PNG lossless"
       }
     },
