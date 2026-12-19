@@ -1,0 +1,3802 @@
+{
+  "book": "honesty-64-v1",
+  "version": "book1-review-1",
+  "policy": "Individual images only. For editorial review. Release blocked pending author approval.",
+  "items": {
+    "art/page-01.webp": {
+      "scene": "01",
+      "book": "honesty-64-v1",
+      "pages": [
+        1,
+        5
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "6848468cb0985a4fddd79f6b51f197f0e26e376c37e63cf7c8ae841af386915a",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "approved benchmark",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s01-384-cebb620e83de0ef4.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "cebb620e83de0ef47813bca6d08646da8ea054f0def8e9c2a158d02ace8258d7",
+          "bytes": 131660,
+          "encoding": "WebP lossless",
+          "psnr": 48.3041,
+          "mae": 0.72939
+        },
+        {
+          "src": "images/s01-640-ddcd00ca17c635be.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "ddcd00ca17c635be476ac2e266d08d64e4287b26a61091471b9c74064513e760",
+          "bytes": 117238,
+          "encoding": "WebP Q94",
+          "psnr": 32.866,
+          "mae": 3.84393
+        },
+        {
+          "src": "images/s01-896-0a0d408d59d075a3.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "0a0d408d59d075a39b5839616d05a6e406376d5d7e7c2029aeeb182c12563955",
+          "bytes": 199696,
+          "encoding": "WebP Q94",
+          "psnr": 35.3172,
+          "mae": 2.97285
+        },
+        {
+          "src": "images/s01-1174-bc7ad274b03587a5.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "bc7ad274b03587a5e05a7dc2f1907c3ffd69569f1940c065a6e2cdff4a2d84fb",
+          "bytes": 302314,
+          "encoding": "WebP Q94",
+          "psnr": 37.2402,
+          "mae": 2.44761
+        },
+        {
+          "src": "images/s01-1280-c39c943295cc407c.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "c39c943295cc407c9226d52ac28c830bee67442c63558089e1080bc49ae4b117",
+          "bytes": 337990,
+          "encoding": "WebP Q94",
+          "psnr": 37.8817,
+          "mae": 2.29555
+        },
+        {
+          "src": "images/s01-1672-940de3fd48face5e.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "940de3fd48face5e282bdf6554294af5415f5a13cd9f9586e1f58960f6e07a92",
+          "bytes": 500154,
+          "encoding": "WebP Q94",
+          "psnr": 39.9036,
+          "mae": 1.86064
+        }
+      ],
+      "zoom": {
+        "src": "images/s01-1672-5ddbbc8bbe46af85.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "5ddbbc8bbe46af854b42139fd956f100a3f679f3389bebeb0e832b453f61d875",
+        "bytes": 2642694,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-46.webp": {
+      "scene": "46",
+      "book": "honesty-64-v1",
+      "pages": [
+        2
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "1ea1f879ca034d975110c3b5e47003a819425e72f4cd866a5d8d319da2be1e2d",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s46-384-9008bd52427c64f6.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "9008bd52427c64f6175084cf41d94341f7bd8a2e77fca08c743ad196276d6b08",
+          "bytes": 150980,
+          "encoding": "WebP lossless",
+          "psnr": 48.223,
+          "mae": 0.73949
+        },
+        {
+          "src": "images/s46-640-4b3eb1d1ce35b097.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "4b3eb1d1ce35b097ff5f401e5d32295e95015e81f59ef95e71216c10623d00df",
+          "bytes": 366338,
+          "encoding": "WebP lossless",
+          "psnr": 48.2795,
+          "mae": 0.73375
+        },
+        {
+          "src": "images/s46-896-75a4f54e0bcac613.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "75a4f54e0bcac613adb8a0714420ba09f51e5cd8c7db91082fe2623232dcd72f",
+          "bytes": 664562,
+          "encoding": "WebP lossless",
+          "psnr": 48.3197,
+          "mae": 0.72894
+        },
+        {
+          "src": "images/s46-1174-79ea398c5856b9b1.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "79ea398c5856b9b1f7593452b1eb3ddb0fdc1ab6892150a33817b57d06816a9b",
+          "bytes": 385046,
+          "encoding": "WebP Q94",
+          "psnr": 33.3557,
+          "mae": 3.66
+        },
+        {
+          "src": "images/s46-1280-117680bf1c1a4ac9.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "117680bf1c1a4ac9d2bfeebb8aa915a218d21d9afcf89f88d1433e5fc9bd3a74",
+          "bytes": 441934,
+          "encoding": "WebP Q94",
+          "psnr": 33.9377,
+          "mae": 3.44346
+        },
+        {
+          "src": "images/s46-1672-4d1966e1dceeef99.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "4d1966e1dceeef990a1eb65ea3eb820ead1bae72a78317237c123b68e0ab5495",
+          "bytes": 674086,
+          "encoding": "WebP Q94",
+          "psnr": 36.0264,
+          "mae": 2.76186
+        }
+      ],
+      "zoom": {
+        "src": "images/s46-1672-f53d5a4dc31b8c81.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "f53d5a4dc31b8c815c978ab0727ce58a32b74554059ed5ffa8d4118b351164fe",
+        "bytes": 3006287,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-02.webp": {
+      "scene": "02",
+      "book": "honesty-64-v1",
+      "pages": [
+        3,
+        5,
+        7
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "b639d3c12767a3c61f1d2a12c477d398681dddeb0bf4c5f00904253cdb57e14a",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s02-384-520401c39e445459.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "520401c39e4454596ef04c5be20d1d3d367f1799813a70aa413f8962a445409f",
+          "bytes": 132650,
+          "encoding": "WebP lossless",
+          "psnr": 48.3066,
+          "mae": 0.73059
+        },
+        {
+          "src": "images/s02-640-7586ba1ae541d33e.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "7586ba1ae541d33e8220ca5233b12e34452aeb7c7208648404277c0c233d6359",
+          "bytes": 114916,
+          "encoding": "WebP Q94",
+          "psnr": 32.0183,
+          "mae": 4.14311
+        },
+        {
+          "src": "images/s02-896-09367edf96cf4b2e.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "09367edf96cf4b2e36e59b48d4da858dfecc7f1867035250dae45863e77639b7",
+          "bytes": 199328,
+          "encoding": "WebP Q94",
+          "psnr": 34.1507,
+          "mae": 3.30767
+        },
+        {
+          "src": "images/s02-1174-b0e1f23c310f21b8.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "b0e1f23c310f21b8f788c9cb62ff51c8f6822c49a31fb45fd3ba318e79b0329f",
+          "bytes": 306798,
+          "encoding": "WebP Q94",
+          "psnr": 35.9703,
+          "mae": 2.7525
+        },
+        {
+          "src": "images/s02-1280-e8fb62442d137cc2.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "e8fb62442d137cc25ea2ce6e71683fde1fa3945e811469b4fd905661f4e6c01d",
+          "bytes": 350896,
+          "encoding": "WebP Q94",
+          "psnr": 36.6147,
+          "mae": 2.57645
+        },
+        {
+          "src": "images/s02-1672-ac2b2193c40f2588.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ac2b2193c40f258835f246e373add58e8bcad9b592354b95dab7092bc480a46c",
+          "bytes": 535354,
+          "encoding": "WebP Q94",
+          "psnr": 38.6683,
+          "mae": 2.08588
+        }
+      ],
+      "zoom": {
+        "src": "images/s02-1672-3395101a1431a036.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "3395101a1431a0363336e57b9f85726e5f2ef915af3e193e106ae780fdf34b1f",
+        "bytes": 2675086,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-03.webp": {
+      "scene": "03",
+      "book": "honesty-64-v1",
+      "pages": [
+        9,
+        57
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "38a0ec4690cc828d7fc4689656601c37d6291ec13591f11351b9e6fa6410d99a",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s03-384-c8432c6a96f9cdcd.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "c8432c6a96f9cdcd6fb94de6fd81958b059e52c5d5792609dc04d47225fd30f4",
+          "bytes": 147872,
+          "encoding": "WebP lossless",
+          "psnr": 48.2018,
+          "mae": 0.74281
+        },
+        {
+          "src": "images/s03-640-f0bc38cc024fa888.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f0bc38cc024fa888b22786862739e53518053d93e0ae8ca228fde535c26c4578",
+          "bytes": 361318,
+          "encoding": "WebP lossless",
+          "psnr": 48.2717,
+          "mae": 0.7337
+        },
+        {
+          "src": "images/s03-896-efeae7c7ea15ff4b.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "efeae7c7ea15ff4b56c79500b42bfa4c7e3d58f619e7124ee361b7126fdb36c4",
+          "bytes": 654614,
+          "encoding": "WebP lossless",
+          "psnr": 48.3099,
+          "mae": 0.72911
+        },
+        {
+          "src": "images/s03-1174-44f7ed763cea80f1.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "44f7ed763cea80f100c921857d40840a86de07244fd192161375845fd2ff3546",
+          "bytes": 362016,
+          "encoding": "WebP Q94",
+          "psnr": 32.9331,
+          "mae": 3.55143
+        },
+        {
+          "src": "images/s03-1280-eeeb06d4b5c185a9.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "eeeb06d4b5c185a9e859f6ef5725f2c9debc7a268147ac99312a116d3b341c3e",
+          "bytes": 407008,
+          "encoding": "WebP Q94",
+          "psnr": 33.4733,
+          "mae": 3.37047
+        },
+        {
+          "src": "images/s03-1672-7329039b30d8f517.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "7329039b30d8f51776634e6ef736ea4764408829e8640b7e24060b094833d6df",
+          "bytes": 593738,
+          "encoding": "WebP Q94",
+          "psnr": 35.5941,
+          "mae": 2.70458
+        }
+      ],
+      "zoom": {
+        "src": "images/s03-1672-562d9f577afc6986.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "562d9f577afc6986d24e174f7959f157408e2549e046a5295a7f7575d850fe9d",
+        "bytes": 2785215,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-04.webp": {
+      "scene": "04",
+      "book": "honesty-64-v1",
+      "pages": [
+        9
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "45f10d36eb67a1afa6e9c385c2f63de65c796925c90004c3038c55db02062aaa",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s04-384-f44fab7d047ab421.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "f44fab7d047ab421bfc98e36e772d774ac0ceaf14166705c1056d134d70b4afa",
+          "bytes": 131228,
+          "encoding": "WebP lossless",
+          "psnr": 48.2812,
+          "mae": 0.73257
+        },
+        {
+          "src": "images/s04-640-af34f168e630faa2.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "af34f168e630faa2b5227edd58e6d959dc8de2ddfcbdc09fbfa25b1dc44fde38",
+          "bytes": 308546,
+          "encoding": "WebP lossless",
+          "psnr": 48.3588,
+          "mae": 0.72451
+        },
+        {
+          "src": "images/s04-896-e21b260a34568b8c.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "e21b260a34568b8cc2b899eefd25184d51849cb6d040ebc1ab5aeaae10d78cca",
+          "bytes": 187146,
+          "encoding": "WebP Q94",
+          "psnr": 33.3503,
+          "mae": 3.34538
+        },
+        {
+          "src": "images/s04-1174-4c012bb6ecfd4fd1.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "4c012bb6ecfd4fd1f7bdc0d7be36378b467c145ac764317fa7dd7551115ff216",
+          "bytes": 284486,
+          "encoding": "WebP Q94",
+          "psnr": 35.2389,
+          "mae": 2.77375
+        },
+        {
+          "src": "images/s04-1280-c895c7429e845955.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "c895c7429e845955a11660c38366f233bdfc37af0a5129f1117a92b23aa5733d",
+          "bytes": 319418,
+          "encoding": "WebP Q94",
+          "psnr": 35.8302,
+          "mae": 2.62806
+        },
+        {
+          "src": "images/s04-1672-7a1aae92e9dc421a.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "7a1aae92e9dc421aede7c45ece51edd099ff39d7c51c38c71d71a103767cea0d",
+          "bytes": 488316,
+          "encoding": "WebP Q94",
+          "psnr": 38.1207,
+          "mae": 2.08514
+        }
+      ],
+      "zoom": {
+        "src": "images/s04-1672-9cbe38e84edc0d8d.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "9cbe38e84edc0d8d9f67a554484849e2dbc735670340636e38b5f57e5de20633",
+        "bytes": 2539331,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-06.webp": {
+      "scene": "06",
+      "book": "honesty-64-v1",
+      "pages": [
+        11
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "2c5c436533c4f1e5cfeb86f9a221b4c5f002446d71e308596a5a89b7e1d8006c",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s06-384-09a3cae35d1dafa6.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "09a3cae35d1dafa6e6e34ddcd1fd70c2290439a0d65e2d6150daa4ca3a632590",
+          "bytes": 136156,
+          "encoding": "WebP lossless",
+          "psnr": 48.2836,
+          "mae": 0.73196
+        },
+        {
+          "src": "images/s06-640-e980732a9ee2db10.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "e980732a9ee2db1079b99184a1e1257c770f90ebb65fe01de971cd876996d6e2",
+          "bytes": 317466,
+          "encoding": "WebP lossless",
+          "psnr": 48.3529,
+          "mae": 0.72498
+        },
+        {
+          "src": "images/s06-896-8247b9ae2aff82ee.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "8247b9ae2aff82eea6e8adc2945bf6e60943ed5cda8eaae8e0f55b82a9debbc7",
+          "bytes": 202474,
+          "encoding": "WebP Q94",
+          "psnr": 32.7112,
+          "mae": 3.57196
+        },
+        {
+          "src": "images/s06-1174-20fae23acaf98758.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "20fae23acaf98758800cba5c9f0392117850b81951a0e3b826e21ccf8a7d8cad",
+          "bytes": 312106,
+          "encoding": "WebP Q94",
+          "psnr": 34.6881,
+          "mae": 2.91354
+        },
+        {
+          "src": "images/s06-1280-5cc4d7f9fc87c2eb.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "5cc4d7f9fc87c2eb8887b79f10ccdcdad6dbc322a9e423c8fecd70a96ab84381",
+          "bytes": 356408,
+          "encoding": "WebP Q94",
+          "psnr": 35.3577,
+          "mae": 2.73129
+        },
+        {
+          "src": "images/s06-1672-cd2a30140740e6fb.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cd2a30140740e6fb5f4ce28953249882fb6318f9321b25e7d6b030b5dd3e9c01",
+          "bytes": 533308,
+          "encoding": "WebP Q94",
+          "psnr": 37.4732,
+          "mae": 2.22516
+        }
+      ],
+      "zoom": {
+        "src": "images/s06-1672-61586481c69dcd7b.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "61586481c69dcd7b2e7b85c039fe09e16b452d7635d2fb15ef0cc0d7ea657c2c",
+        "bytes": 2694314,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-08.webp": {
+      "scene": "08",
+      "book": "honesty-64-v1",
+      "pages": [
+        13
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "8b2fd056827468cb037436f95437388d1acf8243af47a377ac66d8952a84ab04",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s08-384-5fde81dbca3448a2.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "5fde81dbca3448a267b0f85bb094ccfd17d8f24954aa89104cb8a7fdcfc12857",
+          "bytes": 129670,
+          "encoding": "WebP lossless",
+          "psnr": 48.3238,
+          "mae": 0.72769
+        },
+        {
+          "src": "images/s08-640-9e5c7f19397b5a02.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "9e5c7f19397b5a02d0a35cbdb8e806f42742c84fd815ee98922178684fe60926",
+          "bytes": 304364,
+          "encoding": "WebP lossless",
+          "psnr": 48.3534,
+          "mae": 0.72469
+        },
+        {
+          "src": "images/s08-896-015724712bfc7db7.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "015724712bfc7db72457bc39a9c63eede3fbbd07c767a80d5ee4c5879a0d0d4f",
+          "bytes": 193642,
+          "encoding": "WebP Q94",
+          "psnr": 33.5307,
+          "mae": 3.37971
+        },
+        {
+          "src": "images/s08-1174-dfa9c3e39f22c585.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "dfa9c3e39f22c585d1edcf0bb1db554a250ebe72b8bf57d68b4696d508225813",
+          "bytes": 305594,
+          "encoding": "WebP Q94",
+          "psnr": 35.3694,
+          "mae": 2.80141
+        },
+        {
+          "src": "images/s08-1280-0d62e5d9c1a26f8b.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "0d62e5d9c1a26f8b9d3e47b6b6089e954bea89a7486b949f33c3d316b9c3d2f8",
+          "bytes": 348274,
+          "encoding": "WebP Q94",
+          "psnr": 35.904,
+          "mae": 2.65973
+        },
+        {
+          "src": "images/s08-1672-d451160523c533e5.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "d451160523c533e5e6ca53e80c3a2c267c466ff72fe8dab919f1c7e9884b29ad",
+          "bytes": 545248,
+          "encoding": "WebP Q94",
+          "psnr": 38.0009,
+          "mae": 2.15973
+        }
+      ],
+      "zoom": {
+        "src": "images/s08-1672-0200d090fde08625.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "0200d090fde08625e1437a0e5e7f70448510612a88411b2e2de38df7ec1d5e5d",
+        "bytes": 2701004,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-09.webp": {
+      "scene": "09",
+      "book": "honesty-64-v1",
+      "pages": [
+        15
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "ec49a5e70593420e46dfe3fe7e0d252ff8de60d01998cb4dcf8b60a6cb22b4d4",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s09-384-5f542cd78dc4089e.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "5f542cd78dc4089e6d29df85f3a54eba9c57b1ac7321c3030b6b310d45a149c0",
+          "bytes": 129330,
+          "encoding": "WebP lossless",
+          "psnr": 48.2862,
+          "mae": 0.73249
+        },
+        {
+          "src": "images/s09-640-957ad975957345d9.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "957ad975957345d9027a46daa20ab4f04e451e7ae6affb8a0654b7487dd7f9ff",
+          "bytes": 108796,
+          "encoding": "WebP Q94",
+          "psnr": 32.5437,
+          "mae": 3.83622
+        },
+        {
+          "src": "images/s09-896-fd8ac7695461ce6d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "fd8ac7695461ce6dc30aa0c8d30661d1c3b03c16539b19919410fcbccc0e25a4",
+          "bytes": 186584,
+          "encoding": "WebP Q94",
+          "psnr": 34.6541,
+          "mae": 3.0614
+        },
+        {
+          "src": "images/s09-1174-c887c058c6807253.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "c887c058c68072539b01b0c1e87c28015239165d54dffb7a5387dc6453466cf9",
+          "bytes": 285120,
+          "encoding": "WebP Q94",
+          "psnr": 36.3798,
+          "mae": 2.58064
+        },
+        {
+          "src": "images/s09-1280-c1d1b2b81470a296.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "c1d1b2b81470a29689f356252c823c6ac446a859743fa6d98e35d446bda63aa4",
+          "bytes": 325434,
+          "encoding": "WebP Q94",
+          "psnr": 36.9675,
+          "mae": 2.43151
+        },
+        {
+          "src": "images/s09-1672-2d8207f6f75d8996.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2d8207f6f75d899603309cba59b94401e0a1799dd4ef67954a3925244a7c6a7f",
+          "bytes": 498018,
+          "encoding": "WebP Q94",
+          "psnr": 38.9457,
+          "mae": 1.98387
+        }
+      ],
+      "zoom": {
+        "src": "images/s09-1672-ba250c5f09c57346.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ba250c5f09c57346f1043feff32a9482dc5b3052b755476aa5f159dc3f14ae7d",
+        "bytes": 2622901,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-10.webp": {
+      "scene": "10",
+      "book": "honesty-64-v1",
+      "pages": [
+        15
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "5ab42feb347dd9bdbc9f8880ec98df48d397d1ecb59891f2e886be14d8e62a35",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s10-384-3aca7e35a6e1f7dc.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "3aca7e35a6e1f7dc21b9bc3f359bb7d0a54eb60750e110ef76f21ffc09c9accf",
+          "bytes": 128074,
+          "encoding": "WebP lossless",
+          "psnr": 48.2969,
+          "mae": 0.73045
+        },
+        {
+          "src": "images/s10-640-7b1b391ad572ac9d.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "7b1b391ad572ac9d5e4649ac8aaca047b92cf751ac0ff6555f290ecfb3f68e97",
+          "bytes": 109978,
+          "encoding": "WebP Q94",
+          "psnr": 32.7284,
+          "mae": 3.76023
+        },
+        {
+          "src": "images/s10-896-ee1d862c58898066.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "ee1d862c58898066f38dbb884213bcb2b256dd62b933e31e704f1aaffbdc4612",
+          "bytes": 192542,
+          "encoding": "WebP Q94",
+          "psnr": 34.9663,
+          "mae": 2.97483
+        },
+        {
+          "src": "images/s10-1174-948a909b165a0d14.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "948a909b165a0d14fcebf83251a3495a5cd47dc515bee53d365e16ee24cd8e8f",
+          "bytes": 302270,
+          "encoding": "WebP Q94",
+          "psnr": 36.8095,
+          "mae": 2.47593
+        },
+        {
+          "src": "images/s10-1280-0bd2e36b0201f83e.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "0bd2e36b0201f83e7e6258eee8c0c7150da1cf7a1b7b35d00e7a28fd9f2a8a79",
+          "bytes": 340398,
+          "encoding": "WebP Q94",
+          "psnr": 37.3433,
+          "mae": 2.36062
+        },
+        {
+          "src": "images/s10-1672-9a1a2ea30471073a.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9a1a2ea30471073a7d37988ae792b96d620b77da0adeb74b51d2d411b87f75bd",
+          "bytes": 522448,
+          "encoding": "WebP Q94",
+          "psnr": 39.2903,
+          "mae": 1.94144
+        }
+      ],
+      "zoom": {
+        "src": "images/s10-1672-8d6c0a2a067adc1c.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "8d6c0a2a067adc1c93dfed7e513526231a0851aee59f191b788c80c37453a7eb",
+        "bytes": 2666668,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-11.webp": {
+      "scene": "11",
+      "book": "honesty-64-v1",
+      "pages": [
+        17
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "e123e900ff1cfa1d82beb2af3f695de1a4415fd46fb16531910264b7030030e7",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s11-384-b93daec0ef736eb5.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "b93daec0ef736eb5d516c75a05b42ae37428fd7f9400c699a6db900f3c44a7e6",
+          "bytes": 137264,
+          "encoding": "WebP lossless",
+          "psnr": 48.2663,
+          "mae": 0.73475
+        },
+        {
+          "src": "images/s11-640-d89332c48815ff83.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "d89332c48815ff837d3301c5ce6cd37655a0157b8f32e46c1e26e2756c8f1d8f",
+          "bytes": 322792,
+          "encoding": "WebP lossless",
+          "psnr": 48.3383,
+          "mae": 0.72687
+        },
+        {
+          "src": "images/s11-896-8f3f1fb0c09b3be3.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "8f3f1fb0c09b3be3f3f4b26cdd2b1651b494aaa4b12480b99afd40d207c43814",
+          "bytes": 201224,
+          "encoding": "WebP Q94",
+          "psnr": 33.2888,
+          "mae": 3.5903
+        },
+        {
+          "src": "images/s11-1174-b63cca672b122ea7.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "b63cca672b122ea7368d2f33d75a8458c45b5171fba35a367343de27d4d7f54c",
+          "bytes": 311402,
+          "encoding": "WebP Q94",
+          "psnr": 35.2478,
+          "mae": 2.92772
+        },
+        {
+          "src": "images/s11-1280-7386fd3f0cc59297.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "7386fd3f0cc59297ffe0d63b3d1b6967904774dc15a6221831e61936416fbbd7",
+          "bytes": 352954,
+          "encoding": "WebP Q94",
+          "psnr": 35.8845,
+          "mae": 2.74374
+        },
+        {
+          "src": "images/s11-1672-9bf32659c64bf3f6.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9bf32659c64bf3f6c86fbbcb6277895c5e7fdf20ba5d6f728084673d6ed7fcc9",
+          "bytes": 526976,
+          "encoding": "WebP Q94",
+          "psnr": 37.9644,
+          "mae": 2.22175
+        }
+      ],
+      "zoom": {
+        "src": "images/s11-1672-f42bf289d2b07c7d.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "f42bf289d2b07c7d449530b3be22398fb241ee572a44d1cc9e38c36cbfcfb721",
+        "bytes": 2678116,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-12.webp": {
+      "scene": "12",
+      "book": "honesty-64-v1",
+      "pages": [
+        17,
+        57
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "b81aa132edb12e935488f129f3dbb244a279ed77ac821acf88de32cea67e238c",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s12-384-d6291430fdabd9ec.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "d6291430fdabd9ec42ac819fc0cbb2149127c70c3c7d6c97c91a6792edc01e1f",
+          "bytes": 139642,
+          "encoding": "WebP lossless",
+          "psnr": 48.3088,
+          "mae": 0.72874
+        },
+        {
+          "src": "images/s12-640-f2ca1462a549ca5a.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f2ca1462a549ca5a63a1d44d9235afe5418c0a1ea0429c69563c5c68f073dcc5",
+          "bytes": 328458,
+          "encoding": "WebP lossless",
+          "psnr": 48.3756,
+          "mae": 0.72254
+        },
+        {
+          "src": "images/s12-896-da99dfdfb6e6af8e.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "da99dfdfb6e6af8e0e8e77718f575fc60f3d1a23ee3a910f8cab9ea6621e6ff9",
+          "bytes": 216138,
+          "encoding": "WebP Q94",
+          "psnr": 33.2033,
+          "mae": 3.58485
+        },
+        {
+          "src": "images/s12-1174-1b5a52e68bcc804d.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "1b5a52e68bcc804d6eba8e95d37c029f199e2c6eae37c87e5cab660ed62469da",
+          "bytes": 325600,
+          "encoding": "WebP Q94",
+          "psnr": 35.5155,
+          "mae": 2.85273
+        },
+        {
+          "src": "images/s12-1280-3ee6dda4ec1ce28e.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "3ee6dda4ec1ce28e3d9e25e8d5515fa44620267b011f779da4fe15c1a6c90106",
+          "bytes": 363968,
+          "encoding": "WebP Q94",
+          "psnr": 36.1863,
+          "mae": 2.67163
+        },
+        {
+          "src": "images/s12-1672-846e4420cc6a3309.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "846e4420cc6a3309582258094c021c3a4ace02060f0131328a09f59924c9d2c8",
+          "bytes": 527780,
+          "encoding": "WebP Q94",
+          "psnr": 38.4674,
+          "mae": 2.12852
+        }
+      ],
+      "zoom": {
+        "src": "images/s12-1672-ba3a6ad46a90745d.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ba3a6ad46a90745d485d222d175656318c5af74e8ee870f418d377b6b8d1bcb7",
+        "bytes": 2711451,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-13.webp": {
+      "scene": "13",
+      "book": "honesty-64-v1",
+      "pages": [
+        19
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "4e18cd5a1008360202ac856e07c27cf83f5e7667a7076a4bdf6329a0690387f2",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s13-384-33c1bbe360c2c7f2.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "33c1bbe360c2c7f2d909f767ff1c3d03f3ed2977c8c6ed4b5a71254dd4f032ff",
+          "bytes": 144620,
+          "encoding": "WebP lossless",
+          "psnr": 48.2419,
+          "mae": 0.73714
+        },
+        {
+          "src": "images/s13-640-82a2352896083859.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "82a235289608385947615b7a8ea727564bc0a238062935c7bb30cc3a33bf00ad",
+          "bytes": 354940,
+          "encoding": "WebP lossless",
+          "psnr": 48.3128,
+          "mae": 0.72991
+        },
+        {
+          "src": "images/s13-896-e845c4d8de8a694d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "e845c4d8de8a694d661a36ad5a0dede8f2d4aba695992840da713cb722ed9831",
+          "bytes": 641158,
+          "encoding": "WebP lossless",
+          "psnr": 48.3472,
+          "mae": 0.7255
+        },
+        {
+          "src": "images/s13-1174-4cfccfc3b097ec62.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "4cfccfc3b097ec623517169277cff4d984b0b25fdeefdc7d5f5a56c57057d9b8",
+          "bytes": 371874,
+          "encoding": "WebP Q94",
+          "psnr": 33.9043,
+          "mae": 3.32585
+        },
+        {
+          "src": "images/s13-1280-4c3c601fb04991df.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "4c3c601fb04991df52d154fa924f8b399f42a662d4161d4d0978c311b956179b",
+          "bytes": 407502,
+          "encoding": "WebP Q94",
+          "psnr": 34.3904,
+          "mae": 3.19036
+        },
+        {
+          "src": "images/s13-1672-79fc6379cdab06a2.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "79fc6379cdab06a21303bd5ebef2e3d3056e53bee0b94180559a43d8a5c9b5fb",
+          "bytes": 613692,
+          "encoding": "WebP Q94",
+          "psnr": 36.6346,
+          "mae": 2.52755
+        }
+      ],
+      "zoom": {
+        "src": "images/s13-1672-81a46f5f0db75da9.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "81a46f5f0db75da9e1b3fb665a087bc8b0cab4dd24dac45142f52ab33d5adeb1",
+        "bytes": 2873294,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-14.webp": {
+      "scene": "14",
+      "book": "honesty-64-v1",
+      "pages": [
+        19,
+        58
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "946e38450b460da6ebf3b9d8856b7d46e8df6bc241c83e53ba3c8699b937e733",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s14-384-0c85630ddfd539fe.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "0c85630ddfd539fe9381f9e05bbb885b4aa7caf5e7f5a1a6609b39dc0651203b",
+          "bytes": 144744,
+          "encoding": "WebP lossless",
+          "psnr": 48.2649,
+          "mae": 0.7354
+        },
+        {
+          "src": "images/s14-640-36a9c0000e72a355.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "36a9c0000e72a355ee32c689133650d67c8b93793dd168eaa2f025cbbe26a716",
+          "bytes": 354558,
+          "encoding": "WebP lossless",
+          "psnr": 48.3198,
+          "mae": 0.7286
+        },
+        {
+          "src": "images/s14-896-e26708c1b41884ba.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "e26708c1b41884bab3c0790f40bfdb5672fa823fb5f633adc8aeee864880ad17",
+          "bytes": 242624,
+          "encoding": "WebP Q94",
+          "psnr": 32.1756,
+          "mae": 4.0349
+        },
+        {
+          "src": "images/s14-1174-bafc5026638111e4.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "bafc5026638111e471aa55371b585273a548e6ac9ce37674bc5cc20f988d5739",
+          "bytes": 392940,
+          "encoding": "WebP Q94",
+          "psnr": 33.9113,
+          "mae": 3.34103
+        },
+        {
+          "src": "images/s14-1280-2398b53b803496cb.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "2398b53b803496cb652e71879e8a32281fa2e68d27c8571f070e1326720e8f0c",
+          "bytes": 448094,
+          "encoding": "WebP Q94",
+          "psnr": 34.4779,
+          "mae": 3.1592
+        },
+        {
+          "src": "images/s14-1672-c812dfa8b6d13f91.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "c812dfa8b6d13f915de5d1512f4031021c6040a546a7adb111c3ba22015bd741",
+          "bytes": 675086,
+          "encoding": "WebP Q94",
+          "psnr": 36.4152,
+          "mae": 2.59521
+        }
+      ],
+      "zoom": {
+        "src": "images/s14-1672-679b01d1bed6df2b.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "679b01d1bed6df2b55b2d20c81b7c9fcba175a375bb28efa7fe19213fb6c1349",
+        "bytes": 3030736,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-15.webp": {
+      "scene": "15",
+      "book": "honesty-64-v1",
+      "pages": [
+        21
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "47fffa1211013162fd360350c1c2dc7a4c010febfab4fa8435778d0696af5845",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s15-384-4125e1bcf0fe4312.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "4125e1bcf0fe4312504ca5da127a04a051877401622383af11706b72ddf4020a",
+          "bytes": 132690,
+          "encoding": "WebP lossless",
+          "psnr": 48.261,
+          "mae": 0.73651
+        },
+        {
+          "src": "images/s15-640-25c4aff335add8c6.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "25c4aff335add8c6ecb7a9e375b659fe8b66eea86a7c03902a84e6c065a42f17",
+          "bytes": 126588,
+          "encoding": "WebP Q94",
+          "psnr": 32.3564,
+          "mae": 3.79281
+        },
+        {
+          "src": "images/s15-896-dbf6cbe184a81b79.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "dbf6cbe184a81b796ea058c19cd3aca7f95de75d22c9845d1b88423eb5ef997a",
+          "bytes": 214380,
+          "encoding": "WebP Q94",
+          "psnr": 34.1091,
+          "mae": 3.1463
+        },
+        {
+          "src": "images/s15-1174-ca510260f9b0a103.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "ca510260f9b0a10316250ba4d7f1501d089415aad81ddc701716f943d0b1a13b",
+          "bytes": 324968,
+          "encoding": "WebP Q94",
+          "psnr": 35.8989,
+          "mae": 2.61085
+        },
+        {
+          "src": "images/s15-1280-eff6b687be890703.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "eff6b687be8907036dd1c366e61b442051c2c92279e69c99c1e0837d236b9d99",
+          "bytes": 363696,
+          "encoding": "WebP Q94",
+          "psnr": 36.4876,
+          "mae": 2.46289
+        },
+        {
+          "src": "images/s15-1672-61f6d1aad83b1a37.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "61f6d1aad83b1a37e6c674a5efea58e597e440d7650278827c98e7cfb6b86047",
+          "bytes": 515516,
+          "encoding": "WebP Q94",
+          "psnr": 38.6763,
+          "mae": 1.98304
+        }
+      ],
+      "zoom": {
+        "src": "images/s15-1672-1413a28c312705b5.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "1413a28c312705b512516835b84707880b635eacdf91edc99a661963936e12a1",
+        "bytes": 2583808,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-16.webp": {
+      "scene": "16",
+      "book": "honesty-64-v1",
+      "pages": [
+        21
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "779275aa7c035b60d77dd177f789038c15827ff000307a10577a9b8e8b752d32",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s16-384-f60144c1800b158c.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "f60144c1800b158ce6c15536a76bd0c11303d3aeec7b5e90c73eb92b957f30d6",
+          "bytes": 109492,
+          "encoding": "WebP lossless",
+          "psnr": 48.3831,
+          "mae": 0.72126
+        },
+        {
+          "src": "images/s16-640-70128c61cdf1e748.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "70128c61cdf1e748e288bda0fb61523916b39ea7b2eca5e14536f5321e0219cc",
+          "bytes": 100694,
+          "encoding": "WebP Q94",
+          "psnr": 35.1374,
+          "mae": 2.94311
+        },
+        {
+          "src": "images/s16-896-2b767a7f17b9814d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "2b767a7f17b9814d71effee76d18d381b5a183f7339e8dedcbfdf762f4107e57",
+          "bytes": 179076,
+          "encoding": "WebP Q94",
+          "psnr": 36.1749,
+          "mae": 2.62126
+        },
+        {
+          "src": "images/s16-1174-12e59a4b3e6697cf.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "12e59a4b3e6697cfe91c962ba16301943699e56d29183fc1aea1bff2364c24fe",
+          "bytes": 280174,
+          "encoding": "WebP Q94",
+          "psnr": 37.3318,
+          "mae": 2.32341
+        },
+        {
+          "src": "images/s16-1280-78c414d536a4c8ee.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "78c414d536a4c8eeccc691e039c13e6eb613a7860b0daa6eda1159a7deecaeea",
+          "bytes": 319504,
+          "encoding": "WebP Q94",
+          "psnr": 37.767,
+          "mae": 2.22468
+        },
+        {
+          "src": "images/s16-1672-2ff1b9c110a0205c.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2ff1b9c110a0205c1d1f6b015044d343ca04371dfd3ed51c251658fe05891537",
+          "bytes": 473788,
+          "encoding": "WebP Q94",
+          "psnr": 39.3122,
+          "mae": 1.90998
+        }
+      ],
+      "zoom": {
+        "src": "images/s16-1672-49143da0ef97acc1.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "49143da0ef97acc11eabdf8c313baf7a253c113d91c3e50d7d329f1845a06a9d",
+        "bytes": 2485316,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-17.webp": {
+      "scene": "17",
+      "book": "honesty-64-v1",
+      "pages": [
+        23
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "aa0ab6debd3369f35fada2507d80caa37568ea25c183f54a4556009dd6fd9498",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s17-384-9f79e7f170f33b29.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "9f79e7f170f33b29dd41cc8996aa32798dcacbd38a59ff128e58144546e9589b",
+          "bytes": 108920,
+          "encoding": "WebP lossless",
+          "psnr": 48.374,
+          "mae": 0.72256
+        },
+        {
+          "src": "images/s17-640-2d5b05bd6afc3431.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "2d5b05bd6afc34313196fadfb219210b4a60668872f0d09d09d5e4a356fc5ed8",
+          "bytes": 95952,
+          "encoding": "WebP Q94",
+          "psnr": 34.5572,
+          "mae": 3.12116
+        },
+        {
+          "src": "images/s17-896-128b92a0c38112a5.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "128b92a0c38112a5d7f336eaf89251a7d06d644117bf5e54ac7ee54ba004581a",
+          "bytes": 175240,
+          "encoding": "WebP Q94",
+          "psnr": 35.7834,
+          "mae": 2.7162
+        },
+        {
+          "src": "images/s17-1174-673d911a085a8bdc.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "673d911a085a8bdca13a8631fd3c3afd5a73c4c804c0cc28898f537fb13f6d6b",
+          "bytes": 276546,
+          "encoding": "WebP Q94",
+          "psnr": 36.8984,
+          "mae": 2.40665
+        },
+        {
+          "src": "images/s17-1280-3f734257316d59f2.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "3f734257316d59f2602dab9e31c042b623ad72601d38064649d2b61a562d1ee8",
+          "bytes": 304786,
+          "encoding": "WebP Q94",
+          "psnr": 37.2598,
+          "mae": 2.34169
+        },
+        {
+          "src": "images/s17-1672-808a22be2265c651.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "808a22be2265c6512bbbd2f415ce94ce09663316acc77478fb32ac0d8d5269fd",
+          "bytes": 476270,
+          "encoding": "WebP Q94",
+          "psnr": 38.9878,
+          "mae": 1.95201
+        }
+      ],
+      "zoom": {
+        "src": "images/s17-1672-c7bb88898a8e8d64.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "c7bb88898a8e8d6442eefb66dbf6323ecf26daef821ab6659f3818340f639fcf",
+        "bytes": 2485717,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-21.webp": {
+      "scene": "21",
+      "book": "honesty-64-v1",
+      "pages": [
+        25
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "8904c1bf3c8027c245181fd7cbe4ddfda6a0be9efd410a372e940cca067ffe49",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s21-384-f73eac0cb4dfde0a.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "f73eac0cb4dfde0a796cfabb9a44b94d21b92f93cc909eb79326970c8163e20f",
+          "bytes": 149592,
+          "encoding": "WebP lossless",
+          "psnr": 48.2705,
+          "mae": 0.73471
+        },
+        {
+          "src": "images/s21-640-ca4d3698a336e2db.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "ca4d3698a336e2dbc151cef6b2b58f6a9a17d4a02d86509c36bcf9c83d4ead06",
+          "bytes": 373716,
+          "encoding": "WebP lossless",
+          "psnr": 48.2916,
+          "mae": 0.73145
+        },
+        {
+          "src": "images/s21-896-17fd34160cd5ab19.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "17fd34160cd5ab194a41a766491f5792747086d6ff19710c808f94e9f956daa8",
+          "bytes": 686814,
+          "encoding": "WebP lossless",
+          "psnr": 48.3034,
+          "mae": 0.73054
+        },
+        {
+          "src": "images/s21-1174-278453cb11fe4d7f.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "278453cb11fe4d7feda8c50caddda55f7ad07db308d8293b354fda26c6b5ec5a",
+          "bytes": 405328,
+          "encoding": "WebP Q94",
+          "psnr": 32.2497,
+          "mae": 4.0291
+        },
+        {
+          "src": "images/s21-1280-9b9b81dc58908d44.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "9b9b81dc58908d44745dfe1dc18b9f0be929f9f3ed58706944884800ec528991",
+          "bytes": 463060,
+          "encoding": "WebP Q94",
+          "psnr": 32.8003,
+          "mae": 3.81255
+        },
+        {
+          "src": "images/s21-1672-094b0591b9801d3f.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "094b0591b9801d3fff14e5e1218125375a8edf39081f980c9d0c8b87886a5cf1",
+          "bytes": 735288,
+          "encoding": "WebP Q94",
+          "psnr": 34.9106,
+          "mae": 3.04578
+        }
+      ],
+      "zoom": {
+        "src": "images/s21-1672-669970d3b9c62a5c.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "669970d3b9c62a5cc5c68a2cb6a0b94eecc4779a1248a55b45dff520e1397356",
+        "bytes": 3117744,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-22.webp": {
+      "scene": "22",
+      "book": "honesty-64-v1",
+      "pages": [
+        25
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "281e231a081f92cb09ee6076f6690f1729e488a611253f67e3a9b3913e05e7e6",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s22-384-f748fb9c080c5d53.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "f748fb9c080c5d53ec7ed9d71bb5583554000075f67437309467733b0a47d0ba",
+          "bytes": 151238,
+          "encoding": "WebP lossless",
+          "psnr": 48.2344,
+          "mae": 0.73852
+        },
+        {
+          "src": "images/s22-640-c37b8e2fcc4e5a3c.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "c37b8e2fcc4e5a3cc534f43a1419c07bdd01ff1fa8e89625c445fc9430711c61",
+          "bytes": 370054,
+          "encoding": "WebP lossless",
+          "psnr": 48.288,
+          "mae": 0.73272
+        },
+        {
+          "src": "images/s22-896-f661b9f36ef02be1.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "f661b9f36ef02be16df304748d53223cbc0e2a82cc3b7ad41799282f1f45b689",
+          "bytes": 675400,
+          "encoding": "WebP lossless",
+          "psnr": 48.3075,
+          "mae": 0.7299
+        },
+        {
+          "src": "images/s22-1174-156eafd8e4e33a69.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "156eafd8e4e33a6903e76fe0b4f9e37c985a7b31a5e5f637dffcc4483547bd7f",
+          "bytes": 399154,
+          "encoding": "WebP Q94",
+          "psnr": 33.33,
+          "mae": 3.65821
+        },
+        {
+          "src": "images/s22-1280-d7ffc2569d5c932e.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "d7ffc2569d5c932e0d8bad2200f5b004d8f9aed8263561dc100dd5f8f2fbb6d6",
+          "bytes": 462722,
+          "encoding": "WebP Q94",
+          "psnr": 34.0437,
+          "mae": 3.39279
+        },
+        {
+          "src": "images/s22-1672-cf894f88299f0e1e.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cf894f88299f0e1e66a3dd4ce3d20822df2aaabbec01720869f06c4dc904d787",
+          "bytes": 699880,
+          "encoding": "WebP Q94",
+          "psnr": 36.0874,
+          "mae": 2.75631
+        }
+      ],
+      "zoom": {
+        "src": "images/s22-1672-ced6ed260357a656.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ced6ed260357a656fa4ebbeee17009ab5b5e360b57bf7f2ba0a0a4aa9b3b9c9d",
+        "bytes": 3089851,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-23.webp": {
+      "scene": "23",
+      "book": "honesty-64-v1",
+      "pages": [
+        27
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "44d4e120e9284133260e87c8b79d8aba2fa7ec01554088230c49329f589e65ab",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s23-384-8cc65be9212c8e06.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "8cc65be9212c8e0655a2d464d3b855c3e948d81d55ae4ed174de8e85bffbec66",
+          "bytes": 146108,
+          "encoding": "WebP lossless",
+          "psnr": 48.2516,
+          "mae": 0.73651
+        },
+        {
+          "src": "images/s23-640-78cecac558cadbd2.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "78cecac558cadbd2fcb0cda05095de16e38c7e235d36388ff4fa5135a2ef7042",
+          "bytes": 363392,
+          "encoding": "WebP lossless",
+          "psnr": 48.2704,
+          "mae": 0.73414
+        },
+        {
+          "src": "images/s23-896-f2b94f8c8fec1dc2.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "f2b94f8c8fec1dc2b1f8ea29b5727127d46655c084d307c3a54ef56190e77db1",
+          "bytes": 672482,
+          "encoding": "WebP lossless",
+          "psnr": 48.307,
+          "mae": 0.73029
+        },
+        {
+          "src": "images/s23-1174-c2e80e1a3b4db63b.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "c2e80e1a3b4db63bcddf53a3e59570f5755b7d4f623337385dc909ffa149e103",
+          "bytes": 403802,
+          "encoding": "WebP Q94",
+          "psnr": 32.9033,
+          "mae": 3.74975
+        },
+        {
+          "src": "images/s23-1280-97613357c58620c4.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "97613357c58620c4fb1343086c559ae9a62c799adf5468f650c40bbb8d127c6c",
+          "bytes": 469078,
+          "encoding": "WebP Q94",
+          "psnr": 33.5449,
+          "mae": 3.50978
+        },
+        {
+          "src": "images/s23-1672-3c46aa8aac226b52.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "3c46aa8aac226b528260ac2350147d78faef17e63fd292e82bbab3448be0883a",
+          "bytes": 727360,
+          "encoding": "WebP Q94",
+          "psnr": 35.4334,
+          "mae": 2.89712
+        }
+      ],
+      "zoom": {
+        "src": "images/s23-1672-ca999a4f761dbe00.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ca999a4f761dbe00078f0419fff8eff7b460fe06be95ef4c724e157e719fa2e9",
+        "bytes": 3138833,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-24.webp": {
+      "scene": "24",
+      "book": "honesty-64-v1",
+      "pages": [
+        27
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "3118cb4bd12a3dff466386490e5912a28589c348bd497f11b3ad4c2a8bc9926e",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s24-384-b51ac1ce43f8f825.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "b51ac1ce43f8f825da2430adadd6be4887aa1cf7b5f7127a22b9755ac8d92f9d",
+          "bytes": 149684,
+          "encoding": "WebP lossless",
+          "psnr": 48.2559,
+          "mae": 0.73543
+        },
+        {
+          "src": "images/s24-640-bbfc59d8383b2ee1.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "bbfc59d8383b2ee1e7b72b6866eab65ddb5fc062f820b52d740a626ea2fb1af4",
+          "bytes": 362632,
+          "encoding": "WebP lossless",
+          "psnr": 48.2973,
+          "mae": 0.73164
+        },
+        {
+          "src": "images/s24-896-75f695981ffe559d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "75f695981ffe559ddaebe67b3ad76facf9a699ff4799c67cf2806a79e99af0d2",
+          "bytes": 243466,
+          "encoding": "WebP Q94",
+          "psnr": 32.4209,
+          "mae": 4.03681
+        },
+        {
+          "src": "images/s24-1174-e1fb2af920b3d9c6.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "e1fb2af920b3d9c65eabb15799ed55755c6c7f777ddae72094c952daaa65fce0",
+          "bytes": 384804,
+          "encoding": "WebP Q94",
+          "psnr": 34.5079,
+          "mae": 3.24942
+        },
+        {
+          "src": "images/s24-1280-6f1d8601223cc389.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "6f1d8601223cc38956ac4b37e27e565cc32cd11228c69e23bf7d23c6d479785e",
+          "bytes": 435266,
+          "encoding": "WebP Q94",
+          "psnr": 35.155,
+          "mae": 3.04882
+        },
+        {
+          "src": "images/s24-1672-fecf6fe5f06f922c.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "fecf6fe5f06f922cd426d93391284f664f566ad4e8b15ef5afd962287197e823",
+          "bytes": 632796,
+          "encoding": "WebP Q94",
+          "psnr": 37.3125,
+          "mae": 2.43867
+        }
+      ],
+      "zoom": {
+        "src": "images/s24-1672-7ee672051317db04.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "7ee672051317db04a0039f198bc4f093db545ca4b275f3ea969dbb82213bc94e",
+        "bytes": 2934009,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-25.webp": {
+      "scene": "25",
+      "book": "honesty-64-v1",
+      "pages": [
+        29
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "c79d852d61f74cc042a8c287398b83ed0ab0d1b3bc88b371a8607a5fe84ef4b9",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s25-384-720e2e94a20d5165.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "720e2e94a20d51651f86fd43a304d8c2cc24a74ffcbc29d9fb7ee7e10c9d3ffb",
+          "bytes": 144650,
+          "encoding": "WebP lossless",
+          "psnr": 48.2687,
+          "mae": 0.73428
+        },
+        {
+          "src": "images/s25-640-c506dba54cdcfeb6.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "c506dba54cdcfeb66dafd4a5ce164a928a468884946282e1bf185532bdd94cfe",
+          "bytes": 358810,
+          "encoding": "WebP lossless",
+          "psnr": 48.2842,
+          "mae": 0.73253
+        },
+        {
+          "src": "images/s25-896-09532b17ccae82b0.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "09532b17ccae82b0537754c02689c4801eac265ae8329fb3caf6cbe75f71571a",
+          "bytes": 662360,
+          "encoding": "WebP lossless",
+          "psnr": 48.3228,
+          "mae": 0.72877
+        },
+        {
+          "src": "images/s25-1174-860b52438bfff5b9.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "860b52438bfff5b9713eb966a3409358c5224aeb740deab70edea9015b70a753",
+          "bytes": 393704,
+          "encoding": "WebP Q94",
+          "psnr": 33.0479,
+          "mae": 3.69273
+        },
+        {
+          "src": "images/s25-1280-fa59674015738779.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "fa596740157387796c15b7de69e04685e38bf3c29f4b927f23ea8a6dd5b3e241",
+          "bytes": 458422,
+          "encoding": "WebP Q94",
+          "psnr": 33.6616,
+          "mae": 3.45863
+        },
+        {
+          "src": "images/s25-1672-1781b7b14f3fd4c5.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "1781b7b14f3fd4c5031a94962350cf8d1a2d781ab7f4c59c179704ba00c5a437",
+          "bytes": 706490,
+          "encoding": "WebP Q94",
+          "psnr": 35.4727,
+          "mae": 2.87345
+        }
+      ],
+      "zoom": {
+        "src": "images/s25-1672-44f2bed5ad6c8874.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "44f2bed5ad6c887485b46fc9b996f26af359d7ff6d178b526000045390ab5f29",
+        "bytes": 3098575,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-26.webp": {
+      "scene": "26",
+      "book": "honesty-64-v1",
+      "pages": [
+        29
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "807e33176df904b7e54cfbef511a365960d53891d06b62c91136195a70d63de9",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s26-384-db1924c3a2393c1a.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "db1924c3a2393c1a73a1b8a82213c9a578239789406a2863c6abd9d4a1371024",
+          "bytes": 143916,
+          "encoding": "WebP lossless",
+          "psnr": 48.2522,
+          "mae": 0.73579
+        },
+        {
+          "src": "images/s26-640-eeb0c9797650331a.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "eeb0c9797650331aef40c4c3f4f28157da53cd8f519c5a0d8cd0ad3522ad574d",
+          "bytes": 347458,
+          "encoding": "WebP lossless",
+          "psnr": 48.3069,
+          "mae": 0.72954
+        },
+        {
+          "src": "images/s26-896-90738f51b1cf0d66.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "90738f51b1cf0d66df833947d44643dac14b6f6246d4c4f91b306d0b7f0832f3",
+          "bytes": 223850,
+          "encoding": "WebP Q94",
+          "psnr": 32.2156,
+          "mae": 4.02524
+        },
+        {
+          "src": "images/s26-1174-c323289bafea8ee9.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "c323289bafea8ee92de21e8e6a77dd78abeb37461b233178eaac4eb0dcb517ce",
+          "bytes": 342830,
+          "encoding": "WebP Q94",
+          "psnr": 33.8866,
+          "mae": 3.38789
+        },
+        {
+          "src": "images/s26-1280-86fe31b23ad89517.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "86fe31b23ad89517612ccf8a3f1b336ac1f961436022ab9d866f63dee5f5bd10",
+          "bytes": 391366,
+          "encoding": "WebP Q94",
+          "psnr": 34.4751,
+          "mae": 3.19097
+        },
+        {
+          "src": "images/s26-1672-8feb37c27c3144bf.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "8feb37c27c3144bf4a9eabd3c12af9213fa52ca5745b10095289755e9d89245a",
+          "bytes": 599502,
+          "encoding": "WebP Q94",
+          "psnr": 36.6169,
+          "mae": 2.54126
+        }
+      ],
+      "zoom": {
+        "src": "images/s26-1672-4cb9161e5b5040a3.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "4cb9161e5b5040a31498e416beb91dcbb89ac241e2bac9b89e87d88b49a20859",
+        "bytes": 2833572,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-27.webp": {
+      "scene": "27",
+      "book": "honesty-64-v1",
+      "pages": [
+        31
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "3f44139f2780990ca8c251ef870fd94fda9a7d798dafa19ee09366b98188bf56",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s27-384-51a15df3c222249a.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "51a15df3c222249aed5d816f023863103ed8d28d60985b0286ac5c8c78e7ebd8",
+          "bytes": 137638,
+          "encoding": "WebP lossless",
+          "psnr": 48.2439,
+          "mae": 0.73697
+        },
+        {
+          "src": "images/s27-640-937b109b61e3be36.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "937b109b61e3be36fe47c372e7a273f4847b972666324a4f63ef5f6a23930d62",
+          "bytes": 330314,
+          "encoding": "WebP lossless",
+          "psnr": 48.2937,
+          "mae": 0.73169
+        },
+        {
+          "src": "images/s27-896-1d331d9018e926a5.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "1d331d9018e926a58ee7b5f3b5d1b5828c36759f9326722c0b0f372cec50a426",
+          "bytes": 216570,
+          "encoding": "WebP Q94",
+          "psnr": 33.0623,
+          "mae": 3.62845
+        },
+        {
+          "src": "images/s27-1174-92d099695438dd7c.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "92d099695438dd7c332d46b57ef01ed4b518a9604ee6792beb105a2f1dddcd5b",
+          "bytes": 339282,
+          "encoding": "WebP Q94",
+          "psnr": 34.4453,
+          "mae": 3.13055
+        },
+        {
+          "src": "images/s27-1280-471ff2aaa5e1d77c.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "471ff2aaa5e1d77ca9d059583bede3c7837263f2cea40d3b4ab802030aa81d22",
+          "bytes": 391550,
+          "encoding": "WebP Q94",
+          "psnr": 34.9741,
+          "mae": 2.96385
+        },
+        {
+          "src": "images/s27-1672-839f400af79164c0.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "839f400af79164c06644dfd293c8a7e62f4550aa8e0240e9766837531d4013e6",
+          "bytes": 622088,
+          "encoding": "WebP Q94",
+          "psnr": 36.9071,
+          "mae": 2.40728
+        }
+      ],
+      "zoom": {
+        "src": "images/s27-1672-07ecff0b0fd4126f.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "07ecff0b0fd4126fdc636ddc7f4cc01ae8135824ab6379ee0cf72f4680dbecff",
+        "bytes": 2869162,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-28.webp": {
+      "scene": "28",
+      "book": "honesty-64-v1",
+      "pages": [
+        31
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "0d1e7e094a5a8cc4221c372726f9a23d8e12cf4765cfd1debcb9e81ba87dd02c",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s28-384-a7d6e63f945badef.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "a7d6e63f945badef96c31ea6dc5336009c17299f3f6af809b795bc2f4fb5f82d",
+          "bytes": 149440,
+          "encoding": "WebP lossless",
+          "psnr": 48.2365,
+          "mae": 0.73739
+        },
+        {
+          "src": "images/s28-640-e55a13d628fd7183.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "e55a13d628fd71837dee1db297f3c3e0abf015ea9941c77cabcc0fddc2156e94",
+          "bytes": 360394,
+          "encoding": "WebP lossless",
+          "psnr": 48.2783,
+          "mae": 0.73334
+        },
+        {
+          "src": "images/s28-896-e8160d4a97ae626d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "e8160d4a97ae626d4225d118e087603a0cdff0f25efb3c0a9efe62d73db98e25",
+          "bytes": 651214,
+          "encoding": "WebP lossless",
+          "psnr": 48.3159,
+          "mae": 0.72901
+        },
+        {
+          "src": "images/s28-1174-ed625e2b5ed257d7.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "ed625e2b5ed257d76639f43aef7cd21be85dcef3f3244aaa9a2c9066cfd18a8a",
+          "bytes": 368338,
+          "encoding": "WebP Q94",
+          "psnr": 32.628,
+          "mae": 3.77438
+        },
+        {
+          "src": "images/s28-1280-94f7ae6187885d40.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "94f7ae6187885d404a191ccc0632d749beaa5635293196ff76e133fc9aa719ba",
+          "bytes": 419004,
+          "encoding": "WebP Q94",
+          "psnr": 33.1944,
+          "mae": 3.55619
+        },
+        {
+          "src": "images/s28-1672-f3d1d5f225f1c19e.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "f3d1d5f225f1c19ee434d39259e82045fabc79b4c6d563cd20cd1e5a602c3614",
+          "bytes": 634496,
+          "encoding": "WebP Q94",
+          "psnr": 35.3519,
+          "mae": 2.83332
+        }
+      ],
+      "zoom": {
+        "src": "images/s28-1672-4fc14a3f95f73176.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "4fc14a3f95f73176a80f2f35372063885ccda58275bca0d21704c140713ec192",
+        "bytes": 2922173,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-29.webp": {
+      "scene": "29",
+      "book": "honesty-64-v1",
+      "pages": [
+        33,
+        61
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "dff3ca465180e2f98beb18b617dabd52838cc36a56a96e2d1258e265427a3b03",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s29-384-6a1de37a727b0a56.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "6a1de37a727b0a56f797685d03716406c4cb9f21453649e8592ff3b78559a069",
+          "bytes": 141240,
+          "encoding": "WebP lossless",
+          "psnr": 48.2579,
+          "mae": 0.73519
+        },
+        {
+          "src": "images/s29-640-b1435cf725b7ec56.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "b1435cf725b7ec562aa77da010e434931eac8152fee4ce278df7bc744b0a2f9b",
+          "bytes": 335546,
+          "encoding": "WebP lossless",
+          "psnr": 48.3048,
+          "mae": 0.72947
+        },
+        {
+          "src": "images/s29-896-9a6f4f2d7225d902.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "9a6f4f2d7225d902248a14e3e9fecf08a24aa0ccd1abe3440b2fcef6a3466fb8",
+          "bytes": 215516,
+          "encoding": "WebP Q94",
+          "psnr": 32.7254,
+          "mae": 3.82093
+        },
+        {
+          "src": "images/s29-1174-456f211277479215.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "456f211277479215c3f0d9a063ac5259981149dce6cf1547d437a2b32cf8d2c8",
+          "bytes": 331748,
+          "encoding": "WebP Q94",
+          "psnr": 34.3878,
+          "mae": 3.20809
+        },
+        {
+          "src": "images/s29-1280-a601b42a8b6d090b.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "a601b42a8b6d090bd6edb97e9a273fb0d6e331d3560275be5728c6b7bd3fec45",
+          "bytes": 382658,
+          "encoding": "WebP Q94",
+          "psnr": 35.0952,
+          "mae": 2.96885
+        },
+        {
+          "src": "images/s29-1672-cdd9f8674b7f3f6d.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cdd9f8674b7f3f6d8ed76a8f85e2e34a9d42d3dbecdc755179a91913a0df07f2",
+          "bytes": 574016,
+          "encoding": "WebP Q94",
+          "psnr": 37.0245,
+          "mae": 2.43287
+        }
+      ],
+      "zoom": {
+        "src": "images/s29-1672-dfc4b580069561c6.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "dfc4b580069561c6fd5c6be89ba4a965b1e98693195c1fedd4408e9f42c96299",
+        "bytes": 2800859,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-30.webp": {
+      "scene": "30",
+      "book": "honesty-64-v1",
+      "pages": [
+        35
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "3fa34dbcfd06ed8b1ff4865d2ff3a8056a4b327d1d661f0f684e9ebfd70dfbba",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s30-384-2dce3ac07a3115dd.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "2dce3ac07a3115dd4284374ab64f9359f7f479a81eb7e9046943ce2cd823e6a6",
+          "bytes": 125244,
+          "encoding": "WebP lossless",
+          "psnr": 48.3215,
+          "mae": 0.72822
+        },
+        {
+          "src": "images/s30-640-83256f5279bc75ee.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "83256f5279bc75ee7e877e5dbce57c70bb48e0f4ff5c261a46ad56dc4de6cbb2",
+          "bytes": 111206,
+          "encoding": "WebP Q94",
+          "psnr": 33.5169,
+          "mae": 3.45887
+        },
+        {
+          "src": "images/s30-896-b4e0c4c5712ea09b.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "b4e0c4c5712ea09bddf89ae3e8356e16595718bc5e199639ee80df1a8b4679cf",
+          "bytes": 190480,
+          "encoding": "WebP Q94",
+          "psnr": 35.5407,
+          "mae": 2.80577
+        },
+        {
+          "src": "images/s30-1174-26f92abc1a213934.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "26f92abc1a21393403a6768cf96f9bed2d621d432c1fa4df2e3efda9c9b98a35",
+          "bytes": 294464,
+          "encoding": "WebP Q94",
+          "psnr": 37.4588,
+          "mae": 2.31547
+        },
+        {
+          "src": "images/s30-1280-2de29815b0f60385.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "2de29815b0f60385dd0efcef9ccebc3446069db47564650b85cee8865d951816",
+          "bytes": 332420,
+          "encoding": "WebP Q94",
+          "psnr": 38.0081,
+          "mae": 2.19776
+        },
+        {
+          "src": "images/s30-1672-96aa5d36a9d1fb09.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "96aa5d36a9d1fb090355cdcc1361e3cd0ad86c9d59c0be2f62ae11c2e35bbd46",
+          "bytes": 505228,
+          "encoding": "WebP Q94",
+          "psnr": 40.0837,
+          "mae": 1.77841
+        }
+      ],
+      "zoom": {
+        "src": "images/s30-1672-e52b029f348bea15.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "e52b029f348bea15956f5950d910510badf7ce1cd88fc47448129bc2db99faf4",
+        "bytes": 2605934,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-31.webp": {
+      "scene": "31",
+      "book": "honesty-64-v1",
+      "pages": [
+        37
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "11b149b79445e1049bdcc89cd345aa24c7fa8c14a542dfd396d827ccac95b0b5",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s31-384-dfe2fb88061772b6.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "dfe2fb88061772b64f14b7e411581b2e8c7625f0661a682c1e880bc288c69457",
+          "bytes": 146210,
+          "encoding": "WebP lossless",
+          "psnr": 48.2319,
+          "mae": 0.73831
+        },
+        {
+          "src": "images/s31-640-eab8ff898a40ad37.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "eab8ff898a40ad37a4806afe6c33f8eadc24d244daa01580e434520d08c92d5b",
+          "bytes": 359156,
+          "encoding": "WebP lossless",
+          "psnr": 48.2938,
+          "mae": 0.73112
+        },
+        {
+          "src": "images/s31-896-19adc02882b9aade.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "19adc02882b9aade2ea6eeb9d00a548aed23ac3234790aeeec282f4cdb46a96d",
+          "bytes": 656790,
+          "encoding": "WebP lossless",
+          "psnr": 48.3053,
+          "mae": 0.73026
+        },
+        {
+          "src": "images/s31-1174-c1bd747027be0610.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "c1bd747027be06100467ab94d43f935804d2893052797d984a8cfc2f86c77afa",
+          "bytes": 379572,
+          "encoding": "WebP Q94",
+          "psnr": 33.1656,
+          "mae": 3.62538
+        },
+        {
+          "src": "images/s31-1280-e3130920bdd13146.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "e3130920bdd13146bcb7affc36bbb045a951721db73c5168175f5360d7987e54",
+          "bytes": 441110,
+          "encoding": "WebP Q94",
+          "psnr": 33.8189,
+          "mae": 3.38044
+        },
+        {
+          "src": "images/s31-1672-6f238faeaddd97d8.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6f238faeaddd97d8f7c9b24ff49a3d0deb7dd6a1f15a89e110f27fdba8ae6421",
+          "bytes": 667010,
+          "encoding": "WebP Q94",
+          "psnr": 35.7651,
+          "mae": 2.76238
+        }
+      ],
+      "zoom": {
+        "src": "images/s31-1672-eabb2dbb7c9f550a.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "eabb2dbb7c9f550ad238e0dc7fe1afdeff81da5cf0cb351ca3a24260ce551515",
+        "bytes": 3000480,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-32.webp": {
+      "scene": "32",
+      "book": "honesty-64-v1",
+      "pages": [
+        37,
+        57
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "81fdd6a940f0d09a478d2646542da4b705b0e3ce8c6cff488e19bb139a31e1b9",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s32-384-fe4a42f6c341648f.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "fe4a42f6c341648f71a40462c6ca2edd09007edbb929094e7f6d7e442121b76b",
+          "bytes": 139616,
+          "encoding": "WebP lossless",
+          "psnr": 48.2394,
+          "mae": 0.73732
+        },
+        {
+          "src": "images/s32-640-74c85e7b1d0c8709.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "74c85e7b1d0c8709ae2f900da5872ec1e6870a476a340a7d92f6eba7a510de7e",
+          "bytes": 336178,
+          "encoding": "WebP lossless",
+          "psnr": 48.2958,
+          "mae": 0.73163
+        },
+        {
+          "src": "images/s32-896-2d9bdfccb1f09e64.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "2d9bdfccb1f09e64e6a3644de8b1957052f5e0fda2414e232c7f1daeaaf233ff",
+          "bytes": 222706,
+          "encoding": "WebP Q94",
+          "psnr": 32.5766,
+          "mae": 3.77163
+        },
+        {
+          "src": "images/s32-1174-bc67cab47400d723.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "bc67cab47400d7239c8652d2ed437828efa222b9481738b36108f8c969605dcf",
+          "bytes": 351894,
+          "encoding": "WebP Q94",
+          "psnr": 34.2795,
+          "mae": 3.14007
+        },
+        {
+          "src": "images/s32-1280-3bce1cb2de1fc112.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "3bce1cb2de1fc112731a8cf38bc3a43854208f199f53e18c5ab2323453ff2643",
+          "bytes": 392858,
+          "encoding": "WebP Q94",
+          "psnr": 34.8229,
+          "mae": 2.98259
+        },
+        {
+          "src": "images/s32-1672-0fb9b6360c2f4e96.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "0fb9b6360c2f4e962d5b0e5d6ca546b70a4cae715913fce58b290fe26c5f38fd",
+          "bytes": 596756,
+          "encoding": "WebP Q94",
+          "psnr": 36.8725,
+          "mae": 2.4141
+        }
+      ],
+      "zoom": {
+        "src": "images/s32-1672-29b81662d38e190c.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "29b81662d38e190cf4a2b1411b32944a15b37c8dc885bb1066a303d0447d8bdd",
+        "bytes": 2833882,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-33.webp": {
+      "scene": "33",
+      "book": "honesty-64-v1",
+      "pages": [
+        39
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "348a9a7bcd8b80eac0db279d648678f5be68f7d56a46bcbb1ff30a8f702ea8d1",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s33-384-75be429fea18f6b3.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "75be429fea18f6b37d45c22ad12f054669fdb14ee3527037adaeb93de25f74ca",
+          "bytes": 151698,
+          "encoding": "WebP lossless",
+          "psnr": 48.2244,
+          "mae": 0.73858
+        },
+        {
+          "src": "images/s33-640-5e7a820f7353dbde.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "5e7a820f7353dbde5209fd956b31c995c42cdfb49ddb6531f6a4df6dbd6cb10e",
+          "bytes": 369434,
+          "encoding": "WebP lossless",
+          "psnr": 48.2508,
+          "mae": 0.73628
+        },
+        {
+          "src": "images/s33-896-4083bc295a39432d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "4083bc295a39432dfd768347bfd60d970342e8a5d06248ecffba094d7bd35818",
+          "bytes": 669224,
+          "encoding": "WebP lossless",
+          "psnr": 48.2692,
+          "mae": 0.734
+        },
+        {
+          "src": "images/s33-1174-3e63f4acaefd4f18.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "3e63f4acaefd4f18f40ea7e7fd7cb5ed8068d112fced2a8e246c1753b8118768",
+          "bytes": 388724,
+          "encoding": "WebP Q94",
+          "psnr": 32.8438,
+          "mae": 3.80082
+        },
+        {
+          "src": "images/s33-1280-fe7767051f19bfee.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "fe7767051f19bfee2b9b571df4d42318fc37933f92f76e3444dd33c33b7d7d5f",
+          "bytes": 444182,
+          "encoding": "WebP Q94",
+          "psnr": 33.4189,
+          "mae": 3.57807
+        },
+        {
+          "src": "images/s33-1672-7ddd54affb0f3886.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "7ddd54affb0f38869df213e09f38a07d8b385fdfc7601b8d6bc97f949c7756d9",
+          "bytes": 669500,
+          "encoding": "WebP Q94",
+          "psnr": 35.5346,
+          "mae": 2.85778
+        }
+      ],
+      "zoom": {
+        "src": "images/s33-1672-a3af93d2fe68260c.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "a3af93d2fe68260c34a1008675e5ecd82147e1ed268496bbe4a7e0405c0040f8",
+        "bytes": 2996144,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-34.webp": {
+      "scene": "34",
+      "book": "honesty-64-v1",
+      "pages": [
+        41
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "dac39e701c6f48641f90205156148b659124b5e9e5f45c5b075faad7da0c8d93",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s34-384-53fe00497f265188.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "53fe00497f265188d31ba9514f3f7cfc4fed2d9b0f94aaffaebff469ef1cf32b",
+          "bytes": 108298,
+          "encoding": "WebP lossless",
+          "psnr": 48.3777,
+          "mae": 0.72237
+        },
+        {
+          "src": "images/s34-640-ce06e7572ce061f3.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "ce06e7572ce061f30d0acf4dc8ce0957fbf90adc2ad5e50869571e8b8378facc",
+          "bytes": 100696,
+          "encoding": "WebP Q94",
+          "psnr": 35.7814,
+          "mae": 2.70791
+        },
+        {
+          "src": "images/s34-896-863ddc81bf887430.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "863ddc81bf887430f7fa60be1ef1e9b8c3519c9c65920a92652ef1b7f1278c77",
+          "bytes": 176666,
+          "encoding": "WebP Q94",
+          "psnr": 37.2567,
+          "mae": 2.35396
+        },
+        {
+          "src": "images/s34-1174-ad79bac49146ce89.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "ad79bac49146ce893d4a5e2f99fb26bc35093d9ccf44394ecaaa7ca41eab34b0",
+          "bytes": 262954,
+          "encoding": "WebP Q94",
+          "psnr": 38.5018,
+          "mae": 2.11372
+        },
+        {
+          "src": "images/s34-1280-f58f932d9abc5cb4.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "f58f932d9abc5cb4337c414bc4cabad3e12a8a64b2a50d2b502a6d6ff58a2811",
+          "bytes": 297212,
+          "encoding": "WebP Q94",
+          "psnr": 38.9441,
+          "mae": 2.03082
+        },
+        {
+          "src": "images/s34-1672-b2e55d64144db6a3.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "b2e55d64144db6a335751cab0ee45558d83e2e2e73149e3aeb3159d92240b629",
+          "bytes": 439934,
+          "encoding": "WebP Q94",
+          "psnr": 40.5382,
+          "mae": 1.72205
+        }
+      ],
+      "zoom": {
+        "src": "images/s34-1672-50c97f58e11a2b2a.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "50c97f58e11a2b2a6624801af7d799d779d73865ad7e88e66482964517823bfc",
+        "bytes": 2447431,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-35.webp": {
+      "scene": "35",
+      "book": "honesty-64-v1",
+      "pages": [
+        41
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "249d317ef5278d924febd650e27cbd0b6c342b0454f438642b68844c3fd62252",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s35-384-be3fe1cc3f6b8819.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "be3fe1cc3f6b8819b727f09ffdd067240150e70859a1d805dde1b12063bcf893",
+          "bytes": 114532,
+          "encoding": "WebP lossless",
+          "psnr": 48.3464,
+          "mae": 0.72575
+        },
+        {
+          "src": "images/s35-640-147b35ebdec593e7.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "147b35ebdec593e75c88e22ca948e890be8b1be794db5454543a62b8ffb920d6",
+          "bytes": 107068,
+          "encoding": "WebP Q94",
+          "psnr": 34.3724,
+          "mae": 3.22167
+        },
+        {
+          "src": "images/s35-896-bbb90320394d12e6.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "bbb90320394d12e622edbbe6a70c0158cce1a4c2915a22bb098c51419a3f7bdd",
+          "bytes": 199798,
+          "encoding": "WebP Q94",
+          "psnr": 35.6612,
+          "mae": 2.79815
+        },
+        {
+          "src": "images/s35-1174-0acce90fc81e7ad2.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "0acce90fc81e7ad2a59dcaceaa994c30ceca752a25edc997593403496c1d0359",
+          "bytes": 321206,
+          "encoding": "WebP Q94",
+          "psnr": 36.875,
+          "mae": 2.4808
+        },
+        {
+          "src": "images/s35-1280-90ea23a183aa180f.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "90ea23a183aa180faf36001a556ea63b853c7a669d83b42a83dc7fb6d892a883",
+          "bytes": 366758,
+          "encoding": "WebP Q94",
+          "psnr": 37.287,
+          "mae": 2.38837
+        },
+        {
+          "src": "images/s35-1672-54b317f770340062.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "54b317f7703400623d2f19d46be336f8831b880745d0739f7c219195fc6f6eb7",
+          "bytes": 560478,
+          "encoding": "WebP Q94",
+          "psnr": 38.7231,
+          "mae": 2.08603
+        }
+      ],
+      "zoom": {
+        "src": "images/s35-1672-9f71c0f8f9bb26b3.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "9f71c0f8f9bb26b3483bc3795521c53e1476942c723fdd4f6d20e9692feb334a",
+        "bytes": 2717031,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-36.webp": {
+      "scene": "36",
+      "book": "honesty-64-v1",
+      "pages": [
+        43
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "a5daf56f0f24165ecfcd459ad1760afea26ff32802ceb58ffbcd431354b98096",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s36-384-690cf10ce8a79a49.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "690cf10ce8a79a498982179da241eff493d307b752daff0988189a5c09614622",
+          "bytes": 122280,
+          "encoding": "WebP lossless",
+          "psnr": 48.3156,
+          "mae": 0.72865
+        },
+        {
+          "src": "images/s36-640-771ffae237809241.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "771ffae237809241ee062b8711ed78781b45af4c705cd1aee4fadd4a88e383ac",
+          "bytes": 114770,
+          "encoding": "WebP Q94",
+          "psnr": 33.8415,
+          "mae": 3.44468
+        },
+        {
+          "src": "images/s36-896-4f8a12b1479457a4.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "4f8a12b1479457a43ef129603f6665609d9a3c23d0ef5040081259d3db8571ab",
+          "bytes": 202246,
+          "encoding": "WebP Q94",
+          "psnr": 35.3172,
+          "mae": 2.95398
+        },
+        {
+          "src": "images/s36-1174-7588f466eba66238.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "7588f466eba662383dc6ec941ec5b8cc0e8d5c691bc42529a77212d803bd8b0c",
+          "bytes": 314436,
+          "encoding": "WebP Q94",
+          "psnr": 36.6804,
+          "mae": 2.58105
+        },
+        {
+          "src": "images/s36-1280-212d146278d41448.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "212d146278d41448e9d63474ca0e5963a29afeb63acc8f4bc60e4d91f4d556d9",
+          "bytes": 366420,
+          "encoding": "WebP Q94",
+          "psnr": 37.3211,
+          "mae": 2.40633
+        },
+        {
+          "src": "images/s36-1672-999a649cd1991afc.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "999a649cd1991afc11d64212cf0aad8f863bf78c5b5c55ff7c7e16cd4310d5d5",
+          "bytes": 565080,
+          "encoding": "WebP Q94",
+          "psnr": 39.0109,
+          "mae": 2.02222
+        }
+      ],
+      "zoom": {
+        "src": "images/s36-1672-f5d7febbf0ab6320.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "f5d7febbf0ab6320f68a2aa169cc57bc1961f6426bf6c6ae94ee5f95268b2c38",
+        "bytes": 2699684,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-38.webp": {
+      "scene": "38",
+      "book": "honesty-64-v1",
+      "pages": [
+        45
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "46ff4c5835a464219b6b4af80adec95106d241bcff67b4c12a99be0e0272119c",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s38-384-ffd1368acb1fa897.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "ffd1368acb1fa8971400cb83c4461238ae0bf4c4e78396cedc6373b098e3e173",
+          "bytes": 143426,
+          "encoding": "WebP lossless",
+          "psnr": 48.2489,
+          "mae": 0.73734
+        },
+        {
+          "src": "images/s38-640-66880f7265a0c824.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "66880f7265a0c824d87b055fe532ece4570bec77aaad2b6a27b30cdb988bcab1",
+          "bytes": 350716,
+          "encoding": "WebP lossless",
+          "psnr": 48.2924,
+          "mae": 0.73202
+        },
+        {
+          "src": "images/s38-896-c15d30da390e249d.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "c15d30da390e249d10f3f34e6c3933fc94841c04ac6a99c4039d5ec537839719",
+          "bytes": 235466,
+          "encoding": "WebP Q94",
+          "psnr": 32.1347,
+          "mae": 4.10708
+        },
+        {
+          "src": "images/s38-1174-6842bfbd2b2c998e.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "6842bfbd2b2c998e622ce358a920acf0ab5f209d140b0a07d1beb29dc8aca7e7",
+          "bytes": 377334,
+          "encoding": "WebP Q94",
+          "psnr": 33.6063,
+          "mae": 3.49191
+        },
+        {
+          "src": "images/s38-1280-5ceb1b5faeba93dd.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "5ceb1b5faeba93dd22d4ab9040f8925faac3fa8e137d8bd7ace75e0e12179110",
+          "bytes": 437296,
+          "encoding": "WebP Q94",
+          "psnr": 34.1072,
+          "mae": 3.29405
+        },
+        {
+          "src": "images/s38-1672-32726a40eaeb070f.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "32726a40eaeb070f1fd993d1caaba23e3424328b249ccf2a15ea48636b42fae4",
+          "bytes": 670488,
+          "encoding": "WebP Q94",
+          "psnr": 35.9085,
+          "mae": 2.72052
+        }
+      ],
+      "zoom": {
+        "src": "images/s38-1672-2c84bd7423a03763.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "2c84bd7423a03763ccb94c5abfe33e3dfb859037d58d069d081ba50d9216be0a",
+        "bytes": 3007826,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-39.webp": {
+      "scene": "39",
+      "book": "honesty-64-v1",
+      "pages": [
+        47,
+        62
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "ca77760bd622cbe7c46edcaf5d1b639e0e8be43658222bffd391bb26967756ee",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s39-384-38b163ca3e143630.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "38b163ca3e143630524a498835c237eeef4fce71649819b1783872ed7a76cb6d",
+          "bytes": 147352,
+          "encoding": "WebP lossless",
+          "psnr": 48.2269,
+          "mae": 0.73787
+        },
+        {
+          "src": "images/s39-640-a9467dd61d874f8f.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "a9467dd61d874f8fc64e5cb9a4903b30e412ba3371fbdf28f7d89ac1ac79f093",
+          "bytes": 355568,
+          "encoding": "WebP lossless",
+          "psnr": 48.285,
+          "mae": 0.73195
+        },
+        {
+          "src": "images/s39-896-706bbed85b8632d2.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "706bbed85b8632d205b0779154ec6a57214011cb1f271040e5f3f4ab39d7745f",
+          "bytes": 239242,
+          "encoding": "WebP Q94",
+          "psnr": 32.6326,
+          "mae": 3.89479
+        },
+        {
+          "src": "images/s39-1174-a21ac3f86004bbbf.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "a21ac3f86004bbbf27721ab03647e079b40e00d061f656027026033ce8e8e18a",
+          "bytes": 381408,
+          "encoding": "WebP Q94",
+          "psnr": 34.5693,
+          "mae": 3.1957
+        },
+        {
+          "src": "images/s39-1280-13f93ab5b8e19edf.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "13f93ab5b8e19edf02d6f22970d08e48f5f95517f161379ab6268a615f5daf76",
+          "bytes": 438240,
+          "encoding": "WebP Q94",
+          "psnr": 35.155,
+          "mae": 3.00412
+        },
+        {
+          "src": "images/s39-1672-34b4fbcb728c032d.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "34b4fbcb728c032d1957b702e1ace26518c4c747cfc9fb0293bf1dd34f5529cd",
+          "bytes": 664276,
+          "encoding": "WebP Q94",
+          "psnr": 37.116,
+          "mae": 2.46103
+        }
+      ],
+      "zoom": {
+        "src": "images/s39-1672-9356575288af3a76.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "9356575288af3a7698f79efcddb132d333fcb84e881b54ac63c2a1d64318c265",
+        "bytes": 3055825,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-40.webp": {
+      "scene": "40",
+      "book": "honesty-64-v1",
+      "pages": [
+        49,
+        62
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "6cf298bd12e987fbc005281fa996f8895bda92a723310e74cef6f99f2d14cf2a",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s40-384-05166ee98c304c6e.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "05166ee98c304c6e2f2299449177fbb131fa122573a4d8c1d6a741556e55883b",
+          "bytes": 143718,
+          "encoding": "WebP lossless",
+          "psnr": 48.2537,
+          "mae": 0.73649
+        },
+        {
+          "src": "images/s40-640-52b0a06b7b297fca.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "52b0a06b7b297fcafc44f484c9b510af558d82a8e1eeec18f0f7ff03d95e2cd4",
+          "bytes": 351238,
+          "encoding": "WebP lossless",
+          "psnr": 48.2998,
+          "mae": 0.73026
+        },
+        {
+          "src": "images/s40-896-78a33160bad670e0.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "78a33160bad670e0d84d1e9761858deafc402ae262a1fb7f7b3d9ebdc683eb16",
+          "bytes": 240358,
+          "encoding": "WebP Q94",
+          "psnr": 32.3399,
+          "mae": 4.01672
+        },
+        {
+          "src": "images/s40-1174-100a3c73ee7e0c5a.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "100a3c73ee7e0c5a03ea318071c8ee21f036144dc17422311a231b6a60ffca55",
+          "bytes": 388794,
+          "encoding": "WebP Q94",
+          "psnr": 33.9651,
+          "mae": 3.38522
+        },
+        {
+          "src": "images/s40-1280-12214df798490185.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "12214df79849018512838d78698cf5adb8a87e152b9286f93026069b493c4cb3",
+          "bytes": 450716,
+          "encoding": "WebP Q94",
+          "psnr": 34.5244,
+          "mae": 3.18669
+        },
+        {
+          "src": "images/s40-1672-45ec1c8703c2e0a3.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "45ec1c8703c2e0a323a2ee184177ff8c8bf39f943da9b343902f5afd0fdf28d5",
+          "bytes": 687542,
+          "encoding": "WebP Q94",
+          "psnr": 36.3552,
+          "mae": 2.65068
+        }
+      ],
+      "zoom": {
+        "src": "images/s40-1672-f8802c2be449306e.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "f8802c2be449306e4a8f23470b2a1b416335175ed49b7894d738b55542a4f7ea",
+        "bytes": 3053849,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-41.webp": {
+      "scene": "41",
+      "book": "honesty-64-v1",
+      "pages": [
+        49,
+        62
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "124f9649776b757707d32de8e732b6f70852d6ce49653d3dbf21c7e9ed294f60",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s41-384-54991fec1ebf09c6.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "54991fec1ebf09c6c0fe530394aefb162bfe62b40b203c9b0c5bbeca9695068a",
+          "bytes": 137770,
+          "encoding": "WebP lossless",
+          "psnr": 48.2604,
+          "mae": 0.73573
+        },
+        {
+          "src": "images/s41-640-2cd8220692852ebe.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "2cd8220692852ebe835740f03d0b7b78be676f788f7dc732c3497b9884ff28b7",
+          "bytes": 329288,
+          "encoding": "WebP lossless",
+          "psnr": 48.3154,
+          "mae": 0.72856
+        },
+        {
+          "src": "images/s41-896-3c9c78552a007a75.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "3c9c78552a007a75c34a9e6d7414e6580f8c0b86235046daa3125a77c6e21593",
+          "bytes": 222674,
+          "encoding": "WebP Q94",
+          "psnr": 33.6874,
+          "mae": 3.51902
+        },
+        {
+          "src": "images/s41-1174-bc4483b81abe3408.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "bc4483b81abe34083508ddc48036662b827f6d7a6faea597d441ac40d892ade3",
+          "bytes": 344768,
+          "encoding": "WebP Q94",
+          "psnr": 35.4659,
+          "mae": 2.92795
+        },
+        {
+          "src": "images/s41-1280-617394462c9d5fbb.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "617394462c9d5fbb9e74468628a6587cd4b35fd27da416d2299f9531ef3bc95d",
+          "bytes": 393328,
+          "encoding": "WebP Q94",
+          "psnr": 36.0099,
+          "mae": 2.76932
+        },
+        {
+          "src": "images/s41-1672-91c8695c46879784.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "91c8695c46879784008d9c3d9433d185d994d2862f4bc55ca9207e35e216274c",
+          "bytes": 597330,
+          "encoding": "WebP Q94",
+          "psnr": 37.9386,
+          "mae": 2.27183
+        }
+      ],
+      "zoom": {
+        "src": "images/s41-1672-7d4297d04ee93dc3.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "7d4297d04ee93dc3c5d3ada1ae99fb5a23bce59e046a415855ef4a8859b0d4ed",
+        "bytes": 2872051,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-42.webp": {
+      "scene": "42",
+      "book": "honesty-64-v1",
+      "pages": [
+        51
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "29921cc22342d4d18bb1efec6c866ffbe469fc0f9747bde0b56a585422dd0051",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s42-384-05119594f26c29da.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "05119594f26c29dae777b26d0464c3eac09d4c0d817d5e8d8c64b5d22e7f5dd9",
+          "bytes": 139228,
+          "encoding": "WebP lossless",
+          "psnr": 48.2458,
+          "mae": 0.73685
+        },
+        {
+          "src": "images/s42-640-05b06f4f6036e311.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "05b06f4f6036e311d035f96fd732b1e92cb06f1ebc5ff51a0b72d6ac743d6ab9",
+          "bytes": 342308,
+          "encoding": "WebP lossless",
+          "psnr": 48.2999,
+          "mae": 0.73078
+        },
+        {
+          "src": "images/s42-896-aa5c369eed325042.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "aa5c369eed325042d88655fdb02a462b114d2233cce90ce2b443f843372df9f4",
+          "bytes": 229676,
+          "encoding": "WebP Q94",
+          "psnr": 32.8167,
+          "mae": 3.87392
+        },
+        {
+          "src": "images/s42-1174-5250599f6aaf89e2.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "5250599f6aaf89e20c6f27e115da2771e55fb508f4a49dbace70789c28ebb953",
+          "bytes": 378274,
+          "encoding": "WebP Q94",
+          "psnr": 34.4497,
+          "mae": 3.2287
+        },
+        {
+          "src": "images/s42-1280-1c25ff343d7365bc.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "1c25ff343d7365bc370c5e7436d088ffdbe613385c9af224d342b1b0586b46ad",
+          "bytes": 429974,
+          "encoding": "WebP Q94",
+          "psnr": 34.9324,
+          "mae": 3.07904
+        },
+        {
+          "src": "images/s42-1672-59683c2ac9b0d588.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "59683c2ac9b0d588b0c01d681e06591c21e492409d99526f46207cc7b20b4e12",
+          "bytes": 667364,
+          "encoding": "WebP Q94",
+          "psnr": 36.955,
+          "mae": 2.48404
+        }
+      ],
+      "zoom": {
+        "src": "images/s42-1672-b01d13aa4763eb32.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "b01d13aa4763eb327f93cf780a8b57ed1c1cc6c93674bf165b03dc875be63ca8",
+        "bytes": 2991346,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-43.webp": {
+      "scene": "43",
+      "book": "honesty-64-v1",
+      "pages": [
+        51
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "07952b9c174ef51619a6f1b4a935544caf8e37c5f2e0f1c8f5dc3658d6119a49",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s43-384-b7133672af738261.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "b7133672af738261f6497e986750a4ad908341b8cbbc654c84c1826432328cb4",
+          "bytes": 145634,
+          "encoding": "WebP lossless",
+          "psnr": 48.2421,
+          "mae": 0.7365
+        },
+        {
+          "src": "images/s43-640-dd301c7bbfe0c2d6.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "dd301c7bbfe0c2d6e330b03aec457481bf1870cf7547777211d26d539de9f529",
+          "bytes": 355692,
+          "encoding": "WebP lossless",
+          "psnr": 48.2934,
+          "mae": 0.7312
+        },
+        {
+          "src": "images/s43-896-baa93de9f0299d0f.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "baa93de9f0299d0f7a94dd527ba5bec8f50bdf4c437494e87ff45d70d113ad97",
+          "bytes": 241346,
+          "encoding": "WebP Q94",
+          "psnr": 32.5657,
+          "mae": 3.93821
+        },
+        {
+          "src": "images/s43-1174-c4696eb5a9731da5.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "c4696eb5a9731da5233a116dde628d9464487cb02d0d990e5cf33294f0e18d62",
+          "bytes": 385430,
+          "encoding": "WebP Q94",
+          "psnr": 34.3529,
+          "mae": 3.24545
+        },
+        {
+          "src": "images/s43-1280-5db5960617613fbc.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "5db5960617613fbc23216d256435e0c39f2599f4a9e7a32db2cd7433ec3655c4",
+          "bytes": 441832,
+          "encoding": "WebP Q94",
+          "psnr": 34.9076,
+          "mae": 3.05422
+        },
+        {
+          "src": "images/s43-1672-6a117347e576dd71.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6a117347e576dd7158ec0052cc8bc5241ef32e9a7de2cb0f7df59c0ad1513e1e",
+          "bytes": 666460,
+          "encoding": "WebP Q94",
+          "psnr": 36.8665,
+          "mae": 2.49514
+        }
+      ],
+      "zoom": {
+        "src": "images/s43-1672-e07dcd55ef1d8c5e.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "e07dcd55ef1d8c5ece7c6389e3b7779e453e59c8402f449b7a59aedb15f8c4f1",
+        "bytes": 3015695,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-44.webp": {
+      "scene": "44",
+      "book": "honesty-64-v1",
+      "pages": [
+        53
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "a0f71e6f612cb9ca9d29f500a5408a997280cd77e603590aa1bcf3e5274d8712",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s44-384-8c90a6fef749f220.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "8c90a6fef749f220690b20bc1d35741c3b8d831f1e28635612682b779958dfb0",
+          "bytes": 146174,
+          "encoding": "WebP lossless",
+          "psnr": 48.2371,
+          "mae": 0.738
+        },
+        {
+          "src": "images/s44-640-4c4be81deec38eee.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "4c4be81deec38eeeef43200fe9b1c2d5bb7de584298cc2f139ea23a8de8430ed",
+          "bytes": 354912,
+          "encoding": "WebP lossless",
+          "psnr": 48.2735,
+          "mae": 0.73428
+        },
+        {
+          "src": "images/s44-896-79bdc7fa9a1f8b4a.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "79bdc7fa9a1f8b4ab54835def4f66e027b10fdf47fd050aac1283b72b10a50b7",
+          "bytes": 238288,
+          "encoding": "WebP Q94",
+          "psnr": 32.2891,
+          "mae": 4.04796
+        },
+        {
+          "src": "images/s44-1174-f64981c72b81551a.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "f64981c72b81551a5f37a77762c5c53aa452fe5f185529ddca59cb4af1cc964c",
+          "bytes": 377132,
+          "encoding": "WebP Q94",
+          "psnr": 33.8581,
+          "mae": 3.40853
+        },
+        {
+          "src": "images/s44-1280-dbb55ed46166530f.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "dbb55ed46166530f5c55d68587561fde40dc3aec0b964743e2d1af934e5441c2",
+          "bytes": 433078,
+          "encoding": "WebP Q94",
+          "psnr": 34.402,
+          "mae": 3.20396
+        },
+        {
+          "src": "images/s44-1672-529b24035b0a46ad.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "529b24035b0a46adb404ffde5c524232f3372dec3fb44c6a73bbfa96008709a2",
+          "bytes": 658692,
+          "encoding": "WebP Q94",
+          "psnr": 36.288,
+          "mae": 2.63319
+        }
+      ],
+      "zoom": {
+        "src": "images/s44-1672-21f81db58d44db1e.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "21f81db58d44db1e2a0dfde6e7210a06ff6362d3e759d9f0037d4f9e491c9f67",
+        "bytes": 2989688,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-45.webp": {
+      "scene": "45",
+      "book": "honesty-64-v1",
+      "pages": [
+        55
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "de93a4c200bded8057abd7ac14a96c3078a4dbe4f0ba75b35163c44ff32a2569",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s45-384-be380d9c0d0f6b01.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "be380d9c0d0f6b01dff6baeef38de209d0ee32b299e0967a0f8a1d81e2fe3a9a",
+          "bytes": 128726,
+          "encoding": "WebP lossless",
+          "psnr": 48.3195,
+          "mae": 0.72867
+        },
+        {
+          "src": "images/s45-640-f368c3d1f4fc871b.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f368c3d1f4fc871bef031f00df7b944ca2fa369349f0a9c1bc94a8f7f34f7253",
+          "bytes": 112344,
+          "encoding": "WebP Q94",
+          "psnr": 33.1311,
+          "mae": 3.66908
+        },
+        {
+          "src": "images/s45-896-df1f870b01167a3f.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "df1f870b01167a3ff69cd9bfcaf25b2a726ef3d70f1b454528c605eea43dcacf",
+          "bytes": 192208,
+          "encoding": "WebP Q94",
+          "psnr": 35.0652,
+          "mae": 2.99443
+        },
+        {
+          "src": "images/s45-1174-1824e10f9333c944.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "1824e10f9333c94426b4c472d3f9391e84959959847e8e2121d4fb60a92fb5fe",
+          "bytes": 292114,
+          "encoding": "WebP Q94",
+          "psnr": 36.9225,
+          "mae": 2.48278
+        },
+        {
+          "src": "images/s45-1280-e13d238f9b5b34fd.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "e13d238f9b5b34fd9341917734d31f69664d35e03d067bad45ad16977d9a0e4e",
+          "bytes": 326452,
+          "encoding": "WebP Q94",
+          "psnr": 37.431,
+          "mae": 2.36818
+        },
+        {
+          "src": "images/s45-1672-34f9203a296f0f0d.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "34f9203a296f0f0dc9fd4198dc3a3900c0d0ec7afc87cfd7cb36b9b1034313e7",
+          "bytes": 506650,
+          "encoding": "WebP Q94",
+          "psnr": 39.5014,
+          "mae": 1.90681
+        }
+      ],
+      "zoom": {
+        "src": "images/s45-1672-81f17ad7dfa6cff9.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "81f17ad7dfa6cff901d68ce22b01c626f6fb5fb24e3e7ea2a05d094423fd3e78",
+        "bytes": 2609830,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-49.webp": {
+      "scene": "49",
+      "book": "honesty-64-v1",
+      "pages": [
+        59
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "b59e3a3e4e6843d827621fb792b65ff3d972735c6800f53e98f164b90d9c1c16",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s49-384-c4390d3c6beb9886.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "c4390d3c6beb9886a8e478e218ba485d466c7980de8963244005c18d7f3b6cdc",
+          "bytes": 115414,
+          "encoding": "WebP lossless",
+          "psnr": 48.3678,
+          "mae": 0.72334
+        },
+        {
+          "src": "images/s49-640-2ee103958ce03a28.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "2ee103958ce03a2885d2d959b0b048f1f15a668def3208b79d58d259aaaa5e88",
+          "bytes": 112608,
+          "encoding": "WebP Q94",
+          "psnr": 34.9949,
+          "mae": 3.05232
+        },
+        {
+          "src": "images/s49-896-7fcf6af6fe94013a.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "7fcf6af6fe94013ac34030b6d91f938d6f25e1e0f5ca8e5c3d55c9ea517fcd72",
+          "bytes": 206518,
+          "encoding": "WebP Q94",
+          "psnr": 36.1506,
+          "mae": 2.70021
+        },
+        {
+          "src": "images/s49-1174-f884a0c09fdf5434.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "f884a0c09fdf5434679028f807220b27a6337059660368e1ad53f810e6009a01",
+          "bytes": 325848,
+          "encoding": "WebP Q94",
+          "psnr": 37.2368,
+          "mae": 2.434
+        },
+        {
+          "src": "images/s49-1280-c203805c1be19388.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "c203805c1be19388476b7fe8086ad88cbaed9a96f240aea18940135112c829b1",
+          "bytes": 372884,
+          "encoding": "WebP Q94",
+          "psnr": 37.6276,
+          "mae": 2.34494
+        },
+        {
+          "src": "images/s49-1672-38e330e55c01cb3f.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "38e330e55c01cb3f8f8ecfb6662b352cb8de4a6a77f3011d844ceb9533622df2",
+          "bytes": 583704,
+          "encoding": "WebP Q94",
+          "psnr": 39.0871,
+          "mae": 2.01811
+        }
+      ],
+      "zoom": {
+        "src": "images/s49-1672-3a412280a3e04425.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "3a412280a3e0442595bdce8fe9cb8ee8196daa4a6f1e51dac98790a52bae35d8",
+        "bytes": 2756913,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-47.webp": {
+      "scene": "47",
+      "book": "honesty-64-v1",
+      "pages": [
+        60
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "d21b66cc98378a1c0be8b6d1688691ffccfb3d81aab1a150afde08c9ab708f96",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s47-384-ab5845d80506c11d.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "ab5845d80506c11daae5cb406eb25e99db76889212c724fd75926f9b77930bf5",
+          "bytes": 125856,
+          "encoding": "WebP lossless",
+          "psnr": 48.3948,
+          "mae": 0.71999
+        },
+        {
+          "src": "images/s47-640-cda01067b7a6bccc.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "cda01067b7a6bcccd073a49b2c8f9dc61e380a070bab7fa1fe458a473f3674df",
+          "bytes": 112508,
+          "encoding": "WebP Q94",
+          "psnr": 33.1895,
+          "mae": 3.40512
+        },
+        {
+          "src": "images/s47-896-9e9786004c241b89.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "9e9786004c241b896a4915bfab35001d0214748fdcf71e55855fbdf4b891098e",
+          "bytes": 195372,
+          "encoding": "WebP Q94",
+          "psnr": 34.6543,
+          "mae": 2.88111
+        },
+        {
+          "src": "images/s47-1174-38ebf03612dd2800.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "38ebf03612dd2800c6013c9e99be1a4cd4fc59cf957bca989f212c92c35e364b",
+          "bytes": 298206,
+          "encoding": "WebP Q94",
+          "psnr": 36.2527,
+          "mae": 2.44989
+        },
+        {
+          "src": "images/s47-1280-337b5669c1e8dc57.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "337b5669c1e8dc571ca98b9b4970c2ce4d05478aaa65efbcccff9171fbe4e5d8",
+          "bytes": 336984,
+          "encoding": "WebP Q94",
+          "psnr": 36.7698,
+          "mae": 2.33118
+        },
+        {
+          "src": "images/s47-1672-6a7ae098cde9addb.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6a7ae098cde9addb14a213d8d9ab44227d0a4f37f9476e3de136c93a96ebadbf",
+          "bytes": 494940,
+          "encoding": "WebP Q94",
+          "psnr": 38.6574,
+          "mae": 1.92659
+        }
+      ],
+      "zoom": {
+        "src": "images/s47-1672-403ecd08cfbf8c2c.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "403ecd08cfbf8c2cc3813047905de4a67c12b755fb469a750c01ce72f0d63559",
+        "bytes": 2536760,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-50.webp": {
+      "scene": "50",
+      "book": "honesty-64-v1",
+      "pages": [
+        63
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "a277891c161af493ce4e723cfd6c9b14bdb6f903da44b388f62e5f78e2473817",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "author review pending",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s50-384-5525cb8147fce0f8.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "5525cb8147fce0f85052022abeda332bab8400ba9e69f94bfa3a57400fb5a32a",
+          "bytes": 144896,
+          "encoding": "WebP lossless",
+          "psnr": 48.2665,
+          "mae": 0.73484
+        },
+        {
+          "src": "images/s50-640-7cee44bf89e19af4.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "7cee44bf89e19af4e68b47037f9b4db19e86ac17caae476bf27ab78376a8290d",
+          "bytes": 357404,
+          "encoding": "WebP lossless",
+          "psnr": 48.2899,
+          "mae": 0.73261
+        },
+        {
+          "src": "images/s50-896-27172a656b01fd5e.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "27172a656b01fd5e846fb128c0155201ed9b74b34467389ef14aa22252497994",
+          "bytes": 656800,
+          "encoding": "WebP lossless",
+          "psnr": 48.3172,
+          "mae": 0.72862
+        },
+        {
+          "src": "images/s50-1174-27e780f2f4ba56a8.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "27e780f2f4ba56a879e667f1e29988f1ca43dd87cb01fbfb19cd2231635abc3a",
+          "bytes": 389786,
+          "encoding": "WebP Q94",
+          "psnr": 33.0136,
+          "mae": 3.64678
+        },
+        {
+          "src": "images/s50-1280-c7a75b2ae4283510.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "c7a75b2ae4283510e1bc3a84e27ec1652114ec8dab40fa9f771de099b35e4e4d",
+          "bytes": 450442,
+          "encoding": "WebP Q94",
+          "psnr": 33.6271,
+          "mae": 3.41643
+        },
+        {
+          "src": "images/s50-1672-32e00bae77759cfb.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "32e00bae77759cfbddc6fe2a9cbc049e77912945e08492bb41e398ef65b8314c",
+          "bytes": 678366,
+          "encoding": "WebP Q94",
+          "psnr": 35.527,
+          "mae": 2.81258
+        }
+      ],
+      "zoom": {
+        "src": "images/s50-1672-7069bfe15cdb52bb.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "7069bfe15cdb52bb7a63c545bfadca406d077a0673a016a7fbd6382ebfd17a50",
+        "bytes": 3020804,
+        "encoding": "PNG lossless"
+      }
+    },
+    "art/page-19.webp": {
+      "scene": "19",
+      "book": "honesty-64-v1",
+      "pages": [
+        64
+      ],
+      "sourceKind": "individual",
+      "native": [
+        1672,
+        941
+      ],
+      "masterSha256": "971a5145544e715e97adcab8e6b03b72009223abfb11912d48eee6466e9154ab",
+      "profileSha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796",
+      "approval": "retained full-size source",
+      "encoding": "sRGB assumed for untagged 8-bit RGB. Output ICC tagged.",
+      "display": [
+        {
+          "src": "images/s19-384-3a1ba2ce28871c26.webp",
+          "width": 384,
+          "height": 216,
+          "sha256": "3a1ba2ce28871c263de71867d9427319186a0eb2aa37ee2d018dae90bf4e644a",
+          "bytes": 105348,
+          "encoding": "WebP lossless",
+          "psnr": 48.3962,
+          "mae": 0.72021
+        },
+        {
+          "src": "images/s19-640-c8b98cdd3378c32b.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "c8b98cdd3378c32b05587a4a528c9895b490df8472628cdb2549a6b218fbd5b0",
+          "bytes": 98078,
+          "encoding": "WebP Q94",
+          "psnr": 35.3023,
+          "mae": 2.89944
+        },
+        {
+          "src": "images/s19-896-d75e32c64c7c1576.webp",
+          "width": 896,
+          "height": 504,
+          "sha256": "d75e32c64c7c1576daf7ecbe0b6a036ff8b20475bd380061dda6cd8515ac6400",
+          "bytes": 174634,
+          "encoding": "WebP Q94",
+          "psnr": 36.387,
+          "mae": 2.58226
+        },
+        {
+          "src": "images/s19-1174-dd27545dfd1ad3d9.webp",
+          "width": 1174,
+          "height": 661,
+          "sha256": "dd27545dfd1ad3d96e778089a87c32c8596ab1d34ab3c3ffbd1d8b6d0b4336e5",
+          "bytes": 264208,
+          "encoding": "WebP Q94",
+          "psnr": 37.5141,
+          "mae": 2.32583
+        },
+        {
+          "src": "images/s19-1280-bfd2007cda04ffa8.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "bfd2007cda04ffa8e0cc6215420548ae35ac08c1d49d099f9c030aea9a2f6b9b",
+          "bytes": 301142,
+          "encoding": "WebP Q94",
+          "psnr": 37.93,
+          "mae": 2.23435
+        },
+        {
+          "src": "images/s19-1672-ccf4b6a9ccb6ce5a.webp",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ccf4b6a9ccb6ce5afde5444ef5e22b3cbb55fa0ef917f1e92fa1b8e5b44579c3",
+          "bytes": 464714,
+          "encoding": "WebP Q94",
+          "psnr": 39.5806,
+          "mae": 1.88855
+        }
+      ],
+      "zoom": {
+        "src": "images/s19-1672-ad902f9ca757283f.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ad902f9ca757283f829787dbf7e6a3caec863e28e53ac163d8986396c9271540",
+        "bytes": 2479615,
+        "encoding": "PNG lossless"
+      }
+    }
+  }
+}
