@@ -668,8 +668,6 @@ function coverView(){
  $('#openLabel').textContent='Open Book'
  openBook.setAttribute('aria-label',$('#openLabel').textContent+' · '+b.title)
  jacket.showModal()
- const img=$('#painting')
- if(!img.src)Optics.preview(img,quality.items['art/page-01.webp'],img.clientWidth)
 }
 function enterBook(){
  if(!jacket.open||jacket.classList.contains('opening'))return
@@ -727,8 +725,6 @@ function restartBook(){dismissEnd();show(0);coverView()}
 $('#again').onclick=restartBook
 $('#review').onclick=()=>{dismissEnd();show(56);controls(true)}
 $('#shelf').onclick=()=>{
- const img=$('#shelfArt')
- if(!img.src)Optics.preview(img,quality.items['art/page-01.webp'],440)
  library.showModal()
 }
 $('#returnBook').onclick=()=>{library.close();restartBook()}
