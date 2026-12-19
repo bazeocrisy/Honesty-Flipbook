@@ -354,10 +354,11 @@ function illustration(e){
  zoom.onclick=()=>inspectArt(e,img)
  return btn
 }
+function printSource(p){return p.id+'.svg'+(p.number===1?'?v=e3f35709b360a7f5':'')}
 function page(i,side=''){
  let a=el('article'),p=pages[i];a.className=side;a.dataset.i=i;if(!p)return a;
  a.setAttribute('aria-label','Page '+p.number);let content=el('div');
- if(!read){let img=el('img');img.draggable=false;img.alt='';img.src=p.id+'.svg';img.className='print';img.alt='';img.draggable=false;img.onerror=()=>{img.remove();content.className='';a.classList.add('read');a.tabIndex=0;const figs=[...a.querySelectorAll('.fixed')];content.replaceChildren();for(let e of p.elements){if(e.type==='image'){let t=figs.shift();t.classList.remove('fixed');t.removeAttribute('style');content.append(t)}else{let t=el('p');t.textContent=e.text;t.className=e.role;content.append(t)}}};a.append(img);content.className='hidden'}else{a.classList.add('read');a.tabIndex=0}
+ if(!read){let img=el('img');img.draggable=false;img.alt='';img.src=printSource(p);img.className='print';img.alt='';img.draggable=false;img.onerror=()=>{img.remove();content.className='';a.classList.add('read');a.tabIndex=0;const figs=[...a.querySelectorAll('.fixed')];content.replaceChildren();for(let e of p.elements){if(e.type==='image'){let t=figs.shift();t.classList.remove('fixed');t.removeAttribute('style');content.append(t)}else{let t=el('p');t.textContent=e.text;t.className=e.role;content.append(t)}}};a.append(img);content.className='hidden'}else{a.classList.add('read');a.tabIndex=0}
  for(let e of p.elements){let v=el(e.type==='image'?'img':'p');if(e.type==='image'){v=illustration(e);if(!read){a.append(v);continue}}else{v.textContent=e.text;v.className=e.role;if(e.role==='heading'){v.setAttribute('role','heading');v.setAttribute('aria-level','2')}}content.append(v)}
  if(mobile&&read)content.className='flow';a.append(content);return a
 }
@@ -370,9 +371,9 @@ function update(){
  $('#count').textContent=(pair?'Pages ':'Page ')+(start+1)+(pair&&start+1<n?'–'+(start+2):'')+' of '+n;
  $('#subcount').textContent=''
  paginate()
- jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='https://bazeocrisy.github.io/Honesty-Flipbook/book-1/pdf.html?v=884f0aa21bd30e17#page='+(pos+1);save()
+ jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='https://bazeocrisy.github.io/Honesty-Flipbook/book-1/pdf.html?v=56d85a5f9bbf7e92#page='+(pos+1);save()
  for(let i=start-(pair?2:1);i<=start+(pair?3:1);i++)if(valid(i)&&(i<start||i>start+(pair?1:0))){
-  if(navigator.connection?.saveData)continue;if(!read)new Image().src=pages[i].id+'.svg'
+  if(navigator.connection?.saveData)continue;if(!read)new Image().src=printSource(pages[i])
   for(const e of pages[i].elements)if(e.type==='image'){const p=new Image();p.fetchPriority='low';artSource(e,p)}
  }
 }
@@ -495,7 +496,7 @@ async function loadData(path,expected){
   }catch(error){if(attempt)throw error}
  }
 }
-Promise.all([loadData('book.json?v=cf5f97ac351497d4','cf5f97ac351497d41331535050d4acc3ec788e5d427349c9880da6814148057c'),loadData('proof.json?v=67d4f641d58032ce','67d4f641d58032ce17eccfe853d127fe0646b274c645bad61bb764a52211018b'),loadData('times.json?v='+narrationVersion,'13b3bec2f73e0a7f616e3920fe5a190d21221abaaa0f5458156837426bca25e9').catch(()=>{throw Error('Narration timing could not load.')})]).then(([data,manifest,cues])=>{
+Promise.all([loadData('book.json?v=9f18c7fa3ed268c9','9f18c7fa3ed268c9d025475e49ff223ac83c175942ec6a8c6fce2e1f6f56ec63'),loadData('proof.json?v=67d4f641d58032ce','67d4f641d58032ce17eccfe853d127fe0646b274c645bad61bb764a52211018b'),loadData('times.json?v='+narrationVersion,'13b3bec2f73e0a7f616e3920fe5a190d21221abaaa0f5458156837426bca25e9').catch(()=>{throw Error('Narration timing could not load.')})]).then(([data,manifest,cues])=>{
  if(!Array.isArray(cues)||cues.length!==data.pages.length||!cues.every((page,i)=>Array.isArray(page)&&page.length===data.pages[i].elements.filter(e=>e.type==='text').length&&page[0]===0&&page.every((v,j)=>Number.isFinite(v)&&(j===0||v>page[j-1]))))throw Error('Narration timing could not load.')
  times=cues
  if(manifest.book!==data.edition_id||!data.pages.every(p=>p.elements.every(e=>e.type!=='image'||manifest.items[e.src]?.pages.includes(p.number))))throw Error('Unmatched book')
