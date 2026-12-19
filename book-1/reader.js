@@ -92,7 +92,8 @@ function voiceUI(){talk.innerHTML=state==='idle'?icon('M3 14v-2a9 9 0 0 1 18 0v2
 let seekPending=false,times=[],player=new Audio(),fileMode=false,current=0
 player.preload='none'
 const narrationVersion='headings1',headingOffsets=[0.0,0.0,0.0,0.0,0.0,5.302857,2.742857,4.754286,2.742857,4.702041,2.742857,4.832653,2.742857,4.362449,0.0,4.649796,2.847347,5.433469,2.847347,4.780408,2.847347,5.668571,2.847347,4.597551,0.0,5.564082,3.343673,5.668571,3.343673,5.32898,3.343673,5.041633,3.343673,6.321633,3.343673,5.067755,0.0,5.407347,3.082449,5.12,3.082449,4.963265,3.082449,5.355102,3.082449,5.616327,0.0,6.373878,3.63102,6.452245,3.63102,5.485714,3.63102,5.799184,3.63102,5.668571,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]
-const audioURL=i=>pages[i].id+'.mp3?v='+narrationVersion
+const trackVersion=i=>i===1?'authorintro1':i===0?'titlecredit1':narrationVersion
+const audioURL=i=>pages[i].id+'.mp3?v='+trackVersion(i)
 
 function clearHighlight(){
  book.querySelectorAll('.reading').forEach(v=>v.classList.remove('reading'))
@@ -124,12 +125,12 @@ function highlight(){
 }
 function checkpoint(){
  if(!fileMode||!ready||seekPending||player.seeking||player.ended||player.currentSrc!==new URL(audioURL(current),location.href).href||!Number.isFinite(player.currentTime)||player.currentTime<=0)return
- prefs.audio={page:current,seconds:player.currentTime,voice:prefs.voice,version:narrationVersion}
+ prefs.audio={page:current,seconds:player.currentTime,voice:prefs.voice,version:trackVersion(current)}
  save()
 }
 function savedTime(i){
  const a=prefs.audio
- return a&&a.page===i&&a.voice===prefs.voice&&a.version===narrationVersion&&Number.isFinite(a.seconds)&&a.seconds>0?a.seconds:0
+ return a&&a.page===i&&a.voice===prefs.voice&&a.version===trackVersion(i)&&Number.isFinite(a.seconds)&&a.seconds>0?a.seconds:0
 }
 player.ontimeupdate=()=>{if(fileMode&&state==='playing'){highlight();checkpoint()}}
 // Keep controls in sync with interruptions and headset commands.
@@ -198,7 +199,7 @@ function playFile(i,resume=false,recovery=null){
  voiceUI()
  const fail=()=>{
   if(id!==token)return
-  if(seekPending&&wantedOffset>0)prefs.audio={page:i,seconds:wantedOffset,voice:prefs.voice,version:narrationVersion}
+  if(seekPending&&wantedOffset>0)prefs.audio={page:i,seconds:wantedOffset,voice:prefs.voice,version:trackVersion(i)}
   stopVoice();save();say('Playback stopped. Tap Read to Me to retry Alicia’s recording.')
  }
  player.onerror=fail
@@ -345,6 +346,7 @@ new ResizeObserver(refreshWidths).observe(book)
 function illustration(e){
  let btn=el('div'),zoom=el('button'),img=el('img')
  btn.className='art';zoom.className='zoomArt';zoom.title='Enlarge illustration';zoom.setAttribute('aria-label','Enlarge illustration. '+e.alt)
+ if(read&&e.src==='art/author-portrait.webp'){btn.style.maxWidth='220px';btn.style.marginInline='auto'}
  if(mobile&&read){img.width=1000;img.height=Math.round(1000*e.h/e.w)}artSource(e,img);img.alt=e.alt;img.draggable=false;btn.append(img,zoom)
  if(!read){
   btn.classList.add('fixed')
@@ -354,7 +356,7 @@ function illustration(e){
  zoom.onclick=()=>inspectArt(e,img)
  return btn
 }
-function printSource(p){return p.id+'.svg'+(p.number===1?'?v=e3f35709b360a7f5':'')}
+function printSource(p){return p.id+'.svg'+(p.number===1?'?v=e3f35709b360a7f5':p.number===2?'?v=0cbc5dc0558f7d6b':'')}
 function page(i,side=''){
  let a=el('article'),p=pages[i];a.className=side;a.dataset.i=i;if(!p)return a;
  a.setAttribute('aria-label','Page '+p.number);let content=el('div');
@@ -371,7 +373,7 @@ function update(){
  $('#count').textContent=(pair?'Pages ':'Page ')+(start+1)+(pair&&start+1<n?'–'+(start+2):'')+' of '+n;
  $('#subcount').textContent=''
  paginate()
- jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='https://bazeocrisy.github.io/Honesty-Flipbook/book-1/pdf.html?v=56d85a5f9bbf7e92#page='+(pos+1);save()
+ jump.value=pos+1;jump.setAttribute('aria-valuetext','Page '+(pos+1)+' of '+n);mark.setAttribute('aria-pressed',prefs.marks.includes(pos));$('#pdf').href='https://bazeocrisy.github.io/Honesty-Flipbook/book-1/pdf.html?v=2c45ab2ac1536910#page='+(pos+1);save()
  for(let i=start-(pair?2:1);i<=start+(pair?3:1);i++)if(valid(i)&&(i<start||i>start+(pair?1:0))){
   if(navigator.connection?.saveData)continue;if(!read)new Image().src=printSource(pages[i])
   for(const e of pages[i].elements)if(e.type==='image'){const p=new Image();p.fetchPriority='low';artSource(e,p)}
@@ -496,7 +498,7 @@ async function loadData(path,expected){
   }catch(error){if(attempt)throw error}
  }
 }
-Promise.all([loadData('book.json?v=9f18c7fa3ed268c9','9f18c7fa3ed268c9d025475e49ff223ac83c175942ec6a8c6fce2e1f6f56ec63'),loadData('proof.json?v=67d4f641d58032ce','67d4f641d58032ce17eccfe853d127fe0646b274c645bad61bb764a52211018b'),loadData('times.json?v='+narrationVersion,'13b3bec2f73e0a7f616e3920fe5a190d21221abaaa0f5458156837426bca25e9').catch(()=>{throw Error('Narration timing could not load.')})]).then(([data,manifest,cues])=>{
+Promise.all([loadData('book.json?v=640f7004324df1d1','640f7004324df1d13b566084b5c30447942aac45adb008d16c4422799e0aa8ef'),loadData('proof.json?v=5d3b0c0605eee1b4','5d3b0c0605eee1b404a371da604b797223e9b6855b16854e7ed6a97fe81eb952'),loadData('times.json?v=0e57ff21da83ec64','0e57ff21da83ec64f5719b5cc25f437ccc62413b1b119be64902cb061244a9fa').catch(()=>{throw Error('Narration timing could not load.')})]).then(([data,manifest,cues])=>{
  if(!Array.isArray(cues)||cues.length!==data.pages.length||!cues.every((page,i)=>Array.isArray(page)&&page.length===data.pages[i].elements.filter(e=>e.type==='text').length&&page[0]===0&&page.every((v,j)=>Number.isFinite(v)&&(j===0||v>page[j-1]))))throw Error('Narration timing could not load.')
  times=cues
  if(manifest.book!==data.edition_id||!data.pages.every(p=>p.elements.every(e=>e.type!=='image'||manifest.items[e.src]?.pages.includes(p.number))))throw Error('Unmatched book')
@@ -504,9 +506,10 @@ Promise.all([loadData('book.json?v=9f18c7fa3ed268c9','9f18c7fa3ed268c9d025475e49
  b=data;pages=b.pages;n=pages.length;key='storytime.alicia.preview.v1.'+b.edition_id;document.title=b.title;let p={};try{p=JSON.parse(localStorage.getItem(key))||{}}catch{}
  // Earlier Alicia checkpoints refer to the body-only track; retain the same
  // spoken position when headings have been inserted in front of that track.
+ if([0,1].includes(p.audio?.page)&&p.audio.version!==trackVersion(p.audio.page))p.audio=null;
  if(p.audio&&!p.audio.version&&p.audio.voice==='alicia'&&valid(p.audio.page)&&Number.isFinite(p.audio.seconds)&&p.audio.seconds>0){
   p.audio={...p.audio,seconds:p.audio.seconds+headingOffsets[p.audio.page],version:narrationVersion}
- }else if(p.audio?.version!==narrationVersion)p.audio=null
+ }else if(p.audio?.version!==trackVersion(p.audio?.page))p.audio=null
  manualLayout=['one','two','print','read'].includes(p.manualLayout)?p.manualLayout:null
  prefs={screen:p.screen,voice:'alicia',audio:p.audio||null,completed:!!p.completed,view:p.view==='read'?'read':'print',size:Number.isInteger(p.size)&&p.size>=16&&p.size<=32?p.size:20,marks:Array.isArray(p.marks)?p.marks.filter(valid):[],still:!!p.still}
  changeRate(rates.includes(p.rate)?p.rate:1);pace.disabled=false;still.checked=prefs.still||motion.matches;still.disabled=motion.matches;let q=Number(new URLSearchParams(location.search).get('page'))-1;pos=valid(q)?q:valid(p.pos)?p.pos:0;jump.max=n;ready=true;talk.disabled=false;layout();if(!valid(q)&&!location.hash)coverView();if(location.hash==='#alicia')say('Tap Read to Me to hear Alicia.')
