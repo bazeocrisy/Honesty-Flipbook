@@ -223,3 +223,21 @@ body #views{grid-area:views;justify-self:start}
 
 /* Reader controls appear only when the opening cover no longer owns input. */
 body:has(#jacket[open]) :is(header,footer,#views,#reveal,#questionLinks,#larger){visibility:hidden}
+
+/* Retain quiet reading but make the explicit control discoverable and focusable. */
+#reveal {width:auto;min-width:130px;min-height:32px;padding:2px 12px;border-radius:16px;background:#19273a;color:#fff;bottom:3px}
+#reveal:after {display:none}
+#reveal .revealLabel {font:700 12px system-ui}
+#reveal:focus-visible {outline:3px solid #ffce54;outline-offset:1px}
+:is(#book,#foldLayer) article:focus-visible {outline:3px solid #075ab8;outline-offset:-4px}
+#menuMark {width:100%;margin:8px 0;white-space:normal}
+#menuMark:focus-visible {outline-color:#175a90}
+@media (forced-colors:active) {
+ :focus-visible {outline:3px solid Highlight!important}
+ button {border:1px solid ButtonText}
+ #lesson .choice {border:2px solid ButtonText}
+ .reading {outline:2px solid Highlight!important}
+ .print-reading {border:2px solid Highlight!important}
+}
+/* Print illustration overlays and hidden equivalent text stay in manuscript order. */
+.print-text-flow {display:contents}

@@ -119,10 +119,8 @@ body #stage main{flex:1;min-width:0;min-height:0}
  #lesson .lessonbar span{display:none}
  #lesson #paper{padding:10px}
 }
-@media(prefers-reduced-motion:no-preference){
- #lesson[open]:not(.folded){animation:arrive .25s ease-out}
- @keyframes arrive{from{opacity:.2;transform:translateY(14px)}}
-}
+/* Question panels appear fully opaque immediately so text and focus
+   remain readable throughout their presentation. Page-turn motion is unchanged. */
 #settings #guided .longName{display:inline}
 #lesson .vocab button{display:inline-flex}
 #lesson .lessonbar .seePage{display:none}
@@ -196,3 +194,21 @@ body.phone{grid-template-areas:"tools" "pages" "nav";grid-template-columns:minma
 .phone :is(#book,#foldLayer) .flow>*{flex:none;min-width:0}
 .phone :is(#book,#foldLayer) .flow::after{content:"";flex:0 0 100%}
 .phone #progress{min-height:46px}
+
+/* Accessibility: visible focus on light question surfaces, including the
+   programmatically focused question itself and the answer launcher. */
+#lesson #paper:focus-visible {outline:3px solid #174c47;outline-offset:-4px}
+#questionLinks .answerLink:focus-visible {outline:3px solid #075ab8;outline-offset:-4px}
+#lesson button:focus-visible,#wordCard button:focus-visible {outline-color:#132e31;box-shadow:0 0 0 2px #fff}
+#lesson .lessonbar button:focus-visible {outline-color:#fff;box-shadow:none}
+#lesson .choice {border-color:#73867d}
+#lesson .choice.retry {border-color:#966116}
+#lesson .choice.correct {border-color:#15664f}
+/* The page slider also remains a 24 CSS-pixel touch target. */
+.phone #jump {height:24px}
+@media(max-width:350px){
+ .phone header {flex-wrap:wrap;gap:3px}
+ .phone #talk {min-width:64px;min-height:43px;white-space:normal}
+ #lesson .lessonbar {flex-wrap:wrap}
+ #lesson #learnFoot button {max-width:100%;white-space:normal}
+}

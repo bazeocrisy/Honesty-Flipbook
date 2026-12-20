@@ -204,13 +204,27 @@
   if(returnToStory&&quizSrc)readQuestion()
  }
 
- let last='',active=null
+ let last='',active=null, trigger=null
+ // On narrow screens the question sheet obscures the reader. Keep the
+ // keyboard and accessibility tree within it, but leave the wide sidebar nonmodal.
+ function refreshAccessibility(){
+  const isModal=!modal.hidden&&mobile
+  for(const element of [main,$('header'),$('footer'),$('#views'),$('#reveal')])element.inert=isModal
+  if(isModal){modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true')}
+  else {modal.removeAttribute('role');modal.removeAttribute('aria-modal')}
+ }
+ function restoreLearnFocus(pg){
+  const link=links.querySelector('[data-page="'+pg+'"]')
+  const target=link|| (trigger?.isConnected?trigger:null)||$('#contents')
+  if(target?.getClientRects().length)target.focus({preventScroll:true})
+  trigger=null
+ }
  function display(active){
   modal.hidden=!active
   modal.toggleAttribute('open',active)
   $('#stage').classList.toggle('learning',active)
   if(active)modal.classList.remove('folded')
-  layout(true)
+  layout(true);refreshAccessibility()
  }
 
  const links=$('#questionLinks')
@@ -232,8 +246,8 @@
   }
   box.querySelector('h2').textContent=text;paper.append(box);spoken=box.innerText
   button(foot,'Show an example','primary',()=>{
-   stopReading();const note=el('div');note.className='note yes';note.textContent=spoken=visual[active];box.append(note);feedbackShown=true;labelQuestionAudio()
-   foot.replaceChildren();button(foot,'Done','primary',exit);paper.scrollTop=paper.scrollHeight
+   stopReading();const note=el('div');note.className='note yes';note.setAttribute('role','status');note.textContent=spoken=visual[active];box.append(note);feedbackShown=true;labelQuestionAudio()
+   foot.replaceChildren();button(foot,'Done','primary',exit).focus({preventScroll:true});paper.scrollTop=paper.scrollHeight
   })
  }
  function sync(){
@@ -241,8 +255,8 @@
   const end=start+(pair?2:1),key=[enabled,start,end].join('/')
   if(key===last)return
   last=key
-  if(!modal.hidden&&(!enabled||active==null||active<=start||active>end)){
-   stopReading();active=null;modal.hidden=true;modal.removeAttribute('open');$('#stage').classList.remove('learning')
+  if(!modal.hidden&&(!enabled||(active!==null&&(active<=start||active>end)))){
+   const pg=active,focused=modal.contains(document.activeElement);stopReading();active=null;modal.hidden=true;modal.removeAttribute('open');$('#stage').classList.remove('learning');refreshAccessibility();if(focused)requestAnimationFrame(()=>restoreLearnFocus(pg))
   }
   links.replaceChildren()
   if(enabled&&(hasQuestion(start+1)||hasQuestion(end))){
@@ -257,7 +271,7 @@
  }
  function openPage(pg){
   if(turn)return
-  if(modal.hidden)returnToStory=state==='playing'
+  if(modal.hidden){trigger=document.activeElement;returnToStory=state==='playing'}
   if(state==='playing'){player.pause();checkpoint();state='paused';voiceUI()}
   hideGuide();active=pg
   queue=remaining(pg,pg)
@@ -275,7 +289,7 @@
   returnToStory=false;quizSrc=''
   const pg=active;stopReading();active=null;display(false)
   if(resumeNow)playFile(current,true)
-  links.querySelector('[data-page="'+pg+'"]')?.focus({preventScroll:true})
+  restoreLearnFocus(pg)
  }
  const more=el('div')
  more.id='moreChoices';more.textContent='Scroll for more ↓';more.hidden=true
@@ -291,17 +305,24 @@
 
  function finish(){exit()}
  window.study={sync,hush:stopReading,
-  isOpen:()=>!modal.hidden,
+  isOpen:()=>!modal.hidden,refreshAccessibility,
   stopAll(){returnToStory=false;stopReading()},
   leaveForTurn(){if(modal.hidden)return false;const on=returnToStory;exit(false);return on},
   resumeStory(){exit(false);talk.onclick()},
 activePage:()=>modal.hidden||active===null?null:active-1}
  $('#menuLearn').onclick=()=>{
-  $('#menu').close();stopVoice()
-  active=null;queue=[];display(true);draw()
+  $('#menu').close();stopVoice();trigger=$('#contents')
+  active=null;queue=[];display(true);draw();paper.focus({preventScroll:true})
  }
  $('#leaveLearn').onclick=exit
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden&&!$('dialog[open]'))exit()})
+ document.addEventListener('keydown',e=>{
+  if(modal.hidden||$('dialog[open]'))return
+  if(e.key==='Escape'){e.preventDefault();exit();return}
+  if(e.key!=='Tab'||!mobile)return
+  const a=[...modal.querySelectorAll('button:not([disabled]),a[href],input,select,[tabindex="0"]')].filter(x=>x.getClientRects().length)
+  const i=a.indexOf(document.activeElement)
+  if(a.length&&(i<0||i===(e.shiftKey?0:a.length-1))){e.preventDefault();a[e.shiftKey?a.length-1:0].focus()}
+ })
  saveLesson()
  sync()
 })()
