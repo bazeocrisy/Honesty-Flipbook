@@ -121,8 +121,8 @@ footer #next,footer #prev{padding:0 14px}
 @keyframes shut{from{transform:translate(var(--dx),var(--dy)) rotateY(179.9deg) scale(var(--sx),var(--sy))}to{transform:translate(0,0) rotateY(0) scale(1,1)}}
 @keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 .endChoices{display:flex;gap:10px;justify-content:center;align-items:center;max-width:100%;padding:0 7px}
-.endChoices button{background:#ffffff12;color:#fff;border:1px solid #ffffff40;font-size:clamp(12px,2.6vw,16px);padding:0 clamp(6px,1.4vw,18px);min-height:44px;border-radius:24px;white-space:normal;line-height:1.2}
-.endChoices button:hover{background:#ffffff25}
+.endChoices button{background:#203b50;color:#fff;border:1px solid #8aa9bd;font-size:clamp(12px,2.6vw,16px);padding:0 clamp(6px,1.4vw,18px);min-height:44px;border-radius:24px;white-space:normal;line-height:1.2}
+.endChoices button:hover{background:#345b72}
 #again{color:#18233c;background:#ffda83}
 #library{width:min(92vw,480px);background:#fffaf0}
 #returnBook{width:100%;padding:0;display:block;background:#103a35;color:#fff7df;border:0;text-align:left;white-space:normal;overflow:hidden}
