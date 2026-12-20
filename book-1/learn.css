@@ -143,7 +143,7 @@ body #stage main{flex:1;min-width:0;min-height:0}
 }
 #moreChoices{font:700 12px/20px system-ui;text-align:center;background:#edf4ed;color:#16554c;flex:none}
 body #stage main{display:flex;flex-direction:column;align-items:center;justify-content:center}
-#book{flex:none}
+:is(#book,#foldLayer){flex:none}
 #questionLinks{display:flex;width:var(--linkWidth,100%);flex:none;height:48px;align-items:flex-end;justify-content:center}
 #questionLinks:empty{display:none}
 #questionLinks .answerLink{background:#f9fcff;color:#075ab8;font:700 clamp(13px,1vw,16px) system-ui;text-decoration:underline;text-underline-offset:3px;border:none;border-radius:0;flex:1;min-width:0;min-height:40px;padding:0 2px;touch-action:manipulation}
@@ -168,31 +168,31 @@ body.phone{grid-template-areas:"tools" "pages" "nav";grid-template-columns:minma
 .phone #subcount:not(:empty){display:block;color:#ffdb8a}
 .phone #jump{height:18px;display:block;margin:0 auto}
 .phone footer #prev,.phone footer #next{min-height:44px;min-width:74px;padding:0 10px;font-size:16px}
-.phone #book .read{overflow:hidden;scrollbar-gutter:auto;padding:16px 18px;line-height:1.39;touch-action:pan-y pinch-zoom}
+.phone :is(#book,#foldLayer) .read{overflow:hidden;scrollbar-gutter:auto;padding:16px 18px;line-height:1.39;touch-action:pan-y pinch-zoom}
 .phone .flow{height:100%;width:100%;overflow:hidden;display:flex;flex-direction:column;scroll-behavior:auto;overflow-anchor:none;overflow-wrap:anywhere;overscroll-behavior:none}
-.phone #book .flow p{margin:0 0 .48em;orphans:2;widows:2}
-.phone #book .flow .label,.phone #book .flow .heading{break-after:avoid;line-height:1.16}
-.phone #book .flow .heading{font-size:1.32em}
-.phone #book .flow .art{break-inside:avoid;margin:0 0 12px}
-.phone #book .flow .art img{display:block;width:100%;height:auto;max-height:calc(100dvh - 240px);object-fit:contain}
-.phone #book .flow .question,.phone #book .flow .visual-question,.phone #book .flow .practice{break-inside:avoid;padding:9px}
+.phone :is(#book,#foldLayer) .flow p{margin:0 0 .48em;orphans:2;widows:2}
+.phone :is(#book,#foldLayer) .flow .label,.phone :is(#book,#foldLayer) .flow .heading{break-after:avoid;line-height:1.16}
+.phone :is(#book,#foldLayer) .flow .heading{font-size:1.32em}
+.phone :is(#book,#foldLayer) .flow .art{break-inside:avoid;margin:0 0 12px}
+.phone :is(#book,#foldLayer) .flow .art img{display:block;width:100%;height:auto;max-height:calc(100dvh - 240px);object-fit:contain}
+.phone :is(#book,#foldLayer) .flow .question,.phone :is(#book,#foldLayer) .flow .visual-question,.phone :is(#book,#foldLayer) .flow .practice{break-inside:avoid;padding:9px}
 .phone #questionLinks .answerLink{font-size:16px;min-height:44px;background:#fefcf5}
 .phone #stage #lesson[open]{position:absolute;z-index:15;inset:auto 3px 0;width:calc(100% - 6px);height:85%;max-height:100%;margin:0;border:1px solid #155b51;box-shadow:0 0 0 150vmax #09162887}
 .phone #stage.learning main{pointer-events:none}
 @media(max-height:500px){
  .phone #stage #lesson[open]{height:100%}
- .phone #book .read{padding:8px 16px;line-height:1.28}
- .phone #book .flow .art img{max-height:calc(100dvh - 205px)}
+ .phone :is(#book,#foldLayer) .read{padding:8px 16px;line-height:1.28}
+ .phone :is(#book,#foldLayer) .flow .art img{max-height:calc(100dvh - 205px)}
 }
-@media(max-width:370px){.phone header{gap:2px;padding-inline:1px}.phone #talk{font-size:13px;padding:0 6px}.phone #book .read{padding:10px 13px}}
+@media(max-width:370px){.phone header{gap:2px;padding-inline:1px}.phone #talk{font-size:13px;padding:0 6px}.phone :is(#book,#foldLayer) .read{padding:10px 13px}}
 .phone .answerLink{-webkit-tap-highlight-color:transparent}
 .phone #stage.learning #questionLinks{visibility:hidden}
-.phone #book .flow{position:relative}
-.phone #book .flow .art img{max-height:var(--artLimit)}
-.phone #book .flow .art{max-height:var(--artLimit)}
-.phone #book .flow .art .zoomArt{bottom:4px;right:4px}
+.phone :is(#book,#foldLayer) .flow{position:relative}
+.phone :is(#book,#foldLayer) .flow .art img{max-height:var(--artLimit)}
+.phone :is(#book,#foldLayer) .flow .art{max-height:var(--artLimit)}
+.phone :is(#book,#foldLayer) .flow .art .zoomArt{bottom:4px;right:4px}
 .phone #guideAgain{display:none}
 
-.phone #book .flow>*{flex:none;min-width:0}
-.phone #book .flow::after{content:"";flex:0 0 100%}
+.phone :is(#book,#foldLayer) .flow>*{flex:none;min-width:0}
+.phone :is(#book,#foldLayer) .flow::after{content:"";flex:0 0 100%}
 .phone #progress{min-height:46px}

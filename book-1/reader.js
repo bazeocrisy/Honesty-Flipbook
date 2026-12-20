@@ -83,7 +83,7 @@ function followLine(node,i){
  const fraction=(player.currentTime-cues[i])/(end-cues[i])
  let dest=parts[0].screen
  for(const part of parts)if(part.at<=fraction)dest=part.screen
- if(dest!==leaf||Math.abs(f.scrollTop-stops[dest])>1)paginate(dest)
+ if(dest!==leaf){const snapshot=captureFold(Math.sign(dest-leaf));paginate(dest);animateFold(snapshot)}else if(Math.abs(f.scrollTop-stops[dest])>1)paginate(dest)
  return true
 }
 function save(){try{localStorage.setItem(key,JSON.stringify({...prefs,pos,manualLayout}))}catch{}}
@@ -124,7 +124,7 @@ function highlight(){
  if(!picture.open&&(a.bottom>c.bottom||a.top<c.top))node.scrollIntoView({block:'center'})
 }
 function checkpoint(){
- if(!fileMode||!ready||seekPending||player.seeking||player.ended||player.currentSrc!==new URL(audioURL(current),location.href).href||!Number.isFinite(player.currentTime)||player.currentTime<=0)return
+ if(!fileMode||!ready||seekPending||player.seeking||player.ended||player.currentSrc!==new URL(audioURL(current),document.baseURI).href||!Number.isFinite(player.currentTime)||player.currentTime<=0)return
  prefs.audio={page:current,seconds:player.currentTime,voice:prefs.voice,version:trackVersion(current)}
  save()
 }
@@ -146,16 +146,85 @@ player.onplaying=()=>{
  }
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)checkpoint()})
-function follow(i){
- const from=start
- pos=i;start=pair?i-i%2:i
- if(start!==from){
-  book.replaceChildren(...sheets(start))
-  if(!still.checked&&!motion.matches)book.firstChild.animate([{transform:'perspective(1200px) rotateY(12deg)',opacity:.68},{transform:'none',opacity:1}],{duration:330,easing:'ease-out'})
+// Shared paper-fold visualization. The readable page commits immediately;
+ // Safari receives play() in the original tap, not in an animation callback.
+ let foldVisual=null
+ function clearFold(){
+  if(!foldVisual)return
+  cancelAnimationFrame(foldVisual.frame);foldVisual.layer.remove();foldVisual=null
  }
- update()
-}
-function advanceAudio(i){
+ function snapshotPage(source){
+  const clone=source.cloneNode(true)
+  const live=[source,...source.querySelectorAll('*')],copy=[clone,...clone.querySelectorAll('*')]
+  const scroll=[]
+  for(let i=0;i<copy.length;i++){
+   const a=copy[i],b=live[i];a.removeAttribute('id');a.removeAttribute('data-i');a.removeAttribute('tabindex')
+   if(b.scrollTop||b.scrollLeft)scroll.push([a,b.scrollTop,b.scrollLeft])
+  }
+  clone.setAttribute('aria-hidden','true')
+  return {clone,scroll}
+ }
+ function restoreScroll(snapshot){
+  for(const [a,y,x] of snapshot.scroll){a.scrollTop=y;a.scrollLeft=x}
+ }
+ function captureFold(dir){
+  clearFold()
+  if(still.checked||motion.matches||!book.firstElementChild)return null
+  const r=book.getBoundingClientRect(),old=[...book.children]
+  if(r.width<1||r.height<1)return null
+  return {dir,pair,rect:r,size:book.style.getPropertyValue('--size'),old:old.map(snapshotPage)}
+ }
+ function animateFold(snapshot){
+  if(!snapshot||still.checked||motion.matches)return
+  clearFold()
+  const {dir,pair:spread,rect:r,size,old}=snapshot,layer=el('div')
+  layer.id='foldLayer';layer.className=spread?'pair':''
+  layer.setAttribute('aria-hidden','true');layer.inert=true
+  Object.assign(layer.style,{position:'fixed',left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',pointerEvents:'none',zIndex:'8',color:getComputedStyle(book).color})
+  layer.style.setProperty('--size',size)
+  const front=old[spread&&dir>0?1:0].clone
+  const w=r.width/(spread?2:1),h=r.height,x0=spread&&dir>0?w:0
+  if(spread){
+   const other=old[dir>0?0:1]
+   layer.append(other.clone)
+  }
+  layer.append(front)
+  const target=spread?book.children[dir>0?0:1]:null
+  const reverse=target?snapshotPage(target):{clone:el('article'),scroll:[]}
+  const back=reverse.clone,shade=el('div')
+  if(!target)back.style.background='#f3e7d0'
+  back.style.cssText+=';left:'+x0+'px;right:auto;transform-origin:0 0;z-index:4;visibility:hidden;'
+  shade.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:5'
+  back.append(shade);layer.append(back);document.body.append(layer)
+  old.forEach(restoreScroll);restoreScroll(reverse)
+  const state={layer,frame:0};foldVisual=state
+  const startTime=performance.now(),duration=620
+  function step(now){
+   if(foldVisual!==state)return
+   const t=Math.min(1,Math.max(0,(now-startTime)/duration))
+   if(t===1){clearFold();return}
+   const f=t*t*(3-2*t),s=Math.sin(Math.PI*f),k=.17*s*w/h,c=w*(1-f)+k*h*.46
+   const x=dir>0?c:w-c,y=dir>0?c-k*h:w-c+k*h,edge=dir>0?0:w
+   front.style.clipPath='polygon('+edge+'px 0,'+x+'px 0,'+y+'px 100%,'+edge+'px 100%)'
+   let m=k*dir,d=1+m*m,A=(1-m*m)/d,B=2*m/d
+   back.style.clipPath='polygon('+edge+'px 0,'+(w-x)+'px 0,'+(w-y)+'px 100%,'+edge+'px 100%)'
+   back.style.transform='matrix('+[A,B,-B,A,2*x/d-A*w,2*m*x/d-B*w]+')'
+   back.style.visibility='visible';front.style.filter='brightness('+(1-.09*s)+')'
+   const angle=90+Math.atan(m)*180/Math.PI,fold=dir>0?100*(w-x)/w:100*x/w
+   shade.style.background='linear-gradient('+angle+'deg, transparent '+(fold-19)+'%, #63380d38 '+(fold-9)+'%, #fff9 '+(fold-4)+'%, #49230140 '+fold+'%, transparent '+(fold+2)+'%)'
+   shade.style.opacity=s;back.style.filter='drop-shadow('+(-dir*14*s)+'px 3px '+(10*s)+'px #23160f55)'
+   state.frame=requestAnimationFrame(step)
+  }
+  step(startTime)
+ }
+ function follow(i){
+  const from=start,to=pair?i-i%2:i,snapshot=to!==from?captureFold(Math.sign(to-from)):null
+  pos=i;start=to
+  if(start!==from)book.replaceChildren(...sheets(start))
+  update()
+  animateFold(snapshot)
+ }
+ function advanceAudio(i){
  prefs.audio=null
  stopVoice()
  if(i+1>=n){finishBook();return}
@@ -215,7 +284,7 @@ function playFile(i,resume=false,recovery=null){
     if(at&&times[i][cue+1]>offset)offset+=at*(times[i][cue+1]-offset)
    }
   }
-  const url=audioURL(i),src=new URL(url,location.href).href
+  const url=audioURL(i),src=new URL(url,document.baseURI).href
   const applyOffset=()=>{
    if(id!==token||!fileMode||current!==i||player.currentSrc!==src||player.readyState<1)return
    const target=offset<player.duration?offset:0
@@ -291,7 +360,7 @@ talk.onclick=()=>{
  return playFile(pos)
 }
 $('#stop').onclick=()=>{window.study?.stopAll();stopVoice();prefs.audio=null;save();voiceUI()}
-window.addEventListener('pagehide',()=>{stopVoice();resetDemo();window.study?.hush()})
+window.addEventListener('pagehide',()=>{clearFold();stopVoice();resetDemo();window.study?.hush()})
 const picture=$('#picture'),viewport=$('#viewport'),modeButtons=[...picture.querySelectorAll('[data-magnify]')]
 let selectedRecord
 const lens=new Optics.Frame(viewport,v=>{
@@ -380,7 +449,7 @@ function update(){
  }
 }
 function show(i){
- stopVoice();turn?.();if(pos!==i)prefs.audio=null;pos=i;start=pair?i-i%2:i;book.replaceChildren(...sheets(start));update()
+ clearFold();stopVoice();turn?.();if(pos!==i)prefs.audio=null;pos=i;start=pair?i-i%2:i;book.replaceChildren(...sheets(start));update()
 }
 let manualLayout=null
 function setLayout(mode){
@@ -396,7 +465,7 @@ $('#single').onclick=()=>setLayout('one')
 $('#spread').onclick=()=>setLayout('two')
 $('#fit').onclick=()=>setLayout(null)
 function layout(resizing=false){
- sky();if(!ready)return;turn?.();
+ sky();if(!ready)return;if(!resizing)clearFold();turn?.();
  const prevMobile=mobile;mobile=isPhone()
  body.classList.toggle('phone',mobile)
  if(mobile)body.classList.remove('quiet')
@@ -422,13 +491,15 @@ function layout(resizing=false){
 // Reflect the sheet about a moving diagonal crease. Clip both surfaces in their own coordinates.
 function move(dir,drag=false,bypass=false){
  if(!ready||turn||picture.open)return;
+  if(drag)clearFold();
  if(drag&&(state==='playing'||window.study?.isOpen()))return
  const continuing=window.study?.leaveForTurn()||state==='playing'
  if(mobile&&read){
   if(drag)return
   if(leaf+dir>=0&&leaf+dir<leafCount){
+   const snapshot=captureFold(dir)
    if(!continuing)stopVoice();prefs.audio=null;paginate(leaf+dir);if(continuing)playFile(pos)
-   if(!still.checked&&!motion.matches)book.animate([{transform:'perspective(950px) rotateY('+dir*9+'deg)',opacity:.65},{transform:'none',opacity:1}],{duration:230})
+   animateFold(snapshot)
    return
   }
   backLeaf=dir<0&&start>0
@@ -438,6 +509,7 @@ function move(dir,drag=false,bypass=false){
   // Keep play inside the tap gesture for Safari. Animate the new sheet independently.
   prefs.audio=null;follow(to);playFile(to);return
  }
+ if(!drag){prefs.audio=null;follow(to);return}
  if(still.checked||motion.matches)return show(to)
  let next=sheets(to),old=[...book.children],front=old[pair&&dir>0?1:0],back=next[pair&&dir<0?1:0],w=front.offsetWidth,h=front.offsetHeight;
  let shade=el('div'),under=pair?next[dir>0?1:0]:next[0];book.prepend(under);under.setAttribute('aria-hidden',true)
@@ -484,7 +556,7 @@ still.onchange=()=>{prefs.still=still.checked;save()};let landscape=innerWidth>i
 window.onresize=()=>{
  const next=innerWidth>innerHeight
  if(next!==landscape){manualLayout=null;landscape=next}
- cancelGesture();layout(true)
+ clearFold();cancelGesture();layout(true)
 };voiceUI();sky()
 let quality
 async function loadData(path,expected){
@@ -668,7 +740,7 @@ schedule()
 const jacket=$('#jacket'),openBook=$('#openBook')
 function coverView(){
  if(jacket.open||!ready)return
- stopVoice();turn?.();clearTimeout(timer)
+ clearFold();stopVoice();turn?.();clearTimeout(timer)
  $('#openLabel').textContent='Open Book'
  openBook.setAttribute('aria-label',$('#openLabel').textContent+' · '+b.title)
  jacket.showModal()
@@ -703,7 +775,7 @@ function hinge(){
 }
 function finishBook(){
  if(endDialog.open||!ready)return
- stopVoice();clearTimeout(timer);warmBack()
+ clearFold();stopVoice();clearTimeout(timer);warmBack()
  pos=n-1;prefs.audio=null;prefs.completed=true;update()
  endDialog.className='';endDialog.showModal()
  hinge()

@@ -15,17 +15,17 @@
 @media(max-width:740px){#labReturn{display:none}}
 @media(max-height:475px){#picture .tools{padding:3px}#detailsText{padding:4px;font-size:12px}}
 .read .art img{height:auto}
-#book .art img{object-fit:contain}
+:is(#book,#foldLayer) .art img{object-fit:contain}
 
-#book .read .art img{height:auto;margin:0}
-#book .read .art{margin:15px 0}
-#book .art.fixed img{height:100%;width:100%;object-fit:contain}
-#book .art img{image-rendering:auto}
-#book .read{scrollbar-gutter:stable}
-#book .read p{white-space:normal}
-#book .read .heading{line-height:1.22}
-#book .art.fixed:after{pointer-events:none}
-#book .art:active:after{opacity:1}
+:is(#book,#foldLayer) .read .art img{height:auto;margin:0}
+:is(#book,#foldLayer) .read .art{margin:15px 0}
+:is(#book,#foldLayer) .art.fixed img{height:100%;width:100%;object-fit:contain}
+:is(#book,#foldLayer) .art img{image-rendering:auto}
+:is(#book,#foldLayer) .read{scrollbar-gutter:stable}
+:is(#book,#foldLayer) .read p{white-space:normal}
+:is(#book,#foldLayer) .read .heading{line-height:1.22}
+:is(#book,#foldLayer) .art.fixed:after{pointer-events:none}
+:is(#book,#foldLayer) .art:active:after{opacity:1}
 #picture .tools{padding-top:max(8px,env(safe-area-inset-top))}
 #picture .tools button{min-height:44px}
 #voice{max-width:100%}
@@ -56,8 +56,8 @@ footer #next,footer #prev{padding:0 14px}
 #talk{background:#ffce54;box-shadow:none;color:#16223c}
 #count{white-space:nowrap;font-size:14px}
 #progress{width:clamp(140px,16vw,270px)}
-#book{box-shadow:0 2px #cfbfa8,0 4px #fff9eb,0 6px #918574,0 10px 15px #0006;border-radius:3px}
-#book article{border-radius:3px}
+:is(#book,#foldLayer){box-shadow:0 2px #cfbfa8,0 4px #fff9eb,0 6px #918574,0 10px 15px #0006;border-radius:3px}
+:is(#book,#foldLayer) article{border-radius:3px}
 .pair article:after{background:linear-gradient(90deg,#24140640,transparent 1%,#58330a0d 3%,transparent 7%)}
 #reveal{display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:86px;min-height:26px;border:0;background:none}
 #reveal:after{content:'';width:53px;height:4px;background:#97a5ba;border-radius:9px;margin-top:14px}
@@ -76,12 +76,12 @@ footer #next,footer #prev{padding:0 14px}
  footer #prev,footer #next{min-width:0;padding:0 11px}
  #count{font-size:12px}
  header{gap:4px}
- #book .read{scrollbar-gutter:auto}
+ :is(#book,#foldLayer) .read{scrollbar-gutter:auto}
 }
 @media(max-height:500px){header,footer{padding-block:2px}}
 
-@font-face{font-family:Jacket;src:url(jacket.ttf);font-weight:700;font-display:swap}
-@font-face{font-family:Jacket;src:url(jacket-italic.ttf);font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:Jacket;src:url(https://bazeocrisy.github.io/Honesty-Flipbook/book-1/jacket.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Jacket;src:url(https://bazeocrisy.github.io/Honesty-Flipbook/book-1/jacket-italic.ttf);font-weight:700;font-style:italic;font-display:swap}
 #jacket{padding:0;margin:0;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;border-radius:0;overflow:hidden;background:transparent;color:#ffefcf}
 #jacket::backdrop{background:radial-gradient(ellipse at 50% 43%,#344256,#111d31 61%,#081020)}
 #jacket.opening::backdrop{opacity:0;transition:opacity .75s .12s}
@@ -149,11 +149,11 @@ dialog[data-fallback][open]{display:block;position:fixed;top:50%;left:50%;margin
 body{height:var(--screen,100vh)}
 @supports(height:100dvh){body{height:100dvh}}
 main{touch-action:manipulation}
-#book{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
-#book .read p{user-select:text;-webkit-user-select:text}
-#book .zoomArt{position:absolute;right:0;bottom:0;width:44px;height:44px;min-height:44px;min-width:44px;background:transparent;box-shadow:none;cursor:zoom-in;z-index:2;border-radius:50%;padding:0;touch-action:manipulation}
-#book .zoomArt:after{width:32px;height:32px;right:6px;bottom:6px;box-shadow:0 1px 4px #0004}
-#book .zoomArt:hover:after,#book .zoomArt:focus:after{background-color:#193c62}
+:is(#book,#foldLayer){touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+:is(#book,#foldLayer) .read p{user-select:text;-webkit-user-select:text}
+:is(#book,#foldLayer) .zoomArt{position:absolute;right:0;bottom:0;width:44px;height:44px;min-height:44px;min-width:44px;background:transparent;box-shadow:none;cursor:zoom-in;z-index:2;border-radius:50%;padding:0;touch-action:manipulation}
+:is(#book,#foldLayer) .zoomArt:after{width:32px;height:32px;right:6px;bottom:6px;box-shadow:0 1px 4px #0004}
+:is(#book,#foldLayer) .zoomArt:hover:after,:is(#book,#foldLayer) .zoomArt:focus:after{background-color:#193c62}
 #settings details{margin-top:16px;border-top:1px solid #d8dddf;padding-top:12px}
 #settings summary{cursor:pointer;font-weight:650}
 #settings,#menu{overflow:auto;max-height:90vh}
@@ -177,7 +177,7 @@ main{touch-action:manipulation}
 #pageGuide:before{left:0;background:linear-gradient(90deg,#0b223c66,transparent)}
 #pageGuide:after{right:0;background:linear-gradient(-90deg,#0b223c66,transparent);z-index:-1}
 #pageGuide[data-zone="-1"]:before,#pageGuide[data-zone="1"]:after{opacity:1}
-main[data-cue] #book,main[data-cue]{cursor:pointer}
+main[data-cue] :is(#book,#foldLayer),main[data-cue]{cursor:pointer}
 @media(prefers-reduced-motion:reduce){#pageGuide span{transition:none}}
 #views{display:flex;justify-content:center;align-items:center;gap:3px;padding:3px;border-radius:15px;background:#19273a;color:#eaf3ff;align-self:center;justify-self:center}
 #views button{display:flex;gap:6px;align-items:center;font:650 14px system-ui;min-height:40px;border:none;border-radius:12px;padding:0 12px;background:none;color:inherit;touch-action:manipulation}
@@ -219,7 +219,7 @@ body #views{grid-area:views;justify-self:start}
 }
 
 /* Narration highlight aligned to the 648×720 print page coordinates. */
-#book .print-reading{position:absolute;pointer-events:none;z-index:3;background:rgba(255,211,64,.55);mix-blend-mode:multiply;border-radius:3px}
+:is(#book,#foldLayer) .print-reading{position:absolute;pointer-events:none;z-index:3;background:rgba(255,211,64,.55);mix-blend-mode:multiply;border-radius:3px}
 
 /* Reader controls appear only when the opening cover no longer owns input. */
 body:has(#jacket[open]) :is(header,footer,#views,#reveal,#questionLinks,#larger){visibility:hidden}

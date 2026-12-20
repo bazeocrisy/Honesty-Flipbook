@@ -14,7 +14,7 @@ window.Optics=(()=>{
   img.onerror=()=>{
    img.removeAttribute('srcset')
    const fail=()=>{img.onerror=null;img.alt='Image unavailable. Open to retry. '+img.alt}
-   if(fallback&&img.currentSrc!==new URL(fallback.src,location.href).href){
+   if(fallback&&img.currentSrc!==new URL(fallback.src,document.baseURI).href){
     img.onerror=fail;img.src=fallback.src
    }else fail()
   }
